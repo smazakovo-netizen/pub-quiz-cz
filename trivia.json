@@ -898,5 +898,455 @@
   "sport",
   200,
   "pqcz200"
+ ],
+ [
+  "Živý svět",
+  "Kterého kopytníka vrací pražská zoo do mongolských stepí?",
+  [
+   "Koně Převalského",
+   "Zubra evropského",
+   "Nosorožce indického",
+   "Tapíra jihoamerického"
+  ],
+  "Projekt Návrat divokých koní pomáhá obnovit populace koně Převalského v Mongolsku.",
+  "zoopraha.cz",
+  "https://www.zoopraha.cz/navrat-divokych-koni",
+  1,
+  "pub",
+  "life",
+  201,
+  "pqcz201"
+ ],
+ [
+  "Živý svět",
+  "Šiška z pražské zoo byla prvním mládětem svého druhu odchovaným v Evropě. Co je zač?",
+  [
+   "Luskoun",
+   "Mravenečník",
+   "Pásovec",
+   "Hrabáč"
+  ],
+  "Šiška je samička luskouna krátkoocasého, savce s tělem krytým šupinami.",
+  "zoopraha.cz",
+  "https://www.zoopraha.cz/aktualne/sloupky-miroslava-bobka/14266-nejvyznamnejsi-odchovy-zoo-praha",
+  2,
+  "pub",
+  "life",
+  202,
+  "pqcz202"
+ ],
+ [
+  "Živý svět",
+  "Jak se jmenovala první gorila odchovaná v Česku, narozená v roce 2004 v Praze?",
+  [
+   "Moja",
+   "Kamba",
+   "Kijivu",
+   "Shinda"
+  ],
+  "Moja byla prvním úspěšným českým odchovem gorily nížinné.",
+  "zoopraha.cz",
+  "https://www.zoopraha.cz/aktualne/sloupky-miroslava-bobka/14266-nejvyznamnejsi-odchovy-zoo-praha",
+  1,
+  "pub",
+  "life",
+  203,
+  "pqcz203"
+ ],
+ [
+  "Památky",
+  "Která z věží hradu Trosky je vyšší?",
+  [
+   "Panna",
+   "Baba",
+   "Obě měří stejně",
+   "Ani jedna se nedochovala"
+  ],
+  "Panna měří 57 metrů, zatímco Baba 47 metrů.",
+  "cesky-raj.info",
+  "https://www.cesky-raj.info/cile/hrad-trosky",
+  2,
+  "pub",
+  "heritage",
+  204,
+  "pqcz204"
+ ],
+ [
+  "Umění",
+  "Který malíř vytvořil slavný soubor deskových obrazů pro kapli svatého Kříže na Karlštejně?",
+  [
+   "Mistr Theodorik",
+   "Petr Brandl",
+   "Karel Škréta",
+   "Josef Mánes"
+  ],
+  "V kapli se zachovalo 129 Theodorikových deskových obrazů.",
+  "hrad-karlstejn.cz",
+  "https://hrad-karlstejn.cz/cs/o-hradu/historie",
+  2,
+  "pub",
+  "art",
+  205,
+  "pqcz205"
+ ],
+ [
+  "Památky",
+  "Které britské sídlo se stalo hlavním vzorem pro přestavbu zámku Hluboká?",
+  [
+   "Windsor",
+   "Buckinghamský palác",
+   "Tower",
+   "Hampton Court"
+  ],
+  "Schwarzenbergové se při úpravě Hluboké inspirovali cestami do Velké Británie.",
+  "zamek-hluboka.cz",
+  "https://www.zamek-hluboka.cz/cs/o-zamku",
+  1,
+  "pub",
+  "heritage",
+  206,
+  "pqcz206"
+ ],
+ [
+  "Města a kraje",
+  "Která evropská stavba inspirovala vznik pražské Petřínské rozhledny?",
+  [
+   "Eiffelova věž",
+   "Šikmá věž v Pise",
+   "Berlínská televizní věž",
+   "Londýnský Big Ben"
+  ],
+  "Petřínská rozhledna vznikla jako zmenšená obdoba pařížské dominanty.",
+  "prague.eu",
+  "https://prague.eu/cs/objevujte/petrinska-rozhledna/",
+  1,
+  "pub",
+  "places",
+  207,
+  "pqcz207"
+ ],
+ [
+  "Města a kraje",
+  "Kolik schodů vystoupáš na horní vyhlídku Petřínské rozhledny, když vynecháš výtah?",
+  [
+   "299",
+   "99",
+   "499",
+   "799"
+  ],
+  "Do vyhlídkové kabiny ve výšce 51 metrů vede téměř tři sta schodů.",
+  "prague.eu",
+  "https://prague.eu/cs/objevujte/petrinska-rozhledna/",
+  4,
+  "pub",
+  "places",
+  208,
+  "pqcz208"
+ ],
+ [
+  "Památky",
+  "Kolik držitelů klíčů se musí sejít k vyzvednutí českých korunovačních klenotů?",
+  [
+   "Sedm",
+   "Tři",
+   "Pět",
+   "Dvanáct"
+  ],
+  "Sedm zámků chrání dveře do Korunní komory i skříň s klenoty.",
+  "hrad.cz",
+  "https://www.hrad.cz/cs/prazsky-hrad-pro-navstevniky/ostatni/korunovacni-klenoty-10202",
+  1,
+  "pub",
+  "heritage",
+  209,
+  "pqcz209"
+ ],
+ [
+  "Film a televize",
+  "Se kterým výtvarníkem se pojí animovaný Krtek?",
+  [
+   "Zdeněk Miler",
+   "Jiří Trnka",
+   "Radek Pilař",
+   "Vladimír Jiránek"
+  ],
+  "Na příbězích Krtka později spolupracovala i Milerova dcera Kateřina.",
+  "ct24.ceskatelevize.cz",
+  "https://ct24.ceskatelevize.cz/clanek/kultura/jak-krtek-k-pani-krteckove-prisel-123511",
+  1,
+  "pub",
+  "film",
+  210,
+  "pqcz210"
+ ],
+ [
+  "Jídlo a pití",
+  "Co ti na talíři nejspíš přistane pod názvem cmunda?",
+  [
+   "Bramborák",
+   "Škubánky",
+   "Bramborový knedlík",
+   "Nákyp z krup"
+  ],
+  "Cmunda je krajový název pro bramborák. Podává se třeba s uzeným a kysaným zelím.",
+  "vary.rozhlas.cz",
+  "https://vary.rozhlas.cz/bramborak-v-troube-se-zelim-a-uzenym-cmunda-krompelak-sejkory-nebo-strouhanec-9598772",
+  1,
+  "pub",
+  "food",
+  211,
+  "pqcz211"
+ ],
+ [
+  "Sport",
+  "S kterým klubem získal Jaromír Jágr dva Stanley Cupy hned na začátku kariéry v NHL?",
+  [
+   "Pittsburgh Penguins",
+   "New York Rangers",
+   "Boston Bruins",
+   "Washington Capitals"
+  ],
+  "S Pittsburghem slavil v letech 1991 a 1992.",
+  "irozhlas.cz",
+  "https://www.irozhlas.cz/sport/hokej/hokej-nhl-pittsburgh-penguins-jaromir-jagr-68-dres-oceneni_2311102006_spu",
+  1,
+  "pub",
+  "sport",
+  212,
+  "pqcz212"
+ ],
+ [
+  "Sport",
+  "Jaké číslo nosil Jaromír Jágr na dresu Pittsburghu?",
+  [
+   "68",
+   "99",
+   "39",
+   "88"
+  ],
+  "Pittsburgh na jeho počest vyřadil číslo 68 ze své sady dresů.",
+  "irozhlas.cz",
+  "https://www.irozhlas.cz/sport/hokej/hokej-nhl-pittsburgh-penguins-jaromir-jagr-68-dres-oceneni_2311102006_spu",
+  1,
+  "pub",
+  "sport",
+  213,
+  "pqcz213"
+ ],
+ [
+  "Tradice a řemesla",
+  "Co se podle vánoční tradice schovává pod talíř, aby doma nechyběly peníze?",
+  [
+   "Rybí šupina",
+   "Větvička jmelí",
+   "Jablečné jadérko",
+   "Kousek vosku"
+  ],
+  "Šupina pod talířem nebo ubrusem má zajistit dostatek peněz v příštím roce.",
+  "kudyznudy.cz",
+  "https://www.kudyznudy.cz/aktuality/patky-z-vanocek-a-sekera-pod-stolem-stedry-den-je",
+  1,
+  "pub",
+  "craft",
+  214,
+  "pqcz214"
+ ],
+ [
+  "Tradice a řemesla",
+  "Z čeho se tradičně vyrábějí štědrovečerní lodičky se svíčkou?",
+  [
+   "Ze skořápek vlašských ořechů",
+   "Z půlek jablek",
+   "Z kaštanových slupek",
+   "Z šišek"
+  ],
+  "Do půlky ořechové skořápky se upevní malá svíčka a lodička se pustí po vodě.",
+  "kudyznudy.cz",
+  "https://www.kudyznudy.cz/aktuality/patky-z-vanocek-a-sekera-pod-stolem-stedry-den-je",
+  1,
+  "pub",
+  "craft",
+  215,
+  "pqcz215"
+ ],
+ [
+  "Čeština",
+  "Které z těchto slov je příbuzné s vyjmenovaným slovem „bylina“?",
+  [
+   "Býložravec",
+   "Bytovka",
+   "Bystřina",
+   "Obyvatel"
+  ],
+  "Býložravec se živí rostlinami. Název souvisí s býlím a bylinami.",
+  "m.prirucka.ujc.cas.cz",
+  "https://m.prirucka.ujc.cas.cz/?id=100",
+  2,
+  "pub",
+  "words",
+  216,
+  "pqcz216"
+ ],
+ [
+  "Čeština",
+  "Která věta má správnou interpunkci při prostém výčtu?",
+  [
+   "Koupím chléb, sýr a máslo.",
+   "Koupím chléb, sýr, a máslo.",
+   "Koupím chléb sýr, a máslo.",
+   "Koupím chléb sýr a máslo."
+  ],
+  "Položky výčtu oddělujeme čárkou, před posledním slučovacím „a“ ji nepíšeme.",
+  "prirucka.ujc.cas.cz",
+  "https://prirucka.ujc.cas.cz/?id=153",
+  1,
+  "pub",
+  "words",
+  217,
+  "pqcz217"
+ ],
+ [
+  "Země a vesmír",
+  "Kterou českou pohádkovou postavičku si astronaut Andrew Feustel vybral jako maskota pro let raketoplánem Endeavour?",
+  [
+   "Krtečka",
+   "Rumcajse",
+   "Maxipsa Fíka",
+   "Hurvínka"
+  ],
+  "Na oběžnou dráhu se vydal plyšový Krteček. Feustel má přes svou ženu vazby na Česko.",
+  "esa.int",
+  "https://www.esa.int/cs/articles/mascot-krtecek",
+  1,
+  "pub",
+  "earth",
+  218,
+  "pqcz218"
+ ],
+ [
+  "Země a vesmír",
+  "Který meteorický roj pozorujeme v srpnu díky prachu z komety Swift–Tuttle?",
+  [
+   "Perseidy",
+   "Leonidy",
+   "Geminidy",
+   "Orionidy"
+  ],
+  "Meteory zdánlivě vylétají ze souhvězdí Persea, odtud název roje.",
+  "astro.cz",
+  "https://www.astro.cz/apod/ap250812.html",
+  2,
+  "pub",
+  "earth",
+  219,
+  "pqcz219"
+ ],
+ [
+  "Země a vesmír",
+  "Které planetě se podle doby její viditelnosti říká jitřenka nebo večernice?",
+  [
+   "Venuši",
+   "Marsu",
+   "Jupiteru",
+   "Saturnu"
+  ],
+  "Jasnou Venuši můžeš podle její polohy spatřit před východem nebo po západu Slunce.",
+  "planety.astro.cz",
+  "https://planety.astro.cz/venuse/1913-venuse",
+  1,
+  "pub",
+  "earth",
+  220,
+  "pqcz220"
+ ],
+ [
+  "Živý svět",
+  "Která žlutá až oranžová barviva v listech přes léto překrývá zelený chlorofyl?",
+  [
+   "Karotenoidy",
+   "Melaniny",
+   "Hemoglobiny",
+   "Chitiny"
+  ],
+  "Karotenoidy jsou v listech i v létě. Podzimní úbytek chlorofylu je zviditelní.",
+  "prirodovedci.cz",
+  "https://www.prirodovedci.cz/zeptejte-se-prirodovedcu/181",
+  2,
+  "pub",
+  "life",
+  221,
+  "pqcz221"
+ ],
+ [
+  "Věda a technika",
+  "Jaký objev přinesl Jaroslavu Heyrovskému Nobelovu cenu za chemii?",
+  [
+   "Polarografie",
+   "Chromatografie",
+   "Rentgenové záření",
+   "Elektromagnetická indukce"
+  ],
+  "Za objev a rozvoj polarografie získal český chemik Nobelovu cenu v roce 1959.",
+  "avcr.cz",
+  "https://www.avcr.cz/cs/pro-verejnost/aktuality/Ustav-fyzikalni-chemie-J.-Heyrovskeho-zkracuje-nazev-a-vstupuje-do-nove-ery/",
+  2,
+  "pub",
+  "science",
+  222,
+  "pqcz222"
+ ],
+ [
+  "Osobnosti",
+  "Jakou hodnost zastával přírodovědec Gregor Johann Mendel v klášteře na Starém Brně?",
+  [
+   "Opat",
+   "Kardinál",
+   "Arcibiskup",
+   "Papež"
+  ],
+  "Mendel působil také jako učitel a šlechtitel. Roku 1868 se stal opatem.",
+  "ziva.avcr.cz",
+  "https://www.ziva.avcr.cz/2012-6/gregor-johann-mendel-zivotni-osudy-a-jeho-pusobeni-na-morave.html",
+  2,
+  "pub",
+  "people",
+  223,
+  "pqcz223"
+ ],
+ [
+  "Města a kraje",
+  "Jaké zvíře visí na brněnské Staré radnici pod přezdívkou brněnský drak?",
+  [
+   "Krokodýl",
+   "Varan",
+   "Žralok",
+   "Krajta"
+  ],
+  "O vycpaného krokodýla se starají odborníci z Moravského zemského muzea.",
+  "cosedeje.brno.cz",
+  "https://cosedeje.brno.cz/w/stara-radnice-se-opravuje-krokodyl-se-odstehoval",
+  1,
+  "pub",
+  "places",
+  224,
+  "pqcz224"
+ ],
+ [
+  "Památky",
+  "Čím bývala dnešní multifunkční aula Gong v ostravských Dolních Vítkovicích?",
+  [
+   "Plynojemem",
+   "Vodojemem",
+   "Uhelnou šachtou",
+   "Vysokou pecí"
+  ],
+  "Původní plynojem se proměnil v aulu podle projektu architekta Josefa Pleskota.",
+  "encyklopedie.ostrava.cz",
+  "https://encyklopedie.ostrava.cz/home-mmo/?acc=profil_udalosti&load=1480&qc=&qs=&qy=",
+  2,
+  "pub",
+  "heritage",
+  225,
+  "pqcz225"
  ]
 ]

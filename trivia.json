@@ -4948,5 +4948,455 @@
   "world",
   425,
   "pqcz425"
+ ],
+ [
+  "Česká příroda",
+  "U symbolického pramene které řeky v Krkonoších najdeš řadu městských erbů?",
+  [
+   "Labe",
+   "Vltavy",
+   "Moravy",
+   "Odry"
+  ],
+  "Erby připomínají 26 větších měst, kterými Labe protéká.",
+  "qr.krnap.cz",
+  "https://qr.krnap.cz/pramen-labe/",
+  1,
+  "pub",
+  "nature",
+  426,
+  "pqcz426"
+ ],
+ [
+  "Česká příroda",
+  "Který šumavský prales je chráněný už od roku 1858?",
+  [
+   "Boubínský",
+   "Žofínský",
+   "Mionší",
+   "Žákova hora"
+  ],
+  "Jádro Boubínského pralesa patří k nejdéle chráněným lesům u nás.",
+  "npsumava.cz",
+  "https://www.npsumava.cz/vylet/boubinsky-prales/",
+  2,
+  "pub",
+  "nature",
+  427,
+  "pqcz427"
+ ],
+ [
+  "Literatura",
+  "Nad Plešným jezerem na Šumavě stojí pomník spisovatele. Koho připomíná?",
+  [
+   "Adalberta Stiftera",
+   "Karla Klostermanna",
+   "Oty Pavla",
+   "Jaroslava Haška"
+  ],
+  "Pomník nad jezerem připomíná Stiftera, rodáka z nedaleké Horní Plané.",
+  "npsumava.cz",
+  "https://www.npsumava.cz/wp-content/uploads/2019/06/sg4_vrba.pdf",
+  4,
+  "pub",
+  "books",
+  428,
+  "pqcz428"
+ ],
+ [
+  "Česká příroda",
+  "Jak se jmenuje řeka, kterou na Šumavě společně vytvoří Vydra a Křemelná?",
+  [
+   "Otava",
+   "Úhlava",
+   "Lužnice",
+   "Blanice"
+  ],
+  "Pod soutokem už obě řeky pokračují jako Otava.",
+  "plzen.rozhlas.cz",
+  "https://plzen.rozhlas.cz/sumavska-reka-otava-kouzlo-divoke-prirody-i-drama-rozstrilenych-vesnic-6716144?print=1",
+  2,
+  "pub",
+  "nature",
+  429,
+  "pqcz429"
+ ],
+ [
+  "Dějiny",
+  "Co se kdysi tajně vyrábělo v Koněpruských jeskyních u Berouna?",
+  [
+   "Falešné mince",
+   "Střelný prach",
+   "Porcelán",
+   "Skleněné korále"
+  ],
+  "V jeskyních byly objeveny stopy po penězokazecké dílně.",
+  "hradec.rozhlas.cz",
+  "https://hradec.rozhlas.cz/konepruske-jeskyne-si-muzete-projit-s-baterkou-a-posvitit-si-na-nejkrasnejsi-7437809",
+  4,
+  "pub",
+  "past",
+  430,
+  "pqcz430"
+ ],
+ [
+  "Česká příroda",
+  "Jak hluboká je Macocha od horního můstku po hladinu dolního jezírka?",
+  [
+   "Asi 138 metrů",
+   "Asi 40 metrů",
+   "Asi 280 metrů",
+   "Asi 510 metrů"
+  ],
+  "Často uváděných 138 metrů končí u hladiny. Pod vodou propast ještě pokračuje.",
+  "radiozurnal.rozhlas.cz",
+  "https://radiozurnal.rozhlas.cz/vite-kdo-jako-prvni-sestoupil-do-macochy-bylo-pred-290-lety-6282657",
+  2,
+  "pub",
+  "nature",
+  431,
+  "pqcz431"
+ ],
+ [
+  "Věda a technika",
+  "Který plyn způsobuje bublání takzvaných bahenních sopek v rezervaci Soos?",
+  [
+   "Oxid uhličitý",
+   "Vodík",
+   "Kyslík",
+   "Helium"
+  ],
+  "Mofety jsou vývěry oxidu uhličitého, který stoupá puklinami z hlubin.",
+  "sever.rozhlas.cz",
+  "https://sever.rozhlas.cz/mocne-vrstvy-raseliny-mohou-bublat-diky-mofetam-prirodni-rezervaci-najdete-u-9634226",
+  2,
+  "pub",
+  "science",
+  432,
+  "pqcz432"
+ ],
+ [
+  "Jídlo a pití",
+  "Jak se u výčepu říká klasickému způsobu načepování piva na jeden zátah s vrstvou pěny?",
+  [
+   "Hladinka",
+   "Šnyt",
+   "Mlíko",
+   "Čochtan"
+  ],
+  "Hladinka je běžná plná sklenice čepovaná najednou. Ostatní styly se liší podílem pěny a piva.",
+  "praha.rozhlas.cz",
+  "https://praha.rozhlas.cz/spravna-teplota-piva-je-zaklad-rika-mistr-sveta-v-jeho-cepovani-7418408",
+  1,
+  "pub",
+  "food",
+  433,
+  "pqcz433"
+ ],
+ [
+  "Města a kraje",
+  "Proč se tvarůžkům z Loštic říká olomoucké?",
+  [
+   "Prodávaly se na velkých trzích v Olomouci",
+   "Obsahují sůl z olomouckého dolu",
+   "Mají tvar olomouckého znaku",
+   "Smějí se vyrábět jen přímo v Olomouci"
+  ],
+  "Na olomoucké trhy přiváželi své sýry drobní výrobci z okolí.",
+  "olomouc.rozhlas.cz",
+  "https://olomouc.rozhlas.cz/tvaruzkove-zakusky-syrecky-najdete-nove-i-v-cukrarne-v-losticich-7418624",
+  2,
+  "pub",
+  "places",
+  434,
+  "pqcz434"
+ ],
+ [
+  "Jídlo a pití",
+  "Které ostré koření můžeš vedle medu najít v tradičním pardubickém perníku?",
+  [
+   "Pepř",
+   "Chilli",
+   "Křen",
+   "Wasabi"
+  ],
+  "Do kořeněného těsta na perník se přidávala i trocha pepře.",
+  "pardubice.rozhlas.cz",
+  "https://pardubice.rozhlas.cz/k-pardubicim-patri-pernik-uz-peknych-par-stoleti-cukrar-pavel-janos-stary-recept-8129742",
+  2,
+  "pub",
+  "food",
+  435,
+  "pqcz435"
+ ],
+ [
+  "Jídlo a pití",
+  "Co na Valašsku dostaneš, když ti při pečení frgálů nabídnou hruščák?",
+  [
+   "Koláč s hruškovou náplní",
+   "Sklenku hruškovice",
+   "Hruškový kompot",
+   "Horký ovocný mošt"
+  ],
+  "Na náplň se používají sušené hrušky a navrch přijde máslová drobenka.",
+  "brno.rozhlas.cz",
+  "https://brno.rozhlas.cz/valasske-frgaly-7903503",
+  1,
+  "pub",
+  "food",
+  436,
+  "pqcz436"
+ ],
+ [
+  "Jídlo a pití",
+  "Co dává tradičnímu krkonošskému kyselu jeho typickou chuť i hustotu?",
+  [
+   "Chlebový kvásek",
+   "Kefír",
+   "Rajský protlak",
+   "Jablečný ocet"
+  ],
+  "Kvásek se rozmíchá ve vodě a nechá se v polévce provařit.",
+  "regiony.rozhlas.cz",
+  "https://regiony.rozhlas.cz/zasyti-a-zachutna-krkonosske-kyselo-z-chleboveho-kvasku-doporucuje-josef-kopecky-7426562",
+  2,
+  "pub",
+  "food",
+  437,
+  "pqcz437"
+ ],
+ [
+  "Jídlo a pití",
+  "Na stole jsou lokše. Co budeš jíst?",
+  [
+   "Tenké bramborové placky",
+   "Kynuté ovocné knedlíky",
+   "Nudle s tvarohem",
+   "Pečené taštičky s masem"
+  ],
+  "Lokše se nejčastěji připravují z vařených brambor.",
+  "budejovice.rozhlas.cz",
+  "https://budejovice.rozhlas.cz/5-receptu-z-klasicke-slovenske-kuchyne-7059281",
+  1,
+  "pub",
+  "food",
+  438,
+  "pqcz438"
+ ],
+ [
+  "Čeština",
+  "Pekařka na Chodsku řekne, že jde merhovat. Co bude dělat?",
+  [
+   "Zdobit koláče",
+   "Roztápět pec",
+   "Prosévat mouku",
+   "Zadělávat těsto"
+  ],
+  "Při merhování se na koláčích vytvářejí vzory například z máku a povidel.",
+  "regiony.rozhlas.cz",
+  "https://regiony.rozhlas.cz/chodskych-kolacu-pecou-v-boricke-pekarne-na-chodske-slavnosti-celkem-11-tisic-8036101",
+  4,
+  "pub",
+  "words",
+  439,
+  "pqcz439"
+ ],
+ [
+  "Čeština",
+  "Pro které jídlo se místy používá název kucmoch?",
+  [
+   "Škubánky",
+   "Krupicová kaše",
+   "Bramboračka",
+   "Hrachová polévka"
+  ],
+  "Kucmoch je krajové označení bramborových škubánků.",
+  "vary.rozhlas.cz",
+  "https://vary.rozhlas.cz/bramborove-skubanky-6726725",
+  2,
+  "pub",
+  "words",
+  440,
+  "pqcz440"
+ ],
+ [
+  "Osobnosti",
+  "Který herec vyhrál úplně první českou řadu StarDance v roce 2006?",
+  [
+   "Roman Vojtek",
+   "Jiří Langmajer",
+   "Pavel Kříž",
+   "Jan Révai"
+  ],
+  "Prvním českým králem tanečního parketu se stal Roman Vojtek.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/vse-o-ct/specialy/stardance-2026/roman-vojtek-vitez-i-rocniku-stardance-2006/",
+  4,
+  "pub",
+  "people",
+  441,
+  "pqcz441"
+ ],
+ [
+  "Osobnosti",
+  "Kdo provázel televizní soutěží Kufr s pěti soutěžícími a pěti hosty?",
+  [
+   "Pavel Zedníček",
+   "Marek Eben",
+   "Aleš Háma",
+   "Jan Kraus"
+  ],
+  "Moderátorem Kufru byl Pavel Zedníček, známý také pod přezdívkou Čmaňa.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/tv-program/21.04.2000/",
+  2,
+  "pub",
+  "people",
+  442,
+  "pqcz442"
+ ],
+ [
+  "Jídlo a pití",
+  "Ve které televizní soutěži hodnotili výtvory amatérů Josef Maršálek a Míša Landová?",
+  [
+   "Peče celá země",
+   "Prostřeno!",
+   "MasterChef Česko",
+   "Na nože!"
+  ],
+  "Oba zasedli v porotě třetí řady soutěže domácích pekařů a cukrářů.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/vse-o-ct/pro-media/do-treti-rady-pece-cela-zeme-se-prihlasil-rekordni-pocet-soutezicich-vybrani-se-predstavi-jiz-6-ledna/",
+  1,
+  "pub",
+  "food",
+  443,
+  "pqcz443"
+ ],
+ [
+  "Věda a technika",
+  "Který pořad o přírodních jevech spojuje Maroše Kramára a Vladimíra Kořena?",
+  [
+   "Zázraky přírody",
+   "Toulavá kamera",
+   "Planeta Yó",
+   "Objektiv"
+  ],
+  "Dvojice v Zázracích přírody předvádí pokusy a vysvětluje přírodní jevy.",
+  "ct24.ceskatelevize.cz",
+  "https://ct24.ceskatelevize.cz/clanek/media/zazraky-prirody-odhali-stejnojmenny-porad-ct-171982",
+  1,
+  "pub",
+  "science",
+  444,
+  "pqcz444"
+ ],
+ [
+  "Jídlo a pití",
+  "Jak se jmenuje pořad o vaření, v němž se potkali Filip Sajler a Ondřej Slanina?",
+  [
+   "Kluci v akci",
+   "Herbář",
+   "Ano, šéfe!",
+   "Hobby naší doby"
+  ],
+  "Sajler a Slanina tvořili původní kuchařskou dvojici Kluků v akci.",
+  "eshop.ceskatelevize.cz",
+  "https://eshop.ceskatelevize.cz/kluci-v-akci-20-let/",
+  1,
+  "pub",
+  "food",
+  445,
+  "pqcz445"
+ ],
+ [
+  "Osobnosti",
+  "Který moderátor si zve hosty do Všechnopárty?",
+  [
+   "Karel Šíp",
+   "Jan Kraus",
+   "Karel Černoch",
+   "Petr Nárožný"
+  ],
+  "Všechnopárty je televizní talk show Karla Šípa.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/10090925908-vsechnoparty/",
+  1,
+  "pub",
+  "people",
+  446,
+  "pqcz446"
+ ],
+ [
+  "Film a televize",
+  "Který herec si v Četnických humoreskách zahrál Arazíma?",
+  [
+   "Tomáš Töpfer",
+   "Ivan Trojan",
+   "Viktor Preiss",
+   "Ondřej Vetchý"
+  ],
+  "Töpferův seriálový četník měl předlohu ve skutečném příslušníkovi četnictva.",
+  "ct24.ceskatelevize.cz",
+  "https://ct24.ceskatelevize.cz/clanek/regiony/cetnik-arazim-ktery-inspiroval-serialove-humoresky-se-dockal-pametni-desky-106215",
+  2,
+  "pub",
+  "film",
+  447,
+  "pqcz447"
+ ],
+ [
+  "Film a televize",
+  "Kam má doletět česká výprava v satirickém seriálu Kosmo?",
+  [
+   "Na Měsíc",
+   "Na Mars",
+   "Na Venuši",
+   "K Saturnu"
+  ],
+  "Posádka v seriálu bojuje o prvenství Slovanů na Měsíci.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/11276561613-kosmo/",
+  2,
+  "pub",
+  "film",
+  448,
+  "pqcz448"
+ ],
+ [
+  "Film a televize",
+  "Jak se jmenuje hospoda, ve které se schází parta ze seriálu MOST!?",
+  [
+   "Severka",
+   "U Kalicha",
+   "U Dvou koček",
+   "Na Růžku"
+  ],
+  "Zákaz vstupu do Severky je pro Luďka jedním z mnoha problémů.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/10995220806-most/",
+  1,
+  "pub",
+  "film",
+  449,
+  "pqcz449"
+ ],
+ [
+  "Film a televize",
+  "Co si Létající Čestmír přinesl z Planety květin?",
+  [
+   "Semínka",
+   "Kouzelnou hůlku",
+   "Zlatý prsten",
+   "Pár křídel"
+  ],
+  "Ze semínek vyrostly květiny s neobyčejnými účinky.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/898640-letajici-cestmir/",
+  2,
+  "pub",
+  "film",
+  450,
+  "pqcz450"
  ]
 ]

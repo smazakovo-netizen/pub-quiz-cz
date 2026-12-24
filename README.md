@@ -20,3 +20,7 @@ Node.js 24, npm. Pro rychlou zkoušku stačí `node preview.mjs` a http://127.0.
 Řešení se neposílají před uzavřením otázky. Repozitář je veřejný včetně banky, takže prohlížením zdrojového kódu lze zjistit odpovědi. Hra není určena pro soutěže o ceny. Pravidla a zpracování údajů jsou na úvodní stránce. Kód hry sdílej jen se spoluhráči.
 
 Základem je Pub Quiz b7dad9214098361d09561e71b10c0e4e7517331a. QR kód vzniká lokálně pomocí qrcode-generator (MIT, licence ve skriptech). Licence písem Montserrat a Open Sans jsou v kořenovém adresáři.
+
+## Kontrola rozhraní
+
+Po `npm ci` a `npx playwright install chromium` spusť v jednom terminálu `npm run preview` a v druhém `node browser-test.mjs`. Test používá jedině lokální adresu, dva oddělené kontexty (320 a 390 px) a okno TV 1280 × 720. Je samostatný a není součástí npm test. V prostředí s diskem jen pro čtení nebylo možné Chromium spustit.

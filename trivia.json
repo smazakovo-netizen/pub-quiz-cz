@@ -3148,5 +3148,455 @@
   "world",
   325,
   "pqcz325"
+ ],
+ [
+  "Čeština",
+  "Které české rčení má podobný význam jako „nosit sovy do Athén“?",
+  [
+   "Nosit dříví do lesa",
+   "Házet hrách na zeď",
+   "Kupovat zajíce v pytli",
+   "Chodit kolem horké kaše"
+  ],
+  "V obou případech nosíš něco tam, kde je toho už dost.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/co-znamena-rceni-nosit-sovy-do-athen-7602730",
+  2,
+  "pub",
+  "words",
+  326,
+  "pqcz326"
+ ],
+ [
+  "Dějiny",
+  "Který předmět z antického příběhu je příkladem danajského daru?",
+  [
+   "Trojský kůň",
+   "Ariadnina nit",
+   "Zlaté rouno",
+   "Achillův štít"
+  ],
+  "Zdánlivě vítaný dar přinesl Trójanům zkázu. Uvnitř koně se skrývali bojovníci.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/co-znamena-a-jaky-puvod-ma-rceni-danajsky-dar-8233638",
+  2,
+  "pub",
+  "past",
+  327,
+  "pqcz327"
+ ],
+ [
+  "Literatura",
+  "Co se v řecké báji pokaždé skutálelo Sisyfovi zpátky dolů?",
+  [
+   "Balvan",
+   "Zlaté jablko",
+   "Sud",
+   "Kolo od vozu"
+  ],
+  "Sisyfos začínal stále znovu. Odtud výraz pro nekonečnou marnou práci.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/sisyfovska-prace-7602676",
+  1,
+  "pub",
+  "books",
+  328,
+  "pqcz328"
+ ],
+ [
+  "Tradice a řemesla",
+  "U kterého řemeslníka bys našel luby z rčení „mít něco za lubem“?",
+  [
+   "U mlynáře",
+   "U kováře",
+   "U ševce",
+   "U krejčího"
+  ],
+  "Luby byly kruhové bednění okolo mlýnských kamenů. Za ním se zachytávala mouka.",
+  "olomouc.rozhlas.cz",
+  "https://olomouc.rozhlas.cz/historie-skryta-ve-frazeologii-6387200",
+  4,
+  "pub",
+  "craft",
+  329,
+  "pqcz329"
+ ],
+ [
+  "Čeština",
+  "Kam tě v Brně posílají, když ti poradí „sedni na šalinu“?",
+  [
+   "Do tramvaje",
+   "Do trolejbusu",
+   "Do vlaku",
+   "Na přívoz"
+  ],
+  "Šalina je brněnské označení tramvaje. Ty první v Brně táhli koně.",
+  "junior.rozhlas.cz",
+  "https://junior.rozhlas.cz/prvni-tramvaje-zacaly-jezdit-v-brne-proc-se-jim-rika-saliny-9369926",
+  1,
+  "pub",
+  "words",
+  330,
+  "pqcz330"
+ ],
+ [
+  "Jídlo a pití",
+  "Jakou přílohu dostaneš, když ti někdo uvaří erteple?",
+  [
+   "Brambory",
+   "Kroupy",
+   "Fazole",
+   "Kedlubny"
+  ],
+  "Erteple, krumple i kobzole jsou krajová pojmenování brambor.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/erteple-krumple-a-kobzole-7292222",
+  1,
+  "pub",
+  "food",
+  331,
+  "pqcz331"
+ ],
+ [
+  "Tradice a řemesla",
+  "U stolu chybí šufánek. Co přineseš z kuchyně?",
+  [
+   "Naběračku",
+   "Vývrtku",
+   "Struhadlo",
+   "Cedník"
+  ],
+  "Šufánek nebo žufánek je naběračka s dlouhou rukojetí.",
+  "vary.rozhlas.cz",
+  "https://vary.rozhlas.cz/spojeni-delat-si-soufky-ma-puvod-v-nemcine-9360207",
+  2,
+  "pub",
+  "craft",
+  332,
+  "pqcz332"
+ ],
+ [
+  "Čeština",
+  "V pokoji se stmívá a kamarád z Moravy tě poprosí „Rožni!“ Co uděláš?",
+  [
+   "Rozsvítím",
+   "Zatáhnu závěsy",
+   "Zatopím",
+   "Zapálím gril"
+  ],
+  "V tomto významu je „rožni“ totéž co „rozsviť“.",
+  "olomouc.rozhlas.cz",
+  "https://olomouc.rozhlas.cz/mam-tedy-roznit-nebo-rozsvitit-aneb-kdyz-si-cesi-s-moravany-nerozumi-7554125",
+  1,
+  "pub",
+  "words",
+  333,
+  "pqcz333"
+ ],
+ [
+  "Čeština",
+  "Koho mají na Valašsku na mysli, když mluví o ogarovi?",
+  [
+   "Kluka",
+   "Dědečka",
+   "Kmotra",
+   "Souseda odnaproti"
+  ],
+  "Ogar patří mezi nářeční pojmenování chlapce, podobně jako synek.",
+  "olomouc.rozhlas.cz",
+  "https://olomouc.rozhlas.cz/hoch-kluk-ogar-synek-v-kazdem-nareci-se-chlapcum-rika-jinak-7605067",
+  1,
+  "pub",
+  "words",
+  334,
+  "pqcz334"
+ ],
+ [
+  "Čeština",
+  "Jak se česky říká pomalu popojíždějící koloně aut i moučníku z taženého těsta?",
+  [
+   "Štrúdl",
+   "Špalír",
+   "Větrník",
+   "Šáteček"
+  ],
+  "Štrúdl je závin, přeneseně také dlouhý zástup.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/strudl-7284605",
+  2,
+  "pub",
+  "words",
+  335,
+  "pqcz335"
+ ],
+ [
+  "Dějiny",
+  "Ke které minci ražené v Jáchymově sahají kořeny názvu dolar?",
+  [
+   "K tolaru",
+   "Ke groši",
+   "K dukátu",
+   "Ke krejcaru"
+  ],
+  "Jméno jáchymovského tolaru se v evropských jazycích postupně proměňovalo.",
+  "pardubice.rozhlas.cz",
+  "https://pardubice.rozhlas.cz/opravdu-ma-americky-dolar-puvod-v-ceskem-tolaru-7161200",
+  2,
+  "pub",
+  "past",
+  336,
+  "pqcz336"
+ ],
+ [
+  "Literatura",
+  "Čí pohádky se staly předlohou pro film Lotrando a Zubejda?",
+  [
+   "Karla Čapka",
+   "Jana Wericha",
+   "Boženy Němcové",
+   "Josefa Lady"
+  ],
+  "Film propojuje Velkou loupežnickou pohádku s pohádkou O princezně solimánské.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/125208-lotrando-a-zubejda/",
+  2,
+  "pub",
+  "books",
+  337,
+  "pqcz337"
+ ],
+ [
+  "Film a televize",
+  "Čím okouzlí král Miroslav Krasomilu v Pyšné princezně?",
+  [
+   "Zpívající květinou",
+   "Létajícím kobercem",
+   "Mluvícím zrcadlem",
+   "Skleněným střevíčkem"
+  ],
+  "Zpívající květina pomůže Miroslavovi získat si pyšnou princeznu.",
+  "art.ceskatelevize.cz",
+  "https://art.ceskatelevize.cz/kulturni-prehled/pysna-princezna/0CwD5",
+  1,
+  "pub",
+  "film",
+  338,
+  "pqcz338"
+ ],
+ [
+  "Film a televize",
+  "K čemu přirovná Maruška svou lásku k otci v pohádce Byl jednou jeden král…?",
+  [
+   "K soli",
+   "Ke zlatu",
+   "K medu",
+   "K chlebu"
+  ],
+  "Král se urazí a sůl zakáže. Teprve pak zjistí, jak moc v kuchyni chybí.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/16779-byl-jednou-jeden-kral/",
+  1,
+  "pub",
+  "film",
+  339,
+  "pqcz339"
+ ],
+ [
+  "Film a televize",
+  "Jak se jmenuje čert, který v pohádce Anděl Páně doprovází Petronela?",
+  [
+   "Uriáš",
+   "Marbuel",
+   "Janek",
+   "Belzebub"
+  ],
+  "Petronel se při plnění svého úkolu musí spolehnout na poťouchlého Uriáše.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/1099641378-andel-pane/",
+  1,
+  "pub",
+  "film",
+  340,
+  "pqcz340"
+ ],
+ [
+  "Film a televize",
+  "Kterou lidskou vlastnost hraje Jiřina Bohdalová v Nesmrtelné tetě?",
+  [
+   "Závist",
+   "Pýchu",
+   "Lenost",
+   "Lakotu"
+  ],
+  "Bohdalová za roli zosobněné Závisti získala ocenění.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/147519-nesmrtelna-teta/",
+  2,
+  "pub",
+  "film",
+  341,
+  "pqcz341"
+ ],
+ [
+  "Film a televize",
+  "Co přivolá kouzelná harfička ve Třech veteránech?",
+  [
+   "Hromotluky",
+   "Zlaté mince",
+   "Královskou hostinu",
+   "Létající koně"
+  ],
+  "Zatímco měšec dává zlaťáky, harfička umí vykouzlit siláky.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/1063991736-tri-veterani/",
+  2,
+  "pub",
+  "film",
+  342,
+  "pqcz342"
+ ],
+ [
+  "Literatura",
+  "Kdo doplní trojici z pohádky Princ a Večernice vedle Slunečníka a Měsíčníka?",
+  [
+   "Větrník",
+   "Deštník",
+   "Sněžník",
+   "Bouřlivák"
+  ],
+  "Filmový příběh vychází z pohádky O Měsíčníkovi, Slunečníkovi a Větrníkovi.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/19859-princ-a-vecernice/",
+  1,
+  "pub",
+  "books",
+  343,
+  "pqcz343"
+ ],
+ [
+  "Města a kraje",
+  "Na kterém pražském nábřeží se konají známé farmářské trhy na Náplavce u Palackého náměstí?",
+  [
+   "Na Rašínově",
+   "Na Masarykově",
+   "Na Smetanově",
+   "Na Dvořákově"
+  ],
+  "Náplavka na Rašínově nábřeží hostí vedle trhů také sportovní akce.",
+  "prague.eu",
+  "https://prague.eu/cs/objevujte/naplavka-rasinovo-nabrezi/",
+  2,
+  "pub",
+  "places",
+  344,
+  "pqcz344"
+ ],
+ [
+  "Města a kraje",
+  "Do které obce míří běžkaři na start Jizerské padesátky?",
+  [
+   "Do Bedřichova",
+   "Do Harrachova",
+   "Na Boží Dar",
+   "Do Špindlerova Mlýna"
+  ],
+  "Zázemí závodu je v Bedřichově v Jizerských horách.",
+  "liberec.rozhlas.cz",
+  "https://liberec.rozhlas.cz/jizerska-50-omezeny-vjezd-do-bedrichova-specialni-autobusy-pro-zavodniky-8679360",
+  1,
+  "pub",
+  "places",
+  345,
+  "pqcz345"
+ ],
+ [
+  "Sport",
+  "Při kterém závodě uslyšíš komentátora mluvit o překonání Taxisova příkopu?",
+  [
+   "Velká pardubická",
+   "Zlatá tretra",
+   "Jizerská padesátka",
+   "Pražský maraton"
+  ],
+  "Taxis patří k nejobávanějším překážkám pardubického dostihu.",
+  "plus.rozhlas.cz",
+  "https://plus.rozhlas.cz/zrusme-taxis-vyzyva-majitelka-koni-neni-nebezpecny-a-k-velke-pardubicke-patri-9089486",
+  1,
+  "pub",
+  "sport",
+  346,
+  "pqcz346"
+ ],
+ [
+  "Sport",
+  "Na jaké závody jdeš se vstupenkou na ostravskou Zlatou tretru?",
+  [
+   "Atletické",
+   "Plavecké",
+   "Cyklistické",
+   "Motocyklové"
+  ],
+  "Zlatá tretra je mezinárodní atletický mítink v Ostravě.",
+  "ostrava.rozhlas.cz",
+  "https://ostrava.rozhlas.cz/organizatori-zlate-tretry-ostrava-odtajnili-prvni-jmena-pristiho-rocniku-6956903",
+  1,
+  "pub",
+  "sport",
+  347,
+  "pqcz347"
+ ],
+ [
+  "Sport",
+  "Na kterém koni vyhrál Josef Váňa čtyřikrát Velkou pardubickou?",
+  [
+   "Na Železníkovi",
+   "Na Tiumenovi",
+   "Na Hegnusovi",
+   "Na Peruánovi"
+  ],
+  "Železník vyhrál počtvrté i přes pád svého jezdce během dostihu.",
+  "budejovice.rozhlas.cz",
+  "https://budejovice.rozhlas.cz/vitezove-velke-pardubicke-aneb-nezapomenutelny-josef-vana-s-zeleznikem-nebyl-9566670",
+  2,
+  "pub",
+  "sport",
+  348,
+  "pqcz348"
+ ],
+ [
+  "Dějiny",
+  "Jak se dostal klokan do historie fotbalových Bohemians?",
+  [
+   "Klub přivezl klokany z australského turné",
+   "První brankář byl Australan",
+   "Klub založili ošetřovatelé ze zoo",
+   "Byla to přezdívka trenéra"
+  ],
+  "Ze zájezdu do Austrálie si klub přivezl i živé klokany.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/obrazem-14-viteznych-micu-pro-bohemians-klokana-si-vrsovicky-klub-privezl-z-7242539",
+  1,
+  "pub",
+  "past",
+  349,
+  "pqcz349"
+ ],
+ [
+  "Osobnosti",
+  "Kdo se jako první Čech dostal na vrchol Mount Everestu?",
+  [
+   "Leopold Sulovský",
+   "Radek Jaroš",
+   "Josef Rakoncaj",
+   "Marek Holeček"
+  ],
+  "První český výstup na nejvyšší horu světa se podařil Leopoldu Sulovskému.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/prvnim-cechem-na-mount-everestu-byl-leopold-sulovsky-pod-vrcholem-si-zapalil-9531637",
+  2,
+  "pub",
+  "people",
+  350,
+  "pqcz350"
  ]
 ]

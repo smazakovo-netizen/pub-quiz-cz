@@ -3598,5 +3598,545 @@
   "people",
   350,
   "pqcz350"
+ ],
+ [
+  "Literatura",
+  "Pod kterou horou čeká podle pověsti vojsko, které vyrazí na pomoc české zemi v nejhorší chvíli?",
+  [
+   "Pod Blaníkem",
+   "Pod Řípem",
+   "Pod Radhoštěm",
+   "Pod Ještědem"
+  ],
+  "Příběh o blanických rytířích najdeš i v Jiráskových Starých pověstech českých.",
+  "plus.rozhlas.cz",
+  "https://plus.rozhlas.cz/existovali-blanicti-rytiri-je-krasny-mytus-a-dodnes-pritahuje-svou-magicnosti-8564458",
+  1,
+  "pub",
+  "books",
+  351,
+  "pqcz351"
+ ],
+ [
+  "Česká příroda",
+  "Na kterou horu podle pověsti vystoupil praotec Čech, aby se rozhlédl po nové vlasti?",
+  [
+   "Na Říp",
+   "Na Milešovku",
+   "Na Sněžku",
+   "Na Praděd"
+  ],
+  "Legenda o příchodu našich předků spojuje praotce Čecha s Řípem.",
+  "praha.rozhlas.cz",
+  "https://praha.rozhlas.cz/tak-dlouho-jsme-jezdili-kolem-az-jsme-chatu-na-ripu-prevzali-smeje-se-9515272?player=on",
+  1,
+  "pub",
+  "nature",
+  352,
+  "pqcz352"
+ ],
+ [
+  "Města a kraje",
+  "V Neumětelích ukazují návštěvníkům údajný hrob slavného koně. Jak se jmenoval?",
+  [
+   "Šemík",
+   "Železník",
+   "Bucefalos",
+   "Pegas"
+  ],
+  "Podle pověsti patřil Šemík Horymírovi a právě v Neumětelích skončila jeho poslední cesta.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/semikuv-hrob-v-neumetelich-oznacuje-velky-kamen-z-pradavneho-pohrebiste-i-7725348",
+  2,
+  "pub",
+  "places",
+  353,
+  "pqcz353"
+ ],
+ [
+  "Literatura",
+  "Kterého vladyku přelstila Šárka v pověsti o dívčí válce?",
+  [
+   "Ctirada",
+   "Bivoje",
+   "Horymíra",
+   "Kroka"
+  ],
+  "S příběhem Šárky a Ctirada je spojované i pražské údolí Divoká Šárka.",
+  "regiony.rozhlas.cz",
+  "https://regiony.rozhlas.cz/sarka-je-jmeno-pro-divku-i-pro-prirodni-park-na-okraji-hlavniho-mesta-7438414",
+  2,
+  "pub",
+  "books",
+  354,
+  "pqcz354"
+ ],
+ [
+  "Literatura",
+  "Jak se v pražské pověsti jmenuje prostředek, který oživí hliněného golema?",
+  [
+   "Šém",
+   "Golemův kámen",
+   "Mandragora",
+   "Grál"
+  ],
+  "Podle pověsti uměl rabín Löw uvést golema do pohybu pomocí šému.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/361-schuzka-golem-7939471",
+  1,
+  "pub",
+  "books",
+  355,
+  "pqcz355"
+ ],
+ [
+  "Osobnosti",
+  "Se kterou šlechtičnou se tradičně spojuje pověst o rožmberské bílé paní?",
+  [
+   "S Perchtou z Rožmberka",
+   "S Eliškou Přemyslovnou",
+   "S Anežkou Českou",
+   "S Kateřinou z Valdštejna"
+  ],
+  "Lidové vyprávění přisoudilo roli bílé paní Perchtě. Historická skutečnost je méně jasná.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/bilou-pani-se-stala-omylem-osudove-zeny-perchta-z-rozmberka-7805247",
+  2,
+  "pub",
+  "people",
+  356,
+  "pqcz356"
+ ],
+ [
+  "Města a kraje",
+  "Kam podle pověsti vyslala kněžna Libuše posly pro Přemysla Oráče?",
+  [
+   "Do Stadic",
+   "Do Libice",
+   "Do Kouřimi",
+   "Do Tetína"
+  ],
+  "Stadice leží poblíž Ústí nad Labem a příběh o oráči tam připomíná pomník.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/premysl-orac-byl-vyvolenym-knezny-libuse-ktera-se-rozhodla-vladnout-se-svym-9162721",
+  2,
+  "pub",
+  "places",
+  357,
+  "pqcz357"
+ ],
+ [
+  "Literatura",
+  "Kam podle českých lidových vyprávění ukládá vodník dušičky utopených?",
+  [
+   "Pod hrnečky",
+   "Do lastur",
+   "Do proutěných košů",
+   "Do vydlabaných vrb"
+  ],
+  "Vodník v pověstech střeží dušičky pod obrácenými hrnečky.",
+  "plzen.rozhlas.cz",
+  "https://plzen.rozhlas.cz/vodnik-v-lidove-vire-nasich-predku-9163450",
+  1,
+  "pub",
+  "books",
+  358,
+  "pqcz358"
+ ],
+ [
+  "Tradice a řemesla",
+  "Co slavíme v noci, které se říká filipojakubská nebo Valpuržina?",
+  [
+   "Pálení čarodějnic",
+   "Tři krále",
+   "Masopustní úterý",
+   "Dušičky"
+  ],
+  "Oba názvy se vztahují k noci z posledního dubna na první květen.",
+  "plus.rozhlas.cz",
+  "https://plus.rozhlas.cz/zivot-bez-ritualu-ktere-jej-kotvily-vede-k-vyhoreni-7904748",
+  2,
+  "pub",
+  "craft",
+  359,
+  "pqcz359"
+ ],
+ [
+  "Tradice a řemesla",
+  "Do kterého města podle lidové tradice na Zelený čtvrtek odlétají zvony?",
+  [
+   "Do Říma",
+   "Do Jeruzaléma",
+   "Do Betléma",
+   "Do Assisi"
+  ],
+  "Rčení vysvětluje, proč se o velikonočních svátcích zvony na čas odmlčí.",
+  "zlin.rozhlas.cz",
+  "https://zlin.rozhlas.cz/zvony-odletaji-do-rima-na-zelenem-ctvrtku-neni-nic-zeleneho-patri-mu-bila-barva-7057148",
+  1,
+  "pub",
+  "craft",
+  360,
+  "pqcz360"
+ ],
+ [
+  "Tradice a řemesla",
+  "Co dívce podle lidové pověry předpovídala barborka rozkvetlá přesně na Štědrý den?",
+  [
+   "Svatbu v příštím roce",
+   "Cestu za moře",
+   "Dědictví",
+   "Bohatou úrodu obilí"
+  ],
+  "Větvička třešně měla svým květem ohlásit příchod ženicha.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/nezapomente-na-barborky-symbolika-rceni-i-navod-jak-je-nechat-rozkvest-ve-7534651",
+  2,
+  "pub",
+  "craft",
+  361,
+  "pqcz361"
+ ],
+ [
+  "Tradice a řemesla",
+  "Kterou zábavou se dříve končila taneční sezóna před adventem?",
+  [
+   "Kateřinskou",
+   "Josefskou",
+   "Svatojánskou",
+   "Štěpánskou"
+  ],
+  "Kateřinská zábava bývala poslední před adventem. Muzikanti při ní pochovávali basu.",
+  "plzen.rozhlas.cz",
+  "https://plzen.rozhlas.cz/zenske-pravo-o-zabavach-na-svatou-katerinu-9578551",
+  4,
+  "pub",
+  "craft",
+  362,
+  "pqcz362"
+ ],
+ [
+  "Čeština",
+  "Jak pokračuje pranostika „Lucie noci upije…“?",
+  [
+   "Ale dne nepřidá",
+   "A den se prodlouží",
+   "A zimu zažene",
+   "A sníh se rozpustí"
+  ],
+  "Pranostika se vztahuje k prosincovému svátku Lucie a změnám času západu Slunce.",
+  "plus.rozhlas.cz",
+  "https://plus.rozhlas.cz/svata-lucie-noci-upije-ale-dne-neprida-k-vysvetleni-pranostiky-potrebujete-8639493",
+  1,
+  "pub",
+  "words",
+  363,
+  "pqcz363"
+ ],
+ [
+  "Čeština",
+  "Kdo podle pranostiky vylézá na svatého Jiří z děr?",
+  [
+   "Hadi a štíři",
+   "Jezevci a krtci",
+   "Myši a plši",
+   "Ještěrky a slepýši"
+  ],
+  "Říkanka využívá rým Jiří a štíři. Skutečné probouzení zvířat závisí na počasí.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/na-svateho-jiri-expedice-o-zivote-a-jarnich-aktivitach-plazu-8729734",
+  1,
+  "pub",
+  "words",
+  364,
+  "pqcz364"
+ ],
+ [
+  "Čeština",
+  "Na jak dlouho slibuje déšť známá pranostika o Medardově kápi?",
+  [
+   "Na čtyřicet dnů",
+   "Na týden",
+   "Na tři neděle",
+   "Na sto dní"
+  ],
+  "„Medardova kápě, čtyřicet dnů kape“ je lidová pranostika, nikoli spolehlivá předpověď.",
+  "praha.rozhlas.cz",
+  "https://praha.rozhlas.cz/cerven-v-pranostikach-9623503",
+  1,
+  "pub",
+  "words",
+  365,
+  "pqcz365"
+ ],
+ [
+  "Věda a technika",
+  "Do fialového výluhu z červeného zelí kápneš citronovou šťávu. Kam se posune barva?",
+  [
+   "K červené",
+   "K zelené",
+   "K modré",
+   "K černé"
+  ],
+  "Zelné barvivo funguje jako ukazatel kyselosti. V kyselém prostředí zčervená.",
+  "prirodovedci.cz",
+  "https://www.prirodovedci.cz/zeptejte-se-prirodovedcu/167",
+  1,
+  "pub",
+  "science",
+  366,
+  "pqcz366"
+ ],
+ [
+  "Věda a technika",
+  "Proč má bezmračná denní obloha modrou barvu?",
+  [
+   "Vzduch více rozptyluje modré světlo",
+   "Odráží se v ní oceány",
+   "Kyslík svítí modře",
+   "Slunce vysílá jen modré světlo"
+  ],
+  "Kratší vlnové délky se v atmosféře rozptylují silněji než červené světlo.",
+  "prirodovedci.cz",
+  "https://www.prirodovedci.cz/zeptejte-se-prirodovedcu/174",
+  1,
+  "pub",
+  "science",
+  367,
+  "pqcz367"
+ ],
+ [
+  "Živý svět",
+  "Kdo z běžných komárů nás v létě štípe a saje krev?",
+  [
+   "Jen samičky",
+   "Jen samečci",
+   "Obě pohlaví",
+   "Jen larvy"
+  ],
+  "Krev sají samičky. Samečci získávají potravu z rostlin.",
+  "prirodovedci.cz",
+  "https://www.prirodovedci.cz/zeptejte-se-prirodovedcu/372",
+  1,
+  "pub",
+  "life",
+  368,
+  "pqcz368"
+ ],
+ [
+  "Jídlo a pití",
+  "Který plyn vytváří bublinky, díky nimž těsto s droždím nabude?",
+  [
+   "Oxid uhličitý",
+   "Kyslík",
+   "Vodík",
+   "Dusík"
+  ],
+  "Kvasinky mění cukry na alkohol a oxid uhličitý, který zůstává v těstě.",
+  "plzen.rozhlas.cz",
+  "https://plzen.rozhlas.cz/drozdi-dela-uz-pres-160-let-kouzla-s-pecenim-ceskych-buchet-dezertu-i-knedliku-7592215",
+  2,
+  "pub",
+  "food",
+  369,
+  "pqcz369"
+ ],
+ [
+  "Živý svět",
+  "Odkud získávají plameňáci barviva pro růžové peří?",
+  [
+   "Z potravy",
+   "Ze slunečního záření",
+   "Ze soli v jezerech",
+   "Z červeného bahna na hnízdě"
+  ],
+  "Růžový až červený odstín způsobují karotenoidy přijaté v potravě.",
+  "olomouc.rozhlas.cz",
+  "https://olomouc.rozhlas.cz/co-ma-spolecneho-ptak-plamenak-a-flamenco-6379007",
+  1,
+  "pub",
+  "life",
+  370,
+  "pqcz370"
+ ],
+ [
+  "Živý svět",
+  "K čemu má slepýš křehký nejblíž, i když vypadá jako had?",
+  [
+   "K ještěrkám",
+   "K žížalám",
+   "K čolkům",
+   "K úhořům"
+  ],
+  "Slepýš je beznohá ještěrka. Hadovi se podobá tvarem těla.",
+  "junior.rozhlas.cz",
+  "https://junior.rozhlas.cz/je-slepys-had-muze-se-dozit-az-30-let-9160912",
+  1,
+  "pub",
+  "life",
+  371,
+  "pqcz371"
+ ],
+ [
+  "Živý svět",
+  "Včela se po návratu do úlu pustí do vrtivého tance. Co tím sděluje ostatním?",
+  [
+   "Směr a vzdálenost potravy",
+   "Stáří královny",
+   "Teplotu v úlu",
+   "Počet vylíhlých larev"
+  ],
+  "Podle natočení a průběhu tance poznají dělnice, kam a jak daleko letět.",
+  "liberec.rozhlas.cz",
+  "https://liberec.rozhlas.cz/jak-dlouha-je-cesta-od-ulu-ke-sklenici-medu-projdete-si-s-nami-sladkym-procesem-9497365",
+  2,
+  "pub",
+  "life",
+  372,
+  "pqcz372"
+ ],
+ [
+  "Živý svět",
+  "Která z těchto skupin savců zvládá skutečný aktivní let?",
+  [
+   "Netopýři",
+   "Poletuchy",
+   "Vakoveverky",
+   "Letuchy"
+  ],
+  "Netopýři mávají křídly. Ostatní uvedení savci dokážou vzduchem jen plachtit.",
+  "budejovice.rozhlas.cz",
+  "https://budejovice.rozhlas.cz/netopyri-jsou-jedini-savci-prizpusobeni-k-aktivnimu-letu-mnoho-druhu-zije-i-ve-8252373",
+  1,
+  "pub",
+  "life",
+  373,
+  "pqcz373"
+ ],
+ [
+  "Města a kraje",
+  "Které jihočeské město si připomíná vznik první kostky cukru?",
+  [
+   "Dačice",
+   "Třeboň",
+   "Tábor",
+   "Písek"
+  ],
+  "Kostkový cukr začala vyrábět rafinerie v Dačicích.",
+  "radiozurnal.rozhlas.cz",
+  "https://radiozurnal.rozhlas.cz/jak-cesi-osladili-zivot-celemu-svetu-6234689",
+  1,
+  "pub",
+  "places",
+  374,
+  "pqcz374"
+ ],
+ [
+  "Tradice a řemesla",
+  "Který drobný předmět proslavil továrníka Jindřicha Waldese a značku Koh-i-noor v oděvnictví?",
+  [
+   "Patentka",
+   "Zip",
+   "Náprstek",
+   "Špendlík"
+  ],
+  "Stiskací knoflík s písmeny K–I–N sloužil i jako obchodní symbol.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/1059-schuzka-kral-knofliku-7942308",
+  2,
+  "pub",
+  "craft",
+  375,
+  "pqcz375"
+ ],
+ [
+  "Osobnosti",
+  "Které zařízení zkoušel Josef Ressel v přístavu v Terstu?",
+  [
+   "Lodní šroub",
+   "Potápěčský zvon",
+   "Přílivovou elektrárnu",
+   "Radar"
+  ],
+  "Ressel se proslavil pokusy pohánět lodě pomocí otáčejícího se šroubu.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/josef-ressel-otci-deseti-deti-a-desitek-vynalezu-priznali-autorstvi-lodniho-9016335?player=on",
+  1,
+  "pub",
+  "people",
+  376,
+  "pqcz376"
+ ],
+ [
+  "Věda a technika",
+  "Které elektrické svítidlo zdokonalil František Křižík?",
+  [
+   "Obloukovou lampu",
+   "Zářivku",
+   "Halogenovou žárovku",
+   "Světelnou diodu"
+  ],
+  "Křižíkovo jméno je spojené s obloukovou lampou, v níž svítí elektrický oblouk.",
+  "sever.rozhlas.cz",
+  "https://sever.rozhlas.cz/ve-svitu-obloukove-lampy-vynalezce-frantisek-krizik-samalske-napisy-a-geneticke-9661279",
+  2,
+  "pub",
+  "science",
+  377,
+  "pqcz377"
+ ],
+ [
+  "Tradice a řemesla",
+  "K čemu sloužilo ruchadlo bratranců Veverkových?",
+  [
+   "K obracení půdy při orbě",
+   "K mlácení obilí",
+   "K lisování ovoce",
+   "K sečení trávy"
+  ],
+  "Ruchadlo usnadnilo orbu tím, že půdu při práci obracelo.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/bratranci-veverkovi-vynalezci-ruchadla-ktere-zmenilo-dejiny-zemreli-v-bide-8723983",
+  1,
+  "pub",
+  "craft",
+  378,
+  "pqcz378"
+ ],
+ [
+  "Osobnosti",
+  "Čím přispěl psychiatr Jan Janský k transfuzní medicíně?",
+  [
+   "Rozlišil čtyři krevní skupiny",
+   "Vynalezl injekční stříkačku",
+   "Objevil inzulin",
+   "Vyrobil první umělou chlopeň"
+  ],
+  "Janský dospěl k rozdělení krve do čtyř skupin při výzkumu duševně nemocných.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/jan-jansky-objevil-krevni-skupiny-a-posunul-transfuzi-krve-o-svetelne-roky-8964660",
+  2,
+  "pub",
+  "people",
+  379,
+  "pqcz379"
+ ],
+ [
+  "Dějiny",
+  "Co v Příměticích sestrojil Prokop Diviš pod názvem „povětrnostní mašina“?",
+  [
+   "Zařízení fungující jako bleskosvod",
+   "Anemometr",
+   "Větrný mlýn",
+   "Barometr"
+  ],
+  "Diviš chtěl strojem z roku 1754 ovlivňovat počasí. Zařízení fungovalo jako bleskosvod.",
+  "hradec.rozhlas.cz",
+  "https://hradec.rozhlas.cz/divisuv-meteorologicky-stroj-opatruji-i-s-jeho-rodnym-domkem-v-helvikovicich-u-7563686",
+  2,
+  "pub",
+  "past",
+  380,
+  "pqcz380"
  ]
 ]

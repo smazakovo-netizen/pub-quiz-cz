@@ -2698,5 +2698,455 @@
   "life",
   300,
   "pqcz300"
+ ],
+ [
+  "Za hranicemi",
+  "Na dovolené v EU potřebuješ pomoc. Které číslo je společné pro tísňové volání v celé Unii?",
+  [
+   "112",
+   "150",
+   "155",
+   "158"
+  ],
+  "Číslo 112 funguje napříč EU. Ostatní tři čísla jsou české národní linky.",
+  "hzscr.gov.cz",
+  "https://hzscr.gov.cz/documents/pozardomacnosti?disposition=attachment",
+  1,
+  "pub",
+  "world",
+  301,
+  "pqcz301"
+ ],
+ [
+  "Věda a technika",
+  "Co má mít chodec za šera mimo obec na neosvětlené krajnici viditelně na sobě?",
+  [
+   "Reflexní prvek",
+   "Pouze bílý oděv",
+   "Červenou čepici",
+   "Blikající světlo na hlavě"
+  ],
+  "Pravidlo vyžaduje retroreflexní materiál. Postačí například vhodně umístěná reflexní páska.",
+  "policie.gov.cz",
+  "https://policie.gov.cz/karlovarsky-kraj/videt-nestaci",
+  1,
+  "pub",
+  "science",
+  302,
+  "pqcz302"
+ ],
+ [
+  "Sport",
+  "Do jakého věku musí mít cyklista v Česku při jízdě na silnici přilbu?",
+  [
+   "Do 18 let",
+   "Do 10 let",
+   "Do 15 let",
+   "Do 21 let"
+  ],
+  "Povinnost platí pro mladší osmnácti let. BESIP doporučuje přilbu i dospělým.",
+  "besip.gov.cz",
+  "https://besip.gov.cz/Clanky/BESIP-a-CDV-na-veletrhu-e-SALON",
+  1,
+  "pub",
+  "sport",
+  303,
+  "pqcz303"
+ ],
+ [
+  "Čeština",
+  "Co podle pravidel ČD znamená označení „tichý oddíl“ pro vyřizování hovorů?",
+  [
+   "Telefonuje se mimo oddíl",
+   "Může se šeptat do telefonu",
+   "Volá se jen s odposlechem",
+   "Hovor smí trvat minutu"
+  ],
+  "V tichém oddíle se netelefonuje a vyzvánění má být vypnuté.",
+  "cd.cz",
+  "https://www.cd.cz/dalsi-sluzby/premiove-a-bonusove-sluzby/-26851/",
+  1,
+  "pub",
+  "words",
+  304,
+  "pqcz304"
+ ],
+ [
+  "Věda a technika",
+  "Čím se Pendolino přizpůsobuje průjezdu obloukem?",
+  [
+   "Naklápěním vozových skříní",
+   "Změnou rozchodu kol",
+   "Zkrácením podvozku",
+   "Zvednutím vnitřních kol"
+  ],
+  "Naklápěcí systém mění v zatáčce sklon vozové skříně.",
+  "cd.cz",
+  "https://www.cd.cz/old/TCD2007/7_11rako.htm",
+  1,
+  "pub",
+  "science",
+  305,
+  "pqcz305"
+ ],
+ [
+  "Dějiny",
+  "Která linka pražského metra začala vozit cestující jako první?",
+  [
+   "C",
+   "A",
+   "B",
+   "D"
+  ],
+  "První úsek linky C vedl z Kačerova na Sokolovskou, dnešní Florenc.",
+  "dpp.cz",
+  "https://www.dpp.cz/metro50/historie-prazskeho-metra-v-datech",
+  2,
+  "pub",
+  "past",
+  306,
+  "pqcz306"
+ ],
+ [
+  "Česká příroda",
+  "Kterou barvu uprostřed běžné pásové značky pro pěší v Česku nenajdeš?",
+  [
+   "Fialovou",
+   "Modrou",
+   "Zelenou",
+   "Žlutou"
+  ],
+  "Klub českých turistů používá mezi bílými pruhy červenou, modrou, zelenou nebo žlutou.",
+  "kct.cz",
+  "https://kct.cz/turisticke-znaceni/system-turistickeho-znaceni/",
+  1,
+  "pub",
+  "nature",
+  307,
+  "pqcz307"
+ ],
+ [
+  "Sport",
+  "Na stromě vidíš pásovou značku se dvěma oranžovými krajními pruhy. Komu je určená?",
+  [
+   "Lyžařům",
+   "Pěším turistům",
+   "Jezdcům na koních",
+   "Vodákům"
+  ],
+  "Lyžařské trasy mají oranžové krajní pruhy, pěší trasy bílé.",
+  "kct.cz",
+  "https://kct.cz/turisticke-znaceni/system-turistickeho-znaceni/",
+  2,
+  "pub",
+  "sport",
+  308,
+  "pqcz308"
+ ],
+ [
+  "Věda a technika",
+  "Co z toho nepatří při třídění do kontejneru na sklo?",
+  [
+   "Malé rozbité zrcátko",
+   "Lahev od vína",
+   "Sklenice od okurek",
+   "Sklenička od přesnídávky"
+  ],
+  "Malé zrcadlo patří do směsného odpadu. Obalové sklo se třídí zvlášť.",
+  "tridilove.jaktridit.cz",
+  "https://www.tridilove.jaktridit.cz/kvizove-otazky/karta-7/",
+  2,
+  "pub",
+  "science",
+  309,
+  "pqcz309"
+ ],
+ [
+  "Jídlo a pití",
+  "Jaký je nejnižší obsah mléčného tuku u výrobku prodávaného v EU jako máslo?",
+  [
+   "80 %",
+   "40 %",
+   "60 %",
+   "95 %"
+  ],
+  "Máslo má obsahovat nejméně 80 % a méně než 90 % mléčného tuku.",
+  "szpi.gov.cz",
+  "https://www.szpi.gov.cz/clanek/clanek/maloobchod.aspx?q=Y2hudW09NQ%3D%3D",
+  2,
+  "pub",
+  "food",
+  310,
+  "pqcz310"
+ ],
+ [
+  "Jídlo a pití",
+  "Co přesně označuje údaj „Spotřebujte do“ na chlazeném výrobku?",
+  [
+   "Datum použitelnosti",
+   "Datum výroby",
+   "Datum zabalení",
+   "Datum minimální trvanlivosti"
+  ],
+  "Po uplynutí data použitelnosti se potravina už nesmí prodávat.",
+  "szpi.gov.cz",
+  "https://www.szpi.gov.cz/clanek/oznacovani-potravin-caste-dotazy.aspx",
+  1,
+  "pub",
+  "food",
+  311,
+  "pqcz311"
+ ],
+ [
+  "Jídlo a pití",
+  "Kolik masa musí podle českých požadavků obsahovat špekáček minimálně?",
+  [
+   "40 %",
+   "15 %",
+   "65 %",
+   "90 %"
+  ],
+  "Pro špekáčky je stanovená dolní hranice 40 % masa. Konkrétní výrobek může mít i víc.",
+  "szpi.gov.cz",
+  "https://www.szpi.gov.cz/lstInq.aspx?cpi=1&nid=11319",
+  4,
+  "pub",
+  "food",
+  312,
+  "pqcz312"
+ ],
+ [
+  "Věda a technika",
+  "Jaké nejvyšší množství lepku na kilogram připouští označení „bez lepku“ v EU?",
+  [
+   "20 mg",
+   "1 mg",
+   "100 mg",
+   "500 mg"
+  ],
+  "Hranice pro toto označení je 20 miligramů lepku v kilogramu potraviny.",
+  "szpi.gov.cz",
+  "https://www.szpi.gov.cz/clanek/oznacovani-potravin-z-hlediska-obsahu-lepku.aspx",
+  4,
+  "pub",
+  "science",
+  313,
+  "pqcz313"
+ ],
+ [
+  "Věda a technika",
+  "Která kyselina dává tradičnímu kysanému zelí jeho nakyslou chuť?",
+  [
+   "Mléčná",
+   "Citronová",
+   "Vinná",
+   "Šťavelová"
+  ],
+  "Při kvašení zelí se přirozeně přítomné cukry mění na kyselinu mléčnou.",
+  "vysocina.rozhlas.cz",
+  "https://vysocina.rozhlas.cz/kvasene-zeli-je-lepe-stravitelne-7113158",
+  2,
+  "pub",
+  "science",
+  314,
+  "pqcz314"
+ ],
+ [
+  "Česká příroda",
+  "Který z těchto medů může běžně zkrystalizovat už týden po vytočení?",
+  [
+   "Řepkový",
+   "Akátový",
+   "Kaštanový",
+   "Jedlový"
+  ],
+  "Řepkový med krystalizuje velmi rychle. Akátový naopak vydrží dlouho tekutý.",
+  "plzen.rozhlas.cz",
+  "https://plzen.rozhlas.cz/cukernateni-neboli-krystalizace-je-znamkou-kvality-medu-9227314",
+  2,
+  "pub",
+  "nature",
+  315,
+  "pqcz315"
+ ],
+ [
+  "Za hranicemi",
+  "Co dodává tradičnímu červenému boršči sytou barvu?",
+  [
+   "Červená řepa",
+   "Červené zelí",
+   "Červená čočka",
+   "Červená cibule"
+  ],
+  "Vedle řepy najdeš v boršči často také brambory a zelí.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/rusky-borsc-8338785",
+  1,
+  "pub",
+  "world",
+  316,
+  "pqcz316"
+ ],
+ [
+  "Jídlo a pití",
+  "Co se v klasickém marcipánu jemně umele a smíchá s cukrem?",
+  [
+   "Mandle",
+   "Lískové ořechy",
+   "Kešu",
+   "Pistácie"
+  ],
+  "Základní marcipánová hmota vzniká spojením jemně mletých mandlí a cukru.",
+  "radiozurnal.rozhlas.cz",
+  "https://radiozurnal.rozhlas.cz/kdyz-marcipan-tak-ze-spanelskeho-toleda-rodina-pani-paz-ho-tam-pece-uz-po-devet-8134300",
+  1,
+  "pub",
+  "food",
+  317,
+  "pqcz317"
+ ],
+ [
+  "Živý svět",
+  "Mezi které rostliny botanicky patří vanilka?",
+  [
+   "Orchideje",
+   "Lilie",
+   "Palmy",
+   "Kaktusy"
+  ],
+  "Vanilovník je orchidej pěstovaná pro aromatické plody.",
+  "budejovice.rozhlas.cz",
+  "https://budejovice.rozhlas.cz/vanilka-je-jedina-jedla-orchidej-kazdy-kvet-kvete-jen-den-a-opylovat-se-musi-9655284",
+  2,
+  "pub",
+  "life",
+  318,
+  "pqcz318"
+ ],
+ [
+  "Živý svět",
+  "Kterou část rostliny si dáváš do svařáku v podobě celé skořice?",
+  [
+   "Kůru",
+   "Kořen",
+   "Stonek trávy",
+   "Stočený list"
+  ],
+  "Skořice je usušená kůra skořicovníku.",
+  "brno.rozhlas.cz",
+  "https://brno.rozhlas.cz/skoricovnik-je-ker-jeho-susena-kura-je-skorice-7418411",
+  1,
+  "pub",
+  "life",
+  319,
+  "pqcz319"
+ ],
+ [
+  "Živý svět",
+  "Kterou část květu tvoří červené nitky pravého šafránu?",
+  [
+   "Blizny",
+   "Okvětní lístky",
+   "Prašníky",
+   "Kališní lístky"
+  ],
+  "Koření se získává sušením blizen šafránu setého.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/krokusy-cili-safrany-kvety-jara-i-podzimu-a-take-koreni-7516687",
+  2,
+  "pub",
+  "life",
+  320,
+  "pqcz320"
+ ],
+ [
+  "Jídlo a pití",
+  "Co se skrývá pod názvem kapary v malé skleničce se slaným nálevem?",
+  [
+   "Nerozvitá poupata",
+   "Nezralé olivy",
+   "Semena hořčice",
+   "Výhonky chřestu"
+  ],
+  "Kapary se sklízejí z keře kapary trnité před rozkvětem.",
+  "sever.rozhlas.cz",
+  "https://sever.rozhlas.cz/kulinarium-24-unora-2007-8328460",
+  2,
+  "pub",
+  "food",
+  321,
+  "pqcz321"
+ ],
+ [
+  "Osobnosti",
+  "Který světec jede na koni na české dvacetikoruně vzoru 1993?",
+  [
+   "Svatý Václav",
+   "Svatý Jiří",
+   "Svatý Vojtěch",
+   "Svatý Prokop"
+  ],
+  "Předlohou byla jezdecká socha z pražského Václavského náměstí.",
+  "cnb.cz",
+  "https://www.cnb.cz/cs/bankovky-a-mince/mince/20-kc/index.html",
+  1,
+  "pub",
+  "people",
+  322,
+  "pqcz322"
+ ],
+ [
+  "Tradice a řemesla",
+  "Vedle dvojky na české dvoukoruně je gombík. Co to je?",
+  [
+   "Velkomoravský šperk",
+   "Přeslen na předení",
+   "Válečný štít",
+   "Pečeť krále"
+  ],
+  "Na minci je stylizovaný šperk z dob Velké Moravy.",
+  "cnb.cz",
+  "https://www.cnb.cz/cs/bankovky-a-mince/mince/2-kc/",
+  4,
+  "pub",
+  "craft",
+  323,
+  "pqcz323"
+ ],
+ [
+  "Umění",
+  "Který most se skrývá pod velkou pětkou na české pětikoruně?",
+  [
+   "Karlův most",
+   "Žďákovský most",
+   "Most Legií",
+   "Nuselský most"
+  ],
+  "Na rubu pětikoruny je stylizovaný Karlův most přes Vltavu.",
+  "cnb.cz",
+  "https://www.cnb.cz/cs/verejnost/servis-pro-media/autorske-clanky-rozhovory-s-predstaviteli-cnb/Mince-a-jejich-podoby-od-vzniku-ceskoslovenskeho-statu-00001",
+  2,
+  "pub",
+  "art",
+  324,
+  "pqcz324"
+ ],
+ [
+  "Za hranicemi",
+  "Co propojuje zadní strany eurobankovek různých hodnot jako společný výtvarný motiv?",
+  [
+   "Mosty",
+   "Hrady",
+   "Lodě",
+   "Majáky"
+  ],
+  "Mosty představují komunikaci mezi národy. Na předních stranách jsou okna a portály.",
+  "ecb.europa.eu",
+  "https://www.ecb.europa.eu/euro/banknotes/current/design/html/index.cs.html",
+  1,
+  "pub",
+  "world",
+  325,
+  "pqcz325"
  ]
 ]

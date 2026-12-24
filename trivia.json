@@ -1798,5 +1798,365 @@
   "craft",
   250,
   "pqcz250"
+ ],
+ [
+  "Čeština",
+  "Jak správně doplníš větu „Nikdo se o … nebavil“ ve významu „o mé osobě“?",
+  [
+   "mně",
+   "mě",
+   "mne",
+   "mi"
+  ],
+  "Ptáme se „o kom?“. V šestém pádě má zájmeno já tvar mně.",
+  "m.prirucka.ujc.cas.cz",
+  "https://m.prirucka.ujc.cas.cz/?id=650",
+  1,
+  "pub",
+  "words",
+  251,
+  "pqcz251"
+ ],
+ [
+  "Čeština",
+  "Co drží pohromadě tvary „očima“, „ušima“ a „rukama“ v češtině?",
+  [
+   "Pozůstatky dvojného čísla",
+   "Zkratky odborných výrazů",
+   "Stupňování přídavných jmen",
+   "Tvary budoucího času"
+  ],
+  "U párových částí těla se zachovaly některé tvary někdejšího dvojného čísla.",
+  "prirucka.ujc.cas.cz",
+  "https://prirucka.ujc.cas.cz/?id=202",
+  2,
+  "pub",
+  "words",
+  252,
+  "pqcz252"
+ ],
+ [
+  "Čeština",
+  "Ve kterém slově patří za písmeno b skupina „je“?",
+  [
+   "ob_dnávka",
+   "b_žec",
+   "ob_dvat",
+   "b_lidlo"
+  ],
+  "Objednávka souvisí se slovesem objednat. Běžec, obědvat a bělidlo se píšou s ě.",
+  "m.prirucka.ujc.cas.cz",
+  "https://m.prirucka.ujc.cas.cz/l/en/?id=126",
+  1,
+  "pub",
+  "words",
+  253,
+  "pqcz253"
+ ],
+ [
+  "Čeština",
+  "Kolik písmen má podle české abecedy slovo „chuchvalec“?",
+  [
+   "Osm",
+   "Devět",
+   "Deset",
+   "Sedm"
+  ],
+  "Spřežka ch je jedno písmeno. Ve slově se objevuje dvakrát.",
+  "prirucka.ujc.cas.cz",
+  "https://prirucka.ujc.cas.cz/?id=885",
+  2,
+  "pub",
+  "words",
+  254,
+  "pqcz254"
+ ],
+ [
+  "Čeština",
+  "Která dvojice příslovcí je napsaná správně?",
+  [
+   "shora a zleva",
+   "zhora a zleva",
+   "shora a sleva",
+   "zhora a sleva"
+  ],
+  "Ve významu směru píšeme shora a zleva. Sleva je naopak snížení ceny.",
+  "m.prirucka.ujc.cas.cz",
+  "https://m.prirucka.ujc.cas.cz/?id=110",
+  1,
+  "pub",
+  "words",
+  255,
+  "pqcz255"
+ ],
+ [
+  "Jídlo a pití",
+  "Co se při přípravě postní pučálky nechá naklíčit a potom se opeče?",
+  [
+   "Hrách",
+   "Pšenice",
+   "Čočka",
+   "Pohanka"
+  ],
+  "Pučálka je jednoduchý postní pokrm z naklíčeného hrachu.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/10614805433-herbar/0/52674-pucalka/",
+  2,
+  "pub",
+  "food",
+  256,
+  "pqcz256"
+ ],
+ [
+  "Jídlo a pití",
+  "Kterou dvojici surovin najdeš v české hrachové variantě šouletu?",
+  [
+   "Hrách a kroupy",
+   "Hrách a jáhly",
+   "Hrách a těstoviny",
+   "Hrách a ovesné vločky"
+  ],
+  "Uvařený hrách se míchá s kroupami a dochucuje třeba česnekem.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/10567271931-vse-o-vareni/6711-recepty/2252-soulet/",
+  2,
+  "pub",
+  "food",
+  257,
+  "pqcz257"
+ ],
+ [
+  "Jídlo a pití",
+  "Co dodává typickou kyselost nálevu na klasické utopence?",
+  [
+   "Ocet",
+   "Podmáslí",
+   "Citronová šťáva",
+   "Kvasnicové pivo"
+  ],
+  "Nakrojené špekáčky se zalévají kořeněným nálevem s octem.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/10084897100-kluci-v-akci/1137-recepty/120-dedovy-utopence-a-carpaccio-z-gothaje/",
+  1,
+  "pub",
+  "food",
+  258,
+  "pqcz258"
+ ],
+ [
+  "Jídlo a pití",
+  "Zbyly ti rohlíky a jablka. Který sladký nákyp z nich připravíš?",
+  [
+   "Žemlovku",
+   "Bublaninu",
+   "Štědrovku",
+   "Škubánky"
+  ],
+  "Žemlovka využije i starší pečivo, které se zapeče s ovocem.",
+  "decko.ceskatelevize.cz",
+  "https://decko.ceskatelevize.cz/video/e419234100071007",
+  1,
+  "pub",
+  "food",
+  259,
+  "pqcz259"
+ ],
+ [
+  "Jídlo a pití",
+  "Které dvě základní suroviny potřebuješ na tradiční škubánky?",
+  [
+   "Brambory a mouku",
+   "Tvaroh a krupici",
+   "Jáhly a mléko",
+   "Rohlíky a vejce"
+  ],
+  "Do uvařených brambor se přidává mouka. Ze vzniklé hmoty se oddělují jednotlivé kousky.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/12059685760-co-nase-babicky-umely-a-na-co-my-jsme-zapomneli/11098-recepty/8190-skubanky-z-vysociny/",
+  2,
+  "pub",
+  "food",
+  260,
+  "pqcz260"
+ ],
+ [
+  "Sport",
+  "Na jak dlouhé trati získala Kateřina Neumannová olympijské zlato v Turíně?",
+  [
+   "30 km",
+   "5 km",
+   "10 km",
+   "50 km"
+  ],
+  "Vyhrála třicítku volnou technikou s hromadným startem.",
+  "olympijskytym.cz",
+  "https://www.olympijskytym.cz/olympic/turin-2006",
+  2,
+  "pub",
+  "sport",
+  261,
+  "pqcz261"
+ ],
+ [
+  "Sport",
+  "Ve kterém sportu vyhrál Lukáš Krpálek olympiádu ve dvou různých váhových kategoriích?",
+  [
+   "V judu",
+   "V boxu",
+   "V zápase",
+   "Ve vzpírání"
+  ],
+  "Jako první judista v olympijské historii vyhrál obě nejtěžší váhy.",
+  "olympijskytym.cz",
+  "https://www.olympijskytym.cz/athlete/lukas-krpalek",
+  1,
+  "pub",
+  "sport",
+  262,
+  "pqcz262"
+ ],
+ [
+  "Sport",
+  "Kde Barbora Špotáková obhájila olympijské zlato z Pekingu?",
+  [
+   "V Londýně",
+   "V Tokiu",
+   "V Riu de Janeiru",
+   "V Paříži"
+  ],
+  "Po vítězství v roce 2008 zopakovala česká oštěpařka svůj úspěch v Londýně 2012.",
+  "olympijskytym.cz",
+  "https://www.olympijskytym.cz/athlete/barbora-spotakova",
+  2,
+  "pub",
+  "sport",
+  263,
+  "pqcz263"
+ ],
+ [
+  "Osobnosti",
+  "Která česká atletka vyhrála v Helsinkách olympijské zlato krátce po triumfu svého manžela na 5 000 metrů?",
+  [
+   "Dana Zátopková",
+   "Jarmila Kratochvílová",
+   "Helena Fibingerová",
+   "Ludmila Formanová"
+  ],
+  "Po vítězství Emila Zátopka přidala Dana zlato v hodu oštěpem.",
+  "olympijskytym.cz",
+  "https://www.olympijskytym.cz/athlete/dana-zatopkova",
+  1,
+  "pub",
+  "people",
+  264,
+  "pqcz264"
+ ],
+ [
+  "Sport",
+  "Na jaké lodi závodil veslař Ondřej Synek při svých individuálních olympijských startech?",
+  [
+   "Na skifu",
+   "Na kajaku",
+   "Na kanoi",
+   "Na plachetnici"
+  ],
+  "Na skifu získal dvě olympijská stříbra a jeden bronz.",
+  "olympijskytym.cz",
+  "https://www.olympijskytym.cz/athlete/ondrej-synek",
+  2,
+  "pub",
+  "sport",
+  265,
+  "pqcz265"
+ ],
+ [
+  "Osobnosti",
+  "Kdo z těchto českých sportovců šel v otcových stopách a závodil na kajaku ve vodním slalomu?",
+  [
+   "Jiří Prskavec",
+   "Roman Šebrle",
+   "Lukáš Bauer",
+   "David Kostelecký"
+  ],
+  "Stejně jako jeho otec se Jiří Prskavec dostal na olympiádu jako kajakář.",
+  "olympijskytym.cz",
+  "https://www.olympijskytym.cz/athlete/jiri-prskavec-1",
+  1,
+  "pub",
+  "people",
+  266,
+  "pqcz266"
+ ],
+ [
+  "Sport",
+  "Jakou bodovou hranici pokořil Roman Šebrle jako první desetibojař v historii?",
+  [
+   "9 000 bodů",
+   "7 000 bodů",
+   "8 000 bodů",
+   "10 000 bodů"
+  ],
+  "Jeho světový rekord měl hodnotu 9 026 bodů.",
+  "olympijskytym.cz",
+  "https://www.olympijskytym.cz/athlete/roman-sebrle",
+  2,
+  "pub",
+  "sport",
+  267,
+  "pqcz267"
+ ],
+ [
+  "Osobnosti",
+  "Pod jakým příjmením vyhrála Eva Adamczyková snowboardcross na olympiádě v Soči?",
+  [
+   "Samková",
+   "Ledecká",
+   "Pančochová",
+   "Záhrobská"
+  ],
+  "V Soči 2014 ještě česká snowboardistka závodila jako Eva Samková.",
+  "olympijskytym.cz",
+  "https://www.olympijskytym.cz/athlete/eva-samkova",
+  1,
+  "pub",
+  "people",
+  268,
+  "pqcz268"
+ ],
+ [
+  "Sport",
+  "Kolik gólů dostal Dominik Hašek ze 155 střel na olympijském turnaji v Naganu?",
+  [
+   "Šest",
+   "Dva",
+   "Dvanáct",
+   "Osmnáct"
+  ],
+  "Hašek zastavil 149 střel, takže jeho úspěšnost přesáhla 96 procent.",
+  "olympijskytym.cz",
+  "https://www.olympijskytym.cz/athlete/dominik-hasek",
+  4,
+  "pub",
+  "sport",
+  269,
+  "pqcz269"
+ ],
+ [
+  "Osobnosti",
+  "V jakém sportu vybojoval Jiří Ježek šest paralympijských zlatých medailí?",
+  [
+   "V cyklistice",
+   "V plavání",
+   "V lukostřelbě",
+   "V atletice"
+  ],
+  "K šesti paralympijským titulům přidal český cyklista také šest titulů mistra světa.",
+  "olympijskytym.cz",
+  "https://www.olympijskytym.cz/athlete/jiri-jezek",
+  2,
+  "pub",
+  "people",
+  270,
+  "pqcz270"
  ]
 ]

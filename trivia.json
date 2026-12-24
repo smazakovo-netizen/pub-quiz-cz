@@ -538,5 +538,365 @@
   "words",
   180,
   "pqcz180"
+ ],
+ [
+  "Osobnosti",
+  "Kterou operní pěvkyni nosíš v peněžence, když máš českou dvoutisícovku?",
+  [
+   "Emu Destinnovou",
+   "Jarmilu Novotnou",
+   "Gabrielu Beňačkovou",
+   "Dagmar Peckovou"
+  ],
+  "Portrét Emy Destinnové najdeš na bankovce v hodnotě 2 000 Kč.",
+  "cnb.cz",
+  "https://www.cnb.cz/cs/bankovky-a-mince/bankovky/kdo-je-kdo-na-nasich-bankovkach/",
+  1,
+  "pub",
+  "people",
+  181,
+  "pqcz181"
+ ],
+ [
+  "Umění",
+  "Kdo výtvarně navrhl současnou řadu českých bankovek?",
+  [
+   "Oldřich Kulhánek",
+   "Jiří Trnka",
+   "Kamil Lhoták",
+   "Adolf Born"
+  ],
+  "Kulhánek je autorem návrhů celé řady od stokoruny po pětitisícovku.",
+  "cnb.cz",
+  "https://www.cnb.cz/cs/bankovky-a-mince/bankovky/kdo-je-kdo-na-nasich-bankovkach/",
+  2,
+  "pub",
+  "art",
+  182,
+  "pqcz182"
+ ],
+ [
+  "Osobnosti",
+  "Na které české bankovce najdeš Jana Amose Komenského?",
+  [
+   "Na dvoustovce",
+   "Na stovce",
+   "Na pětistovce",
+   "Na tisícovce"
+  ],
+  "Stokoruna patří Karlu IV., na dvojnásobné hodnotě je učitel národů.",
+  "cnb.cz",
+  "https://www.cnb.cz/cs/bankovky-a-mince/bankovky/kdo-je-kdo-na-nasich-bankovkach/",
+  1,
+  "pub",
+  "people",
+  183,
+  "pqcz183"
+ ],
+ [
+  "Dějiny",
+  "Kolik křesel se rozděluje při volbách do české Poslanecké sněmovny?",
+  [
+   "200",
+   "100",
+   "150",
+   "300"
+  ],
+  "Ústava stanoví 200 mandátů na čtyřleté volební období.",
+  "psp.cz",
+  "https://www.psp.cz/docs/laws/constitution.html",
+  1,
+  "pub",
+  "past",
+  184,
+  "pqcz184"
+ ],
+ [
+  "Dějiny",
+  "Jaká část českého Senátu se pravidelně obměňuje každé dva roky?",
+  [
+   "Třetina",
+   "Polovina",
+   "Čtvrtina",
+   "Celý Senát"
+  ],
+  "Senátor má šestiletý mandát. Ve volbách se běžně obsazuje 27 z 81 míst.",
+  "psp.cz",
+  "https://www.psp.cz/docs/laws/constitution.html",
+  2,
+  "pub",
+  "past",
+  185,
+  "pqcz185"
+ ],
+ [
+  "Dějiny",
+  "Na jak dlouho jsou v Česku jmenováni soudci Ústavního soudu?",
+  [
+   "Na deset let",
+   "Na čtyři roky",
+   "Na šest let",
+   "Doživotně"
+  ],
+  "Ústavní soud tvoří patnáct soudců s desetiletým mandátem.",
+  "psp.cz",
+  "https://www.psp.cz/docs/laws/constitution.html",
+  4,
+  "pub",
+  "past",
+  186,
+  "pqcz186"
+ ],
+ [
+  "Umění",
+  "Kterou historickou zemi zastupuje černá orlice na velkém státním znaku ČR?",
+  [
+   "Slezsko",
+   "Moravu",
+   "Čechy",
+   "Lužici"
+  ],
+  "Slezská orlice je černá na zlatém poli. Moravská je stříbrno-červeně šachovaná.",
+  "hrad.cz",
+  "https://www.hrad.cz/cs/ceska-republika/statni-symboly",
+  2,
+  "pub",
+  "art",
+  187,
+  "pqcz187"
+ ],
+ [
+  "Tradice a řemesla",
+  "Kam až sahá špička modrého klínu na české vlajce?",
+  [
+   "Do poloviny délky",
+   "Do třetiny délky",
+   "Do dvou třetin délky",
+   "Až k protějšímu okraji"
+  ],
+  "Klín vybíhá od žerdi přesně do středu vlajky.",
+  "hrad.cz",
+  "https://www.hrad.cz/cs/ceska-republika/statni-symboly",
+  1,
+  "pub",
+  "craft",
+  188,
+  "pqcz188"
+ ],
+ [
+  "Hudba",
+  "Ve které divadelní hře zazněla píseň Kde domov můj?",
+  [
+   "Fidlovačka",
+   "Strakonický dudák",
+   "Lucerna",
+   "Naši furianti"
+  ],
+  "První sloka písně z Fidlovačky se stala českou hymnou.",
+  "hrad.cz",
+  "https://www.hrad.cz/cs/ceska-republika/statni-symboly",
+  2,
+  "pub",
+  "music",
+  189,
+  "pqcz189"
+ ],
+ [
+  "Hudba",
+  "Kdo složil hudbu k české státní hymně?",
+  [
+   "František Škroup",
+   "Bedřich Smetana",
+   "Antonín Dvořák",
+   "Josef Suk"
+  ],
+  "Škroup zhudebnil text Josefa Kajetána Tyla.",
+  "hrad.cz",
+  "https://www.hrad.cz/cs/ceska-republika/statni-symboly",
+  1,
+  "pub",
+  "music",
+  190,
+  "pqcz190"
+ ],
+ [
+  "Sport",
+  "Ve kterém sportu získala Věra Čáslavská sedm olympijských zlatých medailí?",
+  [
+   "Ve sportovní gymnastice",
+   "V krasobruslení",
+   "V plavání",
+   "V atletice"
+  ],
+  "K sedmi zlatým přidala ještě čtyři olympijská stříbra.",
+  "olympijskytym.cz",
+  "https://www.olympijskytym.cz/athlete/vera-caslavska",
+  1,
+  "pub",
+  "sport",
+  191,
+  "pqcz191"
+ ],
+ [
+  "Film a televize",
+  "Kterou pohádkou v lednu 1965 začalo vysílání Večerníčku?",
+  [
+   "Kluk a kometa",
+   "Broučci",
+   "Pohádky ovčí babičky",
+   "O loupežníku Rumcajsovi"
+  ],
+  "Prvním příběhem byl Kluk a kometa. Známá znělka vznikla až v létě.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/10195164142-vypravej/13547-ve-stopach-doby/7244-ceskoslovenska-televize-zacala-vysilat-vecernicek/",
+  4,
+  "pub",
+  "film",
+  192,
+  "pqcz192"
+ ],
+ [
+  "Umění",
+  "Kdo dal výtvarnou podobu klukovi s papírovou čepicí ze znělky Večerníčku?",
+  [
+   "Radek Pilař",
+   "Zdeněk Miler",
+   "Josef Lada",
+   "Zdeněk Smetana"
+  ],
+  "Pilař navrhl postavičku, režii znělky měl Václav Bedřich.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/10195164142-vypravej/13547-ve-stopach-doby/7244-ceskoslovenska-televize-zacala-vysilat-vecernicek/",
+  2,
+  "pub",
+  "art",
+  193,
+  "pqcz193"
+ ],
+ [
+  "Věda a technika",
+  "Jak rychle dokázal jet první vůz Laurin & Klement Voiturette A?",
+  [
+   "40 km/h",
+   "15 km/h",
+   "75 km/h",
+   "110 km/h"
+  ],
+  "Dvoumístný automobil poháněl dvouválec o výkonu sedmi koní.",
+  "skoda-storyboard.com",
+  "https://www.skoda-storyboard.com/cs/tiskove-zpravy-archiv/prvni-automobil-z-mlade-boleslavi-lk-voiturette-a-1906/",
+  2,
+  "pub",
+  "science",
+  194,
+  "pqcz194"
+ ],
+ [
+  "Památky",
+  "Který apoštol drží na pražském orloji klíč?",
+  [
+   "Petr",
+   "Pavel",
+   "Jan",
+   "Tomáš"
+  ],
+  "Klíč je Petrovým znamením a odkazuje na nebeské království.",
+  "prague.eu",
+  "https://prague.eu/cs/staromestsky-orloj/figury-apostolu/",
+  1,
+  "pub",
+  "heritage",
+  195,
+  "pqcz195"
+ ],
+ [
+  "Tradice a řemesla",
+  "Z jakého dřeva jsou dnešní figurky apoštolů na Staroměstském orloji?",
+  [
+   "Z lipového",
+   "Z dubového",
+   "Ze smrkového",
+   "Z bukového"
+  ],
+  "Dvanáct lipových postav vzniklo při poválečné obnově orloje.",
+  "prague.eu",
+  "https://prague.eu/cs/staromestsky-orloj/figury-apostolu/",
+  2,
+  "pub",
+  "craft",
+  196,
+  "pqcz196"
+ ],
+ [
+  "Film a televize",
+  "Nález jaké zkameněliny inspiruje čtyři kluky k výpravě ve filmu Cesta do pravěku?",
+  [
+   "Trilobita",
+   "Amonita",
+   "Žraločího zubu",
+   "Mamutího klu"
+  ],
+  "Malý Jirka chce vidět pravěké tvory z muzea naživo.",
+  "muzeumkarlazemana.cz",
+  "https://muzeumkarlazemana.cz/cesta-do-praveku/",
+  1,
+  "pub",
+  "film",
+  197,
+  "pqcz197"
+ ],
+ [
+  "Hudba",
+  "Ke komu se obrací Rusalka ve své slavné árii s prosbou o zprávu pro milého?",
+  [
+   "K měsíci",
+   "K vodníkovi",
+   "K ježibabě",
+   "K lesním žínkám"
+  ],
+  "Rusalka doufá, že měsíc jejího milého najde a vyřídí mu vzkaz.",
+  "antonin-dvorak.cz",
+  "https://www.antonin-dvorak.cz/dilo/rusalka-libreto/",
+  1,
+  "pub",
+  "music",
+  198,
+  "pqcz198"
+ ],
+ [
+  "Města a kraje",
+  "Ve kterém městě se roku 1824 narodil Bedřich Smetana?",
+  [
+   "Litomyšl",
+   "Polička",
+   "Nelahozeves",
+   "Hukvaldy"
+  ],
+  "Smetana se narodil 2. března v Litomyšli a zemřel v Praze.",
+  "nm.cz",
+  "https://www.nm.cz/o-nas/novinky/narodni-muzeum-vzdava-hold-bedrichu-smetanovi-vystava-ma-vlast-oslavuje-jeho-dilo-zivot-a-vyznam-v-ramci-ceske-hudby",
+  1,
+  "pub",
+  "places",
+  199,
+  "pqcz199"
+ ],
+ [
+  "Sport",
+  "Na kterém grandslamovém turnaji vyhrála Petra Kvitová dvakrát ženskou dvouhru?",
+  [
+   "Wimbledon",
+   "Australian Open",
+   "Roland Garros",
+   "US Open"
+  ],
+  "Oba své grandslamové tituly z dvouhry získala na londýnské trávě.",
+  "olympijskytym.cz",
+  "https://www.olympijskytym.cz/athlete/petra-kvitova",
+  1,
+  "pub",
+  "sport",
+  200,
+  "pqcz200"
  ]
 ]

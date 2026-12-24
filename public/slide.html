@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="cs-CZ">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="referrer" content="no-referrer">
+<title>Pub Quiz • Velká obrazovka</title>
+<script defer src="/brand.js"></script><link rel="icon" href="/baryk.webp">
+<link rel="stylesheet" href="/slide.css">
+<link rel="stylesheet" href="/podium.css"><script defer src="/slide.js"></script>
+<link rel="stylesheet" href="/brand.css"><body class="tv">
+<header>
+  <div class="brand"><img src="/baryk.webp" alt="Baryk u psacího stroje" width="100" height="100"><span>Pub <em>Quiz</em></span></div>
+  <nav><a id="back" href="/">Zpět do hry</a><button id="fullscreen" hidden>Celá obrazovka</button></nav>
+</header>
+<main>
+  <noscript>Pro zobrazení kvízu zapni JavaScript.</noscript>
+  <div id="notice" role="status"></div>
+  <section id="lobby" hidden>
+    <div>
+      <p class="label">Živá hra</p>
+      <h1>Připoj se ke hře</h1>
+      <p>Naskenuj QR kód nebo zadej kód hry na</p>
+      <strong id="url"></strong>
+      <div id="pin"></div>
+      <p id="count" role="status"></p>
+      <ul id="players"></ul>
+    </div>
+    <canvas id="qr" role="img" aria-label="QR kód pro připojení ke hře"></canvas>
+  </section>
+  <section id="quiz" hidden>
+    <div class="top">
+      <span class="label" id="number"></span><span id="responded"></span>
+      <strong role="timer" id="timer"></strong>
+    </div>
+    <div id="progress"></div><h1 id="question"></h1>
+    <div id="options"></div>
+    <p id="explanation"></p>
+  </section>
+  <section id="final" hidden>
+    <p class="label">Živá hra</p>
+    <h1 id="winner">Konečné pořadí</h1><p id="honours"></p>
+    <ol id="standings"></ol>
+  </section>
+</main>
+<footer>
+  <p id="hint"></p>
+  <button id="start" hidden>Spustit kvíz</button>
+  <button id="next" hidden>Další otázka</button>
+</footer>
+</body>
+</html>

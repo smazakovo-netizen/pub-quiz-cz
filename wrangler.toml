@@ -1,0 +1,25 @@
+name = "pub-quiz-cz"
+main = "worker.js"
+compatibility_date = "2026-01-15"
+workers_dev = true
+keep_vars = true
+preview_urls = false
+[assets]
+directory = "./public"
+binding = "ASSETS"
+run_worker_first = ["/api/*"]
+[[d1_databases]]
+binding = "DB"
+database_name = "pub-quiz-cz"
+migrations_dir = "migrations"
+database_id = "REPLACE_WITH_NEW_CZ_D1_ID"
+[triggers]
+crons = ["15 3 * * *"]
+[[ratelimits]]
+name = "API_LIMIT"
+namespace_id = "731502901"
+simple = { limit = 100, period = 60 }
+[[ratelimits]]
+name = "PARTY_LIMIT"
+namespace_id = "731502902"
+simple = { limit = 600, period = 60 }

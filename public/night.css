@@ -1,0 +1,31 @@
+.group select{display:block;font:inherit;color:#061e34;background:white;border:2px solid #135471;border-radius:6px;padding:.65em;margin:.35em auto .7em;width:100%;max-width:24rem}
+#qr{width:min(46vw,164px);height:auto;display:block;margin:.4rem auto}
+#sound{font:inherit;color:white;background:#0b3952;border:1px solid #85dcee;border-radius:6px;padding:.6rem 1rem;display:block;margin:.5rem auto;min-height:44px}
+.badge{display:inline-block;border-bottom:4px solid var(--team);margin-right:.3em}
+.b0{--team:#00699b}.b1{--team:#a13a07}.b2{--team:#147744}.b3{--team:#984653}.b4{--team:#9c6600}.b5{--team:#057476}.b6{--team:#233494}.b7{--team:#ab2334}.b8{--team:#614c33}.b9{--team:#152435}
+#roomResults tbody .medal{background:#dcf2fc}
+#roomResults tbody .gold{background:#e8f79c}
+#roomResults th{overflow-wrap:anywhere}
+@media(prefers-reduced-motion:no-preference){#roomResults tbody tr,#standings li{animation:rise .38s both}#roomResults tbody tr:nth-child(2){animation-delay:.09s}#roomResults tbody tr:nth-child(3){animation-delay:.18s}@keyframes rise{from{opacity:0;transform:translateY(10px)}}}
+
+#roomResults{width:100%;table-layout:auto}#roomResults th,#roomResults td{padding:.45em .2em} @media(max-width:400px){#roomResults{font-size:.84rem}}
+.b10{--team:#b65305}.b11{--team:#866500}
+
+#roomReveal:not(.resolved) .verdict{visibility:hidden}
+.shift{display:block;font-weight:bold;color:#084461}
+.pass{background:#dbffae;border-radius:6px;padding:.5em;overflow-wrap:anywhere}
+@media(prefers-reduced-motion:no-preference){
+@keyframes arrive{from{opacity:0;transform:translateY(6px) scale(.93)}}
+:is(.votes .voter,#options small span,.pass){display:inline-block;animation:arrive .22s backwards}
+:is(.votes .voter,#options small span):nth-child(2){animation-delay:55ms}
+:is(.votes .voter,#options small span):nth-child(3){animation-delay:110ms}
+:is(.votes .voter,#options small span):nth-child(4){animation-delay:165ms}
+:is(.votes .voter,#options small span):nth-child(5){animation-delay:220ms}
+:is(.votes .voter,#options small span):nth-child(6){animation-delay:275ms}
+:is(.votes .voter,#options small span):nth-child(7){animation-delay:330ms}
+:is(.votes .voter,#options small span):nth-child(8){animation-delay:385ms}
+:is(.votes .voter,#options small span):nth-child(9){animation-delay:440ms}
+:is(.votes .voter,#options small span):nth-child(10){animation-delay:495ms}
+.resultChoice.right,#options .right{transition:background-color .16s}
+}
+#roomResults .avg{display:block;font-size:.8em;white-space:nowrap;font-weight:600}

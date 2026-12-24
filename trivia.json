@@ -2727,8 +2727,8 @@
    "Blikající světlo na hlavě"
   ],
   "Pravidlo vyžaduje retroreflexní materiál. Postačí například vhodně umístěná reflexní páska.",
-  "policie.gov.cz",
-  "https://policie.gov.cz/karlovarsky-kraj/videt-nestaci",
+  "www.bezpecnecesty.cz",
+  "https://www.bezpecnecesty.cz/cz/dopravni-vychova/dopravni-vychova-ve-skolach/chodec/reflexni-a-fluorescencni-materialy-zvysuji-bezpecnost-na-silnicich",
   1,
   "pub",
   "science",
@@ -4498,5 +4498,455 @@
   "nature",
   400,
   "pqcz400"
+ ],
+ [
+  "Česká příroda",
+  "Který z těchto českých dravců je největší?",
+  [
+   "Orel mořský",
+   "Káně lesní",
+   "Jestřáb lesní",
+   "Sokol stěhovavý"
+  ],
+  "Orel mořský má rozpětí křídel přes dva metry a je největším dravcem v Česku.",
+  "vysocina.rozhlas.cz",
+  "https://vysocina.rozhlas.cz/orel-morsky-nejvetsi-orel-v-evrope-a-nejvetsi-dravec-v-ceske-republice-8656431",
+  1,
+  "pub",
+  "nature",
+  401,
+  "pqcz401"
+ ],
+ [
+  "Živý svět",
+  "Který pták hnízdící i na českých panelácích běžně odpočívá a spí za letu?",
+  [
+   "Rorýs obecný",
+   "Straka obecná",
+   "Poštolka obecná",
+   "Vrabec domácí"
+  ],
+  "Rorýsi tráví ve vzduchu skoro celý život. Pevnou oporu potřebují hlavně při hnízdění.",
+  "birdlife.cz",
+  "https://www.birdlife.cz/co-delame/vyzkum-a-ochrana-ptaku/ochrana-druhu/o-rorysovi/",
+  2,
+  "pub",
+  "life",
+  402,
+  "pqcz402"
+ ],
+ [
+  "Česká příroda",
+  "Kde spíš najdeš hnízdo čápa černého než čápa bílého?",
+  [
+   "Na vzrostlém stromě hluboko v lese",
+   "Na komíně u návsi",
+   "Na sloupu u silnice",
+   "Na střeše stodoly ve vsi"
+  ],
+  "Čáp černý žije skrytě a vyhledává klidné lesní porosty.",
+  "birdlife.cz",
+  "https://www.birdlife.cz/capi/capi-rodina/cap-cerny/",
+  2,
+  "pub",
+  "nature",
+  403,
+  "pqcz403"
+ ],
+ [
+  "Živý svět",
+  "Co dělá kukačka obecná místo stavby vlastního hnízda?",
+  [
+   "Snáší vejce do hnízd jiných ptáků",
+   "Zahrabává vejce do písku",
+   "Vytesává dutiny ve skále",
+   "Nosí vejce pod křídlem"
+  ],
+  "Kukačka využívá hnízda drobných pěvců, kteří pak krmí její mládě.",
+  "birdlife.cz",
+  "https://www.birdlife.cz/co-delame/akce-pro-verejnost/ptak-roku/kukacka-obecna-stara-znama-neznama/",
+  1,
+  "pub",
+  "life",
+  404,
+  "pqcz404"
+ ],
+ [
+  "Česká příroda",
+  "V parku hopsá samec kosa černého a vedle něj jeho partnerka. Jakou má samička barvu?",
+  [
+   "Převážně hnědou",
+   "Stejně černou jako samec",
+   "Modrošedou",
+   "Zářivě žlutou"
+  ],
+  "Samice je svrchu hnědá a zespodu světlejší se skvrnami.",
+  "birdlife.cz",
+  "https://www.birdlife.cz/wp-content/uploads/2020/01/Ptaci-prazskych-parku.pdf",
+  1,
+  "pub",
+  "nature",
+  405,
+  "pqcz405"
+ ],
+ [
+  "Čeština",
+  "Místo „zemřel“ řekneme jemněji „odešel navždy“. Jak se takovému vyjádření říká?",
+  [
+   "Eufemismus",
+   "Protimluv",
+   "Nadsázka",
+   "Citoslovce"
+  ],
+  "Eufemismus zmírňuje nepříjemné nebo citlivé sdělení.",
+  "czechency.org",
+  "https://www.czechency.org/slovnik/EUFEMISMUS",
+  2,
+  "pub",
+  "words",
+  406,
+  "pqcz406"
+ ],
+ [
+  "Čeština",
+  "Který český výraz označuje totéž co onomatopoie?",
+  [
+   "Zvukomalba",
+   "Slovosled",
+   "Přízvuk",
+   "Mnohoznačnost"
+  ],
+  "Zvukomalebná slova napodobují zvuk, třeba tik tak nebo žbluňk.",
+  "czechency.org",
+  "https://www.czechency.org/slovnik/ZVUKOMALBA",
+  4,
+  "pub",
+  "words",
+  407,
+  "pqcz407"
+ ],
+ [
+  "Čeština",
+  "Z písmen slova „kapr“ vznikne „park“. Co jsme vytvořili?",
+  [
+   "Přesmyčku",
+   "Palindrom",
+   "Zdrobnělinu",
+   "Zkratku"
+  ],
+  "Přesmyčka neboli anagram používá stejná písmena v jiném pořadí.",
+  "czechency.org",
+  "https://www.czechency.org/slovnik/ANAGRAM",
+  2,
+  "pub",
+  "words",
+  408,
+  "pqcz408"
+ ],
+ [
+  "Čeština",
+  "Co znamená řecké slovo polis, od kterého se odvozuje první část slova poliklinika?",
+  [
+   "Město",
+   "Mnoho",
+   "Lékař",
+   "Nemoc"
+  ],
+  "Poliklinika původně označovala městskou kliniku. Podobné řecké poly znamená mnoho.",
+  "plzen.rozhlas.cz",
+  "https://plzen.rozhlas.cz/nase-prijmeni-2-6802822?print=1",
+  4,
+  "pub",
+  "words",
+  409,
+  "pqcz409"
+ ],
+ [
+  "Literatura",
+  "V jakém románu Karla Čapka se setkají čtenáři s kapitánem van Tochem?",
+  [
+   "Válka s mloky",
+   "Krakatit",
+   "Továrna na absolutno",
+   "Povětroň"
+  ],
+  "Mezi další postavy románu patří vrátný Povondra.",
+  "vltava.rozhlas.cz",
+  "https://vltava.rozhlas.cz/karel-capek-valka-s-mloky-7701618",
+  2,
+  "pub",
+  "books",
+  410,
+  "pqcz410"
+ ],
+ [
+  "Literatura",
+  "V jakém prostředí se odehrávají Hrabalovy Postřižiny se strýcem Pepinem?",
+  [
+   "V pivovaru",
+   "V cukrovaru",
+   "Na nádraží",
+   "Na poště"
+  ],
+  "Bohumil Hrabal čerpal ze vzpomínek na život v nymburském pivovaru.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/bohumil-hrabal-postriziny-usmevne-a-poeticke-vypraveni-z-nymburskeho-pivovaru-9349404",
+  1,
+  "pub",
+  "books",
+  411,
+  "pqcz411"
+ ],
+ [
+  "Literatura",
+  "Co leží v míse při slavném myšlenkovém pokusu doktora Vlacha v Saturninovi?",
+  [
+   "Koblihy",
+   "Jablka",
+   "Vejce",
+   "Švestky"
+  ],
+  "Doktor Vlach rozděluje lidi podle toho, co by s mísou koblih v kavárně udělali.",
+  "temata.rozhlas.cz",
+  "https://temata.rozhlas.cz/zdenek-jirotka-7965521",
+  4,
+  "pub",
+  "books",
+  412,
+  "pqcz412"
+ ],
+ [
+  "Literatura",
+  "Po které postavě z Babičky se jmenuje známý splav v Babiččině údolí?",
+  [
+   "Po Viktorce",
+   "Po Barunce",
+   "Po Hortensii",
+   "Po Adélce"
+  ],
+  "Viktorčin splav připomíná tragickou postavu z knihy Boženy Němcové.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/752-schuzka-hledani-viktorky-7940881",
+  1,
+  "pub",
+  "books",
+  413,
+  "pqcz413"
+ ],
+ [
+  "Města a kraje",
+  "Které město u Máchova jezera bývá označováno za předlohu komiksových Třeskoprsk?",
+  [
+   "Doksy",
+   "Česká Lípa",
+   "Mimoň",
+   "Nový Bor"
+  ],
+  "V Doksech najdeš i naučnou stezku věnovanou Čtyřlístku.",
+  "liberec.rozhlas.cz",
+  "https://liberec.rozhlas.cz/doksy-aneb-treskoprsky-otevrely-naucnou-stezku-ctyrlistku-6013911",
+  2,
+  "pub",
+  "places",
+  414,
+  "pqcz414"
+ ],
+ [
+  "Literatura",
+  "Jaké zvíře je Bobeš, kamarád kocoura Mikeše?",
+  [
+   "Kozel",
+   "Vepř",
+   "Pes",
+   "Beran"
+  ],
+  "Ladovu partu z Hrusic tvoří i kozel Bobeš a vepřík Pašík.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/mikes-neuveritelne-prihody-mluviciho-kocourka-a-jeho-vernych-kamaradu-9137758",
+  2,
+  "pub",
+  "books",
+  415,
+  "pqcz415"
+ ],
+ [
+  "Literatura",
+  "Která dvojice surovin opravdu skončila v dortu pejska a kočičky od Josefa Čapka?",
+  [
+   "Syrečky a myši",
+   "Slanečci a ředkvičky",
+   "Povidla a křen",
+   "Česnek a houby"
+  ],
+  "Do dortu přidali vedle syrečků a myší třeba i okurku a kosti.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/josef-capek-povidani-o-pejskovi-a-kocicce-viktor-preiss-v-pohadce-verne-kouzlu-a-9434870?player=on",
+  2,
+  "pub",
+  "books",
+  416,
+  "pqcz416"
+ ],
+ [
+  "Sport",
+  "Kolik metrů navíc musí maratonec uběhnout po překonání přesně 42 kilometrů?",
+  [
+   "195",
+   "100",
+   "385",
+   "500"
+  ],
+  "Oficiální délka maratonu je 42 kilometrů a 195 metrů.",
+  "worldathletics.org",
+  "https://www.worldathletics.org/en/disciplines/road-running/marathon",
+  1,
+  "pub",
+  "sport",
+  417,
+  "pqcz417"
+ ],
+ [
+  "Sport",
+  "Jak daleko je ve fotbale penaltová značka od středu brankové čáry?",
+  [
+   "11 metrů",
+   "9 metrů",
+   "14 metrů",
+   "16 metrů"
+  ],
+  "V pravidlech najdeš i vzdálenost 12 yardů. V metrech se jí říká jedenáctka.",
+  "theifab.com",
+  "https://www.theifab.com/laws/latest/the-field-of-play/?side-menu-open=true",
+  1,
+  "pub",
+  "sport",
+  418,
+  "pqcz418"
+ ],
+ [
+  "Sport",
+  "Na kolik hráčů může fotbalové mužstvo po vyloučeních klesnout, aby se ještě smělo pokračovat?",
+  [
+   "Na sedm",
+   "Na šest",
+   "Na osm",
+   "Na devět"
+  ],
+  "Při méně než sedmi hráčích jednoho týmu už běžné utkání pokračovat nesmí.",
+  "theifab.com",
+  "https://www.theifab.com/laws/latest/the-players/",
+  2,
+  "pub",
+  "sport",
+  419,
+  "pqcz419"
+ ],
+ [
+  "Sport",
+  "Kolik sekund má basketbalový tým podle pravidel FIBA na střelu po získání míče na vlastní polovině?",
+  [
+   "24",
+   "12",
+   "30",
+   "45"
+  ],
+  "Na začátku nového útoku běží standardní limit 24 sekund.",
+  "fiba.basketball",
+  "https://www.fiba.basketball/en/news/analyzing-the-shorter-shot-clock",
+  2,
+  "pub",
+  "sport",
+  420,
+  "pqcz420"
+ ],
+ [
+  "Sport",
+  "Kolik bodů má v patnáctkovém ragby položení míče v soupeřově brankovišti bez následného kopu?",
+  [
+   "Pět",
+   "Dva",
+   "Tři",
+   "Sedm"
+  ],
+  "Za položení je pět bodů. Úspěšný následný kop přidá další dva.",
+  "world.rugby",
+  "https://www.world.rugby/the-game/beginners-guide/points?lang=en",
+  2,
+  "pub",
+  "sport",
+  421,
+  "pqcz421"
+ ],
+ [
+  "Čeština",
+  "Co přesně znamená rošáda v šachu?",
+  [
+   "Společný tah krále a věže",
+   "Proměnu pěšce v dámu",
+   "Výměnu střelců",
+   "Šach dvěma figurami najednou"
+  ],
+  "Při rošádě se během jediného tahu přemístí král i jedna z jeho věží.",
+  "handbook.fide.com",
+  "https://handbook.fide.com/chapter/e012023",
+  1,
+  "pub",
+  "words",
+  422,
+  "pqcz422"
+ ],
+ [
+  "Sport",
+  "Kolika šipkami se v profesionálních šipkách uzavírá dokonalý leg z 501 bodů?",
+  [
+   "Devíti",
+   "Šesti",
+   "Dvanácti",
+   "Patnácti"
+  ],
+  "Výkon se označuje jako nine-darter. Hráče s tímto zápisem eviduje PDC v samostatném klubu.",
+  "pdc.tv",
+  "https://www.pdc.tv/archive/nine-dart-club",
+  2,
+  "pub",
+  "sport",
+  423,
+  "pqcz423"
+ ],
+ [
+  "Sport",
+  "Kolik bodů má klasický maximální náběh ve snookeru bez volné koule?",
+  [
+   "147",
+   "100",
+   "120",
+   "180"
+  ],
+  "Po každé z patnácti červených musí přijít černá a nakonec všechny barevné koule.",
+  "wpbsa.com",
+  "https://www.wpbsa.com/chang-maximum-breaks-147s-record/",
+  4,
+  "pub",
+  "sport",
+  424,
+  "pqcz424"
+ ],
+ [
+  "Za hranicemi",
+  "Co se ze skotského ostrůvku Ailsa Craig dodává pro výrobu curlingových kamenů?",
+  [
+   "Žula",
+   "Mramor",
+   "Čedič",
+   "Vápenec"
+  ],
+  "K výrobě se používá kvalitní žula, kterou proslul právě tento ostrov.",
+  "olympijskytym.cz",
+  "https://www.olympijskytym.cz/article/od-piruet-po-curlingove-kameny-aneb-fascinujici-fakta-o-zimnich-sportech",
+  4,
+  "pub",
+  "world",
+  425,
+  "pqcz425"
  ]
 ]

@@ -1348,5 +1348,455 @@
   "heritage",
   225,
   "pqcz225"
+ ],
+ [
+  "Literatura",
+  "Do které party knižních hrdinů patří Petr Bajza a Zilvar z chudobince?",
+  [
+   "Bylo nás pět",
+   "Rychlé šípy",
+   "Kluci z bronzu",
+   "Správná pětka"
+  ],
+  "Karel Poláček zasadil klukovská dobrodružství do prostředí inspirovaného Rychnovem nad Kněžnou.",
+  "hradec.rozhlas.cz",
+  "https://hradec.rozhlas.cz/rychnovem-po-stopach-petra-bajzy-a-lumparen-kluku-kteri-spolu-mluvili-bylo-nas-7787625",
+  1,
+  "pub",
+  "books",
+  226,
+  "pqcz226"
+ ],
+ [
+  "Literatura",
+  "Ve kterém Čapkově dramatu stojí doktor Galén proti Maršálovi?",
+  [
+   "Bílá nemoc",
+   "Věc Makropulos",
+   "Matka",
+   "Loupežník"
+  ],
+  "Galén a Maršál jsou ústředními protivníky Čapkova protiválečného dramatu.",
+  "vltava.rozhlas.cz",
+  "https://vltava.rozhlas.cz/karel-capek-bila-nemoc-slavne-protivalecne-drama-na-obranu-denne-poslapavane-5034417",
+  2,
+  "pub",
+  "books",
+  227,
+  "pqcz227"
+ ],
+ [
+  "Literatura",
+  "Ve kterém pražském hostinci bys mohl potkat Haškova dobrého vojáka Švejka?",
+  [
+   "U Kalicha",
+   "U Fleků",
+   "U Medvídků",
+   "U Zlatého tygra"
+  ],
+  "Do hostince U Kalicha rád chodil i sám Jaroslav Hašek.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/blaznivy-profesor-z-haskova-svejka-je-ve-skutecnosti-albert-einstein-7462441",
+  1,
+  "pub",
+  "books",
+  228,
+  "pqcz228"
+ ],
+ [
+  "Osobnosti",
+  "Jakému oboru se Ota Pavel věnoval jako redaktor Československého rozhlasu?",
+  [
+   "Sportu",
+   "Politice",
+   "Vážné hudbě",
+   "Zahraničnímu obchodu"
+  ],
+  "Do sportovní redakce nastoupil roku 1949 na doporučení Arnošta Lustiga.",
+  "olomouc.rozhlas.cz",
+  "https://olomouc.rozhlas.cz/ota-pavel-jak-jsme-zahynuli-na-rybach-a-jak-jsme-nezahynuli-na-rybach-8512004",
+  2,
+  "pub",
+  "people",
+  229,
+  "pqcz229"
+ ],
+ [
+  "Literatura",
+  "Ve kterém románu Jaroslava Havlíčka sledujeme osudy Štěpky na malém městě?",
+  [
+   "Petrolejové lampy",
+   "Neviditelný",
+   "Helimadoe",
+   "Ta třetí"
+  ],
+  "Štěpčin příběh se odehrává na přelomu 19. a 20. století.",
+  "vltava.rozhlas.cz",
+  "https://vltava.rozhlas.cz/jaroslav-havlicek-petrolejove-lampy-roman-mistra-ceske-psychologicke-prozy-8961084",
+  4,
+  "pub",
+  "books",
+  230,
+  "pqcz230"
+ ],
+ [
+  "Literatura",
+  "Kdo napsal původní román Lovci mamutů?",
+  [
+   "Eduard Štorch",
+   "Jaroslav Foglar",
+   "Josef Augusta",
+   "Karel May"
+  ],
+  "Štorchův pravěký příběh později inspiroval další autory včetně Pavla Radosty.",
+  "radiozurnal.rozhlas.cz",
+  "https://radiozurnal.rozhlas.cz/lovci-mamutu-v-permafrostu-rozhodne-nekopali-jamu-zvirata-bych-oslepil-a-zapichl-8876001",
+  1,
+  "pub",
+  "books",
+  231,
+  "pqcz231"
+ ],
+ [
+  "Literatura",
+  "Která obec je spojená se skutečným Nikolou Šuhajem, hrdinou románu Ivana Olbrachta?",
+  [
+   "Koločava",
+   "Terchová",
+   "Vlčnov",
+   "Žítková"
+  ],
+  "Šuhaj pocházel z Koločavy na někdejší Podkarpatské Rusi.",
+  "regiony.rozhlas.cz",
+  "https://regiony.rozhlas.cz/dobrodruzny-zivot-nikoly-suhaje-loupeznika-skoncil-v-pouhych-23-letech-9166369",
+  2,
+  "pub",
+  "books",
+  232,
+  "pqcz232"
+ ],
+ [
+  "Země a vesmír",
+  "Kolem kterého tělesa obíhají Phobos a Deimos?",
+  [
+   "Marsu",
+   "Země",
+   "Venuše",
+   "Pluta"
+  ],
+  "Mars má dva malé měsíce. Větším z nich je Phobos.",
+  "science.nasa.gov",
+  "https://science.nasa.gov/mars/facts/",
+  1,
+  "pub",
+  "earth",
+  233,
+  "pqcz233"
+ ],
+ [
+  "Země a vesmír",
+  "Co je ve skutečnosti Velká rudá skvrna na Jupiteru?",
+  [
+   "Obří bouře",
+   "Sopečný kráter",
+   "Stín měsíce",
+   "Jezero lávy"
+  ],
+  "Jde o rozsáhlou anticyklonu v Jupiterově atmosféře.",
+  "science.nasa.gov",
+  "https://science.nasa.gov/asset/hubble/jupiters-great-red-spot-2/",
+  1,
+  "pub",
+  "earth",
+  234,
+  "pqcz234"
+ ],
+ [
+  "Země a vesmír",
+  "Která planeta se kvůli sklonu rotační osy obrazně řečeno kutálí po boku?",
+  [
+   "Uran",
+   "Mars",
+   "Jupiter",
+   "Merkur"
+  ],
+  "Rotační osa Uranu leží téměř v rovině jeho oběžné dráhy.",
+  "science.nasa.gov",
+  "https://science.nasa.gov/uranus/facts/?fact=b2c25db6",
+  2,
+  "pub",
+  "earth",
+  235,
+  "pqcz235"
+ ],
+ [
+  "Země a vesmír",
+  "Na které planetě sluneční soustavy vanou nejrychlejší větry?",
+  [
+   "Na Neptunu",
+   "Na Zemi",
+   "Na Venuši",
+   "Na Marsu"
+  ],
+  "Na vzdáleném Neptunu dosahuje vítr i nadzvukových rychlostí.",
+  "science.nasa.gov",
+  "https://science.nasa.gov/neptune/neptune-facts/",
+  4,
+  "pub",
+  "earth",
+  236,
+  "pqcz236"
+ ],
+ [
+  "Věda a technika",
+  "Proč ze Země vidíme stále přibližně stejnou polovinu Měsíce?",
+  [
+   "Otočka a oběh kolem Země trvají stejně",
+   "Měsíc se vůbec neotáčí",
+   "Jedna otočka trvá přesně 24 hodin",
+   "Odvrácenou stranu nikdy neosvítí Slunce"
+  ],
+  "Měsíc se za jeden oběh kolem Země otočí jednou kolem své osy. Říká se tomu vázaná rotace.",
+  "science.nasa.gov",
+  "https://science.nasa.gov/solar-system/moon/five-things-to-know-about-the-moon/",
+  2,
+  "pub",
+  "science",
+  237,
+  "pqcz237"
+ ],
+ [
+  "Věda a technika",
+  "Na jakém tělese přistál modul Philae evropské sondy Rosetta?",
+  [
+   "Na kometě",
+   "Na Měsíci",
+   "Na Marsu",
+   "Na měsíci Titan"
+  ],
+  "Modul dosedl na kometu 67P Čurjumov–Gerasimenko.",
+  "esa.int",
+  "https://www.esa.int/articles/about-us/directorates/science/rosetta/philae-s-extraordinary-comet-landing-relived",
+  2,
+  "pub",
+  "science",
+  238,
+  "pqcz238"
+ ],
+ [
+  "Film a televize",
+  "Co hledají cestovatelé z budoucnosti v seriálu Návštěvníci?",
+  [
+   "Sešity Adama Bernaua",
+   "Kouzelný prsten",
+   "Tajemnou krakatitovou bombu",
+   "Plány létajícího kola"
+  ],
+  "Výprava má pomocí školních sešitů mladého génia zachránit život na Zemi.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/898320-navstevnici/",
+  2,
+  "pub",
+  "film",
+  239,
+  "pqcz239"
+ ],
+ [
+  "Film a televize",
+  "Jak se jmenuje čaroděj, který v seriálu Arabela zavede pana Majera do světa pohádek?",
+  [
+   "Rumburak",
+   "Vigo",
+   "Mrakomor",
+   "Čáryfuk"
+  ],
+  "Rumburakovo setkání s panem Majerem propojí svět lidí s říší pohádek.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/898281-arabela/",
+  1,
+  "pub",
+  "film",
+  240,
+  "pqcz240"
+ ],
+ [
+  "Film a televize",
+  "Na kterém oddělení se odehrává hlavní děj původní Nemocnice na kraji města?",
+  [
+   "Na ortopedii",
+   "Na neurologii",
+   "Na dětském",
+   "Na očním"
+  ],
+  "Vedení ortopedie po primáři Sovovi přebírá doktor Blažej.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/899538-nemocnice-na-kraji-mesta/277320140120010/",
+  2,
+  "pub",
+  "film",
+  241,
+  "pqcz241"
+ ],
+ [
+  "Film a televize",
+  "Kdo režíroval film Pelíšky?",
+  [
+   "Jan Hřebejk",
+   "Jan Svěrák",
+   "Jiří Menzel",
+   "Věra Chytilová"
+  ],
+  "Hřebejk natočil Pelíšky podle scénáře Petra Jarchovského.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/1003204835-pelisky/",
+  1,
+  "pub",
+  "film",
+  242,
+  "pqcz242"
+ ],
+ [
+  "Film a televize",
+  "Čím se ve filmu Jáchyme, hoď ho do stroje! řídí hlavní hrdina při plánování svého života?",
+  [
+   "Kondiciogramem",
+   "Horoskopem z novin",
+   "Výkladem snů",
+   "Kartami od věštkyně"
+  ],
+  "Později zjistí, že výpočet byl určen jeho jmenovci.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/17516-jachyme-hod-ho-do-stroje/",
+  2,
+  "pub",
+  "film",
+  243,
+  "pqcz243"
+ ],
+ [
+  "Film a televize",
+  "Kdo jezdí jako závozník s řidičem Pávkem ve filmu Vesničko má středisková?",
+  [
+   "Otík",
+   "Pepa",
+   "Jarda",
+   "Karel"
+  ],
+  "Dvojici v kabině družstevního náklaďáku tvoří Pávek a Otík.",
+  "art.ceskatelevize.cz",
+  "https://art.ceskatelevize.cz/kulturni-prehled/vesnicko-ma-strediskova/0CdVH",
+  1,
+  "pub",
+  "film",
+  244,
+  "pqcz244"
+ ],
+ [
+  "Film a televize",
+  "Která pěvecká dvojice hrála hlavní role v pohádce Šíleně smutná princezna?",
+  [
+   "Helena Vondráčková a Václav Neckář",
+   "Marta Kubišová a Karel Gott",
+   "Hana Zagorová a Petr Rezek",
+   "Marie Rottrová a Pavel Bobek"
+  ],
+  "Vondráčková hrála princeznu a Neckář prince.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/16019-silene-smutna-princezna/",
+  1,
+  "pub",
+  "film",
+  245,
+  "pqcz245"
+ ],
+ [
+  "Města a kraje",
+  "Ve kterém západočeském městě stojí Velká synagoga v sadech Pětatřicátníků?",
+  [
+   "V Plzni",
+   "V Chebu",
+   "V Karlových Varech",
+   "V Domažlicích"
+  ],
+  "Velká synagoga je jednou z výrazných dominant centra Plzně.",
+  "visitczechia.com",
+  "https://www.visitczechia.com/en-us/things-to-do/places/landmarks/jewish-monuments/c-pilsen-great-synagogue",
+  1,
+  "pub",
+  "places",
+  246,
+  "pqcz246"
+ ],
+ [
+  "Umění",
+  "Ze které země pochází medově žlutý onyx ve vile Tugendhat?",
+  [
+   "Z Maroka",
+   "Z Indie",
+   "Z Mexika",
+   "Z Řecka"
+  ],
+  "Kámen s bílou kresbou pochází z pohoří Atlas v severní Africe.",
+  "vilatugendhat.cz",
+  "https://www.vilatugendhat.cz/o-dome/dum/",
+  4,
+  "pub",
+  "art",
+  247,
+  "pqcz247"
+ ],
+ [
+  "Památky",
+  "Jak se říká technice, kterou vznikla typická „psaníčka“ na fasádě litomyšlského zámku?",
+  [
+   "Sgrafito",
+   "Mozaika",
+   "Vitráž",
+   "Intarzie"
+  ],
+  "Fasádu pokrývají tisíce obrazců vyškrábaných do vrstev omítky.",
+  "kudyznudy.cz",
+  "https://www.kudyznudy.cz/aktuality/svetovecesko-a-rozmarne-renesancni-vzkazy-na-zdech",
+  2,
+  "pub",
+  "heritage",
+  248,
+  "pqcz248"
+ ],
+ [
+  "Živý svět",
+  "Která zoologická zahrada pod Ještědem proslula chovem bílých tygrů?",
+  [
+   "Liberecká",
+   "Děčínská",
+   "Jihlavská",
+   "Plzeňská"
+  ],
+  "V Liberci se například v roce 2012 samici Surya Báře narodila tři bílá tygřata.",
+  "kudyznudy.cz",
+  "https://www.kudyznudy.cz/aktuality/v-zoo-liberec-se-narodili-bili-tygri",
+  1,
+  "pub",
+  "life",
+  249,
+  "pqcz249"
+ ],
+ [
+  "Tradice a řemesla",
+  "Jaký tvar v rozkrojeném vánočním jablku podle tradice věští zdraví?",
+  [
+   "Hvězdička",
+   "Křížek",
+   "Kruh",
+   "Srdíčko"
+  ],
+  "Jablko se rozkrojí kolmo ke stopce. Hvězdička v jádřinci je dobré znamení.",
+  "kudyznudy.cz",
+  "https://www.kudyznudy.cz/aktuality/patky-z-vanocek-a-sekera-pod-stolem-stedry-den-je",
+  1,
+  "pub",
+  "craft",
+  250,
+  "pqcz250"
  ]
 ]

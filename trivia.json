@@ -2158,5 +2158,545 @@
   "people",
   270,
   "pqcz270"
+ ],
+ [
+  "Hudba",
+  "Který nástroj přednáší slavnou úvodní melodii Larga z Dvořákovy Novosvětské?",
+  [
+   "Anglický roh",
+   "Lesní roh",
+   "Klarinet",
+   "Příčná flétna"
+  ],
+  "Po úvodních akordech zazní hlavní téma druhé věty na anglický roh.",
+  "antonin-dvorak.cz",
+  "https://www.antonin-dvorak.cz/dilo/symfonie-c-9/",
+  2,
+  "pub",
+  "music",
+  271,
+  "pqcz271"
+ ],
+ [
+  "Hudba",
+  "Pro jaké obsazení vznikla původní klavírní verze první řady Dvořákových Slovanských tanců?",
+  [
+   "Čtyři ruce na jednom klavíru",
+   "Jeden sólista na klavír",
+   "Klavír a housle",
+   "Klavír a violoncello"
+  ],
+  "Čtyřruční hra umožnila lidem hrát Slovanské tance i doma.",
+  "antonin-dvorak.cz",
+  "https://www.antonin-dvorak.cz/dilo/slovanske-tance-1-pro-klavir/",
+  4,
+  "pub",
+  "music",
+  272,
+  "pqcz272"
+ ],
+ [
+  "Města a kraje",
+  "Do které obce se vypravíš za rodným domem Antonína Dvořáka?",
+  [
+   "Nelahozeves",
+   "Hukvaldy",
+   "Křečovice",
+   "Polička"
+  ],
+  "Skladatel se narodil v Nelahozevsi poblíž Kralup nad Vltavou.",
+  "antonin-dvorak.cz",
+  "https://www.antonin-dvorak.cz/zivot/mista/nelahozeves/",
+  1,
+  "pub",
+  "places",
+  273,
+  "pqcz273"
+ ],
+ [
+  "Hudba",
+  "Ve které Janáčkově opeře vystupují Kostelnička a Jenůfa?",
+  [
+   "Její pastorkyňa",
+   "Káťa Kabanová",
+   "Věc Makropulos",
+   "Z mrtvého domu"
+  ],
+  "Kostelnička Buryjovka a její nevlastní dcera Jenůfa jsou ústředními postavami této opery.",
+  "narodni-divadlo.cz",
+  "https://www.narodni-divadlo.cz/cs/predstaveni/jeji-pastorkyna-Jf-g1CcVSOWgvmDPYmoYEQ",
+  2,
+  "pub",
+  "music",
+  274,
+  "pqcz274"
+ ],
+ [
+  "Hudba",
+  "Kdo složil operu Příhody lišky Bystroušky?",
+  [
+   "Leoš Janáček",
+   "Bohuslav Martinů",
+   "Antonín Dvořák",
+   "Bedřich Smetana"
+  ],
+  "Janáček v ní propojil svět lidí a zvířat s příběhem o koloběhu přírody.",
+  "narodni-divadlo.cz",
+  "https://www.narodni-divadlo.cz/cs/predstaveni/prihody-lisky-bystrousky-l-janacek-1639672",
+  1,
+  "pub",
+  "music",
+  275,
+  "pqcz275"
+ ],
+ [
+  "Hudba",
+  "Co má v Prodané nevěstě na starosti Kecal?",
+  [
+   "Dohazuje sňatky",
+   "Vede hospodu",
+   "Řídí cirkus",
+   "Spravuje mlýn"
+  ],
+  "Vesnický dohazovač se snaží domluvit výhodný sňatek.",
+  "media.narodni-divadlo.cz",
+  "https://media.narodni-divadlo.cz/11302/1575535402-magazin-2015-duben.pdf",
+  1,
+  "pub",
+  "music",
+  276,
+  "pqcz276"
+ ],
+ [
+  "Hudba",
+  "Jak se jmenuje čert, který si v opeře Čert a Káča odnese Káču do pekla?",
+  [
+   "Marbuel",
+   "Mefistofeles",
+   "Belzebub",
+   "Solfernus"
+  ],
+  "V opeře vystupuje také ovčák Jirka, který pomůže čerta přelstít.",
+  "narodni-divadlo.cz",
+  "https://www.narodni-divadlo.cz/cs/predstaveni/cert-a-kaca-1520135",
+  4,
+  "pub",
+  "music",
+  277,
+  "pqcz277"
+ ],
+ [
+  "Památky",
+  "Ve kterém dnešním pražském divadle měl světovou premiéru Mozartův Don Giovanni?",
+  [
+   "Ve Stavovském",
+   "V Národním",
+   "V Hudebním divadle Karlín",
+   "Ve Státní opeře"
+  ],
+  "Roku 1787 se dnešní Stavovské divadlo jmenovalo Nosticovo.",
+  "narodni-divadlo.cz",
+  "https://www.narodni-divadlo.cz/cs/aktuality/premiera-dona-giovannho-na-ct-art",
+  2,
+  "pub",
+  "heritage",
+  278,
+  "pqcz278"
+ ],
+ [
+  "Umění",
+  "Který český malíř vytvořil abstraktní obraz Amorfa. Dvoubarevná fuga?",
+  [
+   "František Kupka",
+   "Mikoláš Aleš",
+   "Josef Mánes",
+   "Václav Brožík"
+  ],
+  "Kupkův obraz z roku 1912 má v názvu odkaz na hudební formu.",
+  "ngprague.cz",
+  "https://www.ngprague.cz/o-nas/novinky/150-let-od-narozeni-frantiska-kupky",
+  2,
+  "pub",
+  "art",
+  279,
+  "pqcz279"
+ ],
+ [
+  "Umění",
+  "Pod jakým jménem se proslavila malířka Marie Čermínová?",
+  [
+   "Toyen",
+   "Míla Doleželová",
+   "Zdenka Braunerová",
+   "Adriena Šimotová"
+  ],
+  "Jméno Toyen si zvolila jako umělecký pseudonym.",
+  "ngprague.cz",
+  "https://www.ngprague.cz/o-nas/novinky/120-vyroci-narozeni-toyen",
+  2,
+  "pub",
+  "art",
+  280,
+  "pqcz280"
+ ],
+ [
+  "Umění",
+  "Ke kterému architektonickému směru patří pražský Veletržní palác?",
+  [
+   "Funkcionalismus",
+   "Secese",
+   "Baroko",
+   "Novogotika"
+  ],
+  "Budova původně určená pro veletrhy patří k výrazným ukázkám českého funkcionalismu.",
+  "ngprague.cz",
+  "https://www.ngprague.cz/o-nas/budovy/veletrzni-palac",
+  1,
+  "pub",
+  "art",
+  281,
+  "pqcz281"
+ ],
+ [
+  "Umění",
+  "Kdo navrhl kubistický Dům U Černé Matky Boží?",
+  [
+   "Josef Gočár",
+   "Jan Kotěra",
+   "Jože Plečnik",
+   "Josef Zítek"
+  ],
+  "Dům podle Gočárova návrhu vznikl roku 1912 na pražském Starém Městě.",
+  "prague.eu",
+  "https://prague.eu/cs/objevujte/umeleckoprumyslove-museum-dum-u-cerne-matky-bozi/",
+  2,
+  "pub",
+  "art",
+  282,
+  "pqcz282"
+ ],
+ [
+  "Umění",
+  "Který taneční pár připomínají věže pražského Tančícího domu?",
+  [
+   "Ginger Rogersová a Fred Astaire",
+   "Cyd Charisseová a Gene Kelly",
+   "Margot Fonteynová a Rudolf Nurejev",
+   "Jayne Torvillová a Christopher Dean"
+  ],
+  "Odlišné tvary věží mají připomínat dvojici amerických filmových tanečníků.",
+  "prague.eu",
+  "https://prague.eu/cs/objevujte/tancici-dum/",
+  1,
+  "pub",
+  "art",
+  283,
+  "pqcz283"
+ ],
+ [
+  "Dějiny",
+  "Který pražský most zničila povodeň roku 1342 a později jej nahradil Karlův most?",
+  [
+   "Juditin",
+   "Palackého",
+   "Hlávkův",
+   "Mánesův"
+  ],
+  "Z Juditina mostu se dodnes zachovaly části původní kamenné stavby.",
+  "prague.eu",
+  "https://prague.eu/cs/akce/trikralove-otuzilecke-plavani/",
+  2,
+  "pub",
+  "past",
+  284,
+  "pqcz284"
+ ],
+ [
+  "Města a kraje",
+  "Co si může šťastlivec odnést z brněnského orloje na náměstí Svobody?",
+  [
+   "Skleněnou kuličku",
+   "Mosaznou minci",
+   "Dřevěnou kostku",
+   "Porcelánový zvonek"
+  ],
+  "Orloj každý den uvolní jednu kuličku, která odkazuje na pověst o obléhání města.",
+  "cosedeje.brno.cz",
+  "https://cosedeje.brno.cz/w/15-faktu-o-orloji-ktery-dnes-slavi-patnactiny",
+  1,
+  "pub",
+  "places",
+  285,
+  "pqcz285"
+ ],
+ [
+  "Umění",
+  "Kdo navrhl poválečnou mozaikovou výzdobu olomouckého orloje?",
+  [
+   "Karel Svolinský",
+   "Alfons Mucha",
+   "Max Švabinský",
+   "Josef Čapek"
+  ],
+  "Svolinský do výzdoby z padesátých let začlenil i motiv Jízdy králů.",
+  "tourism.olomouc.eu",
+  "https://tourism.olomouc.eu/mista/orloj/",
+  4,
+  "pub",
+  "art",
+  286,
+  "pqcz286"
+ ],
+ [
+  "Osobnosti",
+  "Který architekt spojil na vrcholu Ještědu televizní vysílač a hotel v jednu stavbu?",
+  [
+   "Karel Hubáček",
+   "Vlado Milunić",
+   "Jan Kaplický",
+   "Pavel Janák"
+  ],
+  "Hubáčkova stavba navazuje svým tvarem na siluetu hory.",
+  "167mml.liberec.cz",
+  "https://167mml.liberec.cz/cz/aktuality/zpravy-z-mesta/pred-rokem-zemrel-tvurce-slavneho-hotelu-vysilace-jested.html",
+  2,
+  "pub",
+  "people",
+  287,
+  "pqcz287"
+ ],
+ [
+  "Památky",
+  "Kde najdeš nejvyšší kostelní věž v Česku?",
+  [
+   "V Plzni",
+   "V Olomouci",
+   "V Praze",
+   "V Brně"
+  ],
+  "Věž patří ke katedrále svatého Bartoloměje na plzeňském náměstí.",
+  "plzen.eu",
+  "https://plzen.eu/o-meste/aktuality/aktuality-z-mesta/katedrala-sv-bartolomeje-hlasi-opravu-zvonove-stolice/",
+  2,
+  "pub",
+  "heritage",
+  288,
+  "pqcz288"
+ ],
+ [
+  "Umění",
+  "Jaké zvíře krotí Samson na kašně v Českých Budějovicích?",
+  [
+   "Lva",
+   "Býka",
+   "Medvěda",
+   "Koně"
+  ],
+  "Na vrcholu kašny stojí sousoší biblického Samsona se lvem.",
+  "budejce.cz",
+  "https://budejce.cz/aktivity/5-samsonova-kasna",
+  2,
+  "pub",
+  "art",
+  289,
+  "pqcz289"
+ ],
+ [
+  "Věda a technika",
+  "Jakou neobvyklou místnost ukrývá výtah ve zlínském Baťově mrakodrapu?",
+  [
+   "Kancelář ředitele",
+   "Lékařskou ordinaci",
+   "Promítací kabinu",
+   "Prodejnu obuvi"
+  ],
+  "Pojízdná kancelář umožňovala řediteli přesouvat se mezi patry i s pracovním zázemím.",
+  "zlin.eu",
+  "https://www.zlin.eu/tiskove-zpravy/batuv-mrakodrap-slavi-osmdesatku-6238",
+  1,
+  "pub",
+  "science",
+  290,
+  "pqcz290"
+ ],
+ [
+  "Dějiny",
+  "Jak se jmenuje štíhlá pravěká figurka nalezená na ostravském Landeku?",
+  [
+   "Petřkovická venuše",
+   "Věstonická venuše",
+   "Willendorfská venuše",
+   "Venuše z Lespugue"
+  ],
+  "Petřkovická venuše se od mnoha dalších pravěkých venuší liší štíhlou postavou.",
+  "visitostrava.eu",
+  "https://www.visitostrava.eu/cz/objevuj-ostravu/tipy-na-vylety/582-magicky-landek.html",
+  4,
+  "pub",
+  "past",
+  291,
+  "pqcz291"
+ ],
+ [
+  "Za hranicemi",
+  "Které italské město se rozrostlo na 118 ostrůvcích v laguně?",
+  [
+   "Benátky",
+   "Janov",
+   "Rimini",
+   "Neapol"
+  ],
+  "Město v laguně se už v 10. století stalo významnou námořní mocností.",
+  "whc.unesco.org",
+  "https://whc.unesco.org/en/list/394/",
+  1,
+  "pub",
+  "world",
+  292,
+  "pqcz292"
+ ],
+ [
+  "Dějiny",
+  "Která sopka pohřbila roku 79 Pompeje a Herculaneum?",
+  [
+   "Vesuv",
+   "Etna",
+   "Stromboli",
+   "Vulcano"
+  ],
+  "Obě římská města zasáhla stejná erupce Vesuvu.",
+  "whc.unesco.org",
+  "https://whc.unesco.org/en/list/829",
+  1,
+  "pub",
+  "past",
+  293,
+  "pqcz293"
+ ],
+ [
+  "Živý svět",
+  "Kterých zvířat se při každoročním putování přes Serengeti přesouvají víc než milion kusů?",
+  [
+   "Pakoní",
+   "Slonů",
+   "Nosorožců",
+   "Žiraf"
+  ],
+  "Stáda pakoňů při velké migraci doprovázejí i zebry a gazely.",
+  "whc.unesco.org",
+  "https://whc.unesco.org/en/list/156/",
+  2,
+  "pub",
+  "life",
+  294,
+  "pqcz294"
+ ],
+ [
+  "Za hranicemi",
+  "Co se tradičně scházelo pod širým nebem na islandském místě zvaném Thingvellir?",
+  [
+   "Parlament",
+   "Královský orchestr",
+   "Univerzitní senát",
+   "Námořní akademie"
+  ],
+  "Islandský sněm Althing zasedal pod širým nebem v přírodní krajině.",
+  "whc.unesco.org",
+  "https://whc.unesco.org/en/list/1152/",
+  2,
+  "pub",
+  "world",
+  295,
+  "pqcz295"
+ ],
+ [
+  "Za hranicemi",
+  "Která bohyně byla patronkou starověkých Athén?",
+  [
+   "Athéna",
+   "Héra",
+   "Artemis",
+   "Afrodita"
+  ],
+  "Na Akropoli stál i chrám Athény Niké.",
+  "whc.unesco.org",
+  "https://whc.unesco.org/en/list/404/",
+  1,
+  "pub",
+  "world",
+  296,
+  "pqcz296"
+ ],
+ [
+  "Za hranicemi",
+  "S jakými astronomickými okamžiky je spojená orientace hlavní osy Stonehenge?",
+  [
+   "Se slunovraty",
+   "Se zatměními Měsíce",
+   "S průlety Halleyovy komety",
+   "S návraty Marsu do opozice"
+  ],
+  "Osa stavby souvisí s letním východem a zimním západem Slunce při slunovratu.",
+  "whc.unesco.org",
+  "https://whc.unesco.org/en/list/373/",
+  2,
+  "pub",
+  "world",
+  297,
+  "pqcz297"
+ ],
+ [
+  "Dějiny",
+  "Která civilizace vybudovala na Yucatánu město Chichén Itzá?",
+  [
+   "Mayové",
+   "Inkové",
+   "Aztékové",
+   "Mochikové"
+  ],
+  "Chichén Itzá patřilo k nejvýznamnějším mayským centrům Yucatánu.",
+  "whc.unesco.org",
+  "https://whc.unesco.org/en/list/483/",
+  1,
+  "pub",
+  "past",
+  298,
+  "pqcz298"
+ ],
+ [
+  "Za hranicemi",
+  "Koho představují obří kamenné sochy moai na ostrově Rapa Nui?",
+  [
+   "Předky obyvatel",
+   "Evropské námořníky",
+   "Nepřátelské válečníky",
+   "Zajatce z pevniny"
+  ],
+  "Moai připomínaly předky a stály na obřadních plošinách.",
+  "whc.unesco.org",
+  "https://whc.unesco.org/en/list/715",
+  1,
+  "pub",
+  "world",
+  299,
+  "pqcz299"
+ ],
+ [
+  "Živý svět",
+  "Kolik druhů korálů uvádí UNESCO u Velkého bariérového útesu?",
+  [
+   "Přibližně 400",
+   "Přibližně 20",
+   "Přibližně 80",
+   "Přibližně 4 000"
+  ],
+  "Vedle čtyř set druhů korálů uvádí UNESCO také zhruba 1 500 druhů ryb.",
+  "whc.unesco.org",
+  "https://whc.unesco.org/en/list/154/",
+  4,
+  "pub",
+  "life",
+  300,
+  "pqcz300"
  ]
 ]

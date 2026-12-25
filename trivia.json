@@ -7198,5 +7198,455 @@
   "life",
   550,
   "pqcz550"
+ ],
+ [
+  "Čeština",
+  "Co musíš držet v ruce, abys mohl v mariáši ohlásit hlášku?",
+  [
+   "Krále a svrška stejné barvy",
+   "Eso a desítku stejné barvy",
+   "Všechny čtyři sedmy",
+   "Dva krále různých barev"
+  ],
+  "Hlášku tvoří král se svrškem v jedné barvě.",
+  "cs.wikipedia.org",
+  "https://cs.wikipedia.org/wiki/Mari%C3%A1%C5%A1",
+  2,
+  "pub",
+  "words",
+  551,
+  "pqcz551"
+ ],
+ [
+  "Čeština",
+  "Hrajete klasické Prší. Soupeř vynesl sedmu a ty nemáš čím přebít. Kolik karet si lízneš?",
+  [
+   "Dvě",
+   "Jednu",
+   "Tři",
+   "Čtyři"
+  ],
+  "Za jednu sedmu se dobírají dvě karty. Další sedma by počet zvýšila.",
+  "cs.wikipedia.org",
+  "https://cs.wikipedia.org/wiki/Pr%C5%A1%C3%AD",
+  1,
+  "pub",
+  "words",
+  552,
+  "pqcz552"
+ ],
+ [
+  "Tradice a řemesla",
+  "Kam tě zvou trampové, když chystají potlach?",
+  [
+   "Na setkání u slavnostního ohně",
+   "Na závod po řece",
+   "Na noční pochod podle mapy",
+   "Na stavbu srubu"
+  ],
+  "K trampskému potlachu patří společné posezení kolem slavnostního ohně.",
+  "vary.rozhlas.cz",
+  "https://vary.rozhlas.cz/sobotni-nocni-linka-rika-vam-neco-tramping-8943972",
+  1,
+  "pub",
+  "craft",
+  553,
+  "pqcz553"
+ ],
+ [
+  "Sport",
+  "V bowlingu ti po prvním hodu zůstaly dvě kuželky. Druhým shodíš obě. Co se zapíše?",
+  [
+   "Spare",
+   "Strike",
+   "Split",
+   "Faul"
+  ],
+  "Spare znamená, že na všech deset kuželek stačily dva hody. Strike vyžaduje jediný.",
+  "bowling.cz",
+  "https://bowling.cz/bowling-pruvodce/",
+  2,
+  "pub",
+  "sport",
+  554,
+  "pqcz554"
+ ],
+ [
+  "Sport",
+  "Proč má jeden volejbalista na hřišti jinou barvu dresu než spoluhráči?",
+  [
+   "Hraje na pozici libera",
+   "Je kapitánem",
+   "Je právě na podání",
+   "Vstřídal za zraněného hráče"
+  ],
+  "Kontrastní dres odlišuje libero, specialistu na obranu.",
+  "images.volleyballworld.com",
+  "https://images.volleyballworld.com/image/upload/fl_attachment/fivb-prd/lmkrdhhmxwo2fyuwi4e3.pdf",
+  1,
+  "pub",
+  "sport",
+  555,
+  "pqcz555"
+ ],
+ [
+  "Živý svět",
+  "Co bys našel mezi prsty vydry říční, kdybys její tlapku viděl zblízka?",
+  [
+   "Plovací blány",
+   "Přísavky",
+   "Řady drobných šupin",
+   "Rohovité ostny"
+  ],
+  "Blány zvětšují plochu tlapek při záběru ve vodě.",
+  "temata.rozhlas.cz",
+  "https://temata.rozhlas.cz/vydry-krasne-hrave-a-ohrozene-7863499",
+  1,
+  "pub",
+  "life",
+  556,
+  "pqcz556"
+ ],
+ [
+  "Tradice a řemesla",
+  "Kam se podle vánočního zvyku schovává kapří šupina, aby se tě držely peníze?",
+  [
+   "Do peněženky",
+   "Pod polštář",
+   "Do květináče",
+   "Za nástěnné hodiny"
+  ],
+  "Šupina má v peněžence zajistit dostatek peněz po celý příští rok.",
+  "budejovice.rozhlas.cz",
+  "https://budejovice.rozhlas.cz/kapri-supiny-jsou-pro-vedce-jako-knihy-dokazi-z-nich-vycist-zajimave-informace-7044872",
+  1,
+  "pub",
+  "craft",
+  557,
+  "pqcz557"
+ ],
+ [
+  "Živý svět",
+  "Kam se z moře vrací dospělý losos obecný, když se jde třít?",
+  [
+   "Do řeky, kde se vylíhl",
+   "Na dno hlubokého moře",
+   "Do pobřežních lagun",
+   "Do teplých vod u rovníku"
+  ],
+  "Mladí lososi putují po proudu do moře. K rozmnožování se vracejí proti proudu domů.",
+  "vary.rozhlas.cz",
+  "https://vary.rozhlas.cz/pred-dvaceti-lety-se-v-ceskych-vodach-opet-objevili-lososi-uspesny-projekt-8855286",
+  2,
+  "pub",
+  "life",
+  558,
+  "pqcz558"
+ ],
+ [
+  "Česká příroda",
+  "Které řece u soutoku se Želivkou říkají čeští trampové a vodáci Zlatá řeka?",
+  [
+   "Sázavě",
+   "Otavě",
+   "Berounce",
+   "Lužnici"
+  ],
+  "Na zlatavém zbarvení vody v Sázavě se podílejí splavené částečky jílu.",
+  "regiony.rozhlas.cz",
+  "https://regiony.rozhlas.cz/soutok-zelivky-a-sazavy-ve-strednich-cechach-patri-k-tem-nejromantictejsim-u-nas-8865477",
+  2,
+  "pub",
+  "nature",
+  559,
+  "pqcz559"
+ ],
+ [
+  "Památky",
+  "Kterým dopravním prostředkem se svezeš po kamenném viaduktu u Žampachu v Posázaví?",
+  [
+   "Vlakem",
+   "Tramvají",
+   "Trolejbusem",
+   "Lanovkou"
+  ],
+  "Přes žampašský viadukt jezdí vlaky známé jako Posázavský pacifik.",
+  "brno.rozhlas.cz",
+  "https://brno.rozhlas.cz/nejvyssi-cesky-viadukt-ma-sedm-masivnich-oblouku-jezdi-pres-nej-posazavsky-7431434",
+  2,
+  "pub",
+  "heritage",
+  560,
+  "pqcz560"
+ ],
+ [
+  "Čeština",
+  "Na vodě ti půjčí kánoi a posadí tě na háčka. Kde budeš sedět?",
+  [
+   "Vpředu",
+   "Vzadu",
+   "Uprostřed",
+   "Na břehu jako náhradník"
+  ],
+  "Háček sedí na přídi, zadák na zádi.",
+  "plzen.rozhlas.cz",
+  "https://plzen.rozhlas.cz/hacek-zadak-porcelan-vodacka-sezona-je-v-plnem-proudu-6737492",
+  1,
+  "pub",
+  "words",
+  561,
+  "pqcz561"
+ ],
+ [
+  "Dějiny",
+  "Pod kterým hradem uspořádal Antonín Benjamin Svojsík první český skautský tábor?",
+  [
+   "Pod Lipnicí",
+   "Pod Karlštejnem",
+   "Pod Křivoklátem",
+   "Pod Bezdězem"
+  ],
+  "Tábor nedaleko Lipnice patří k počátkům českého skautingu v roce 1912.",
+  "plzen.rozhlas.cz",
+  "https://plzen.rozhlas.cz/ste-vyroci-ceskeho-skautingu-si-pripomneli-skauti-v-plzni-6756176",
+  4,
+  "pub",
+  "past",
+  562,
+  "pqcz562"
+ ],
+ [
+  "Hudba",
+  "Čí hlas znáš z trampské písně Rosa na kolejích, která uspěla na Portě ve Svitavách?",
+  [
+   "Wabiho Daňka",
+   "Ivana Mládka",
+   "Pavla Bobka",
+   "Františka Ringa Čecha"
+  ],
+  "Na svitavské Portě zazářila vedle Rosy na kolejích také píseň Kamarád Honzy Nedvěda.",
+  "pardubice.rozhlas.cz",
+  "https://pardubice.rozhlas.cz/rosu-na-kolejich-proslavila-svitavska-porta-jaka-bude-ta-letosni-8982084",
+  1,
+  "pub",
+  "music",
+  563,
+  "pqcz563"
+ ],
+ [
+  "Jídlo a pití",
+  "Odkud musejí pocházet hrozny, aby se z nich vyrobený nápoj směl u nás prodávat jako burčák?",
+  [
+   "Z Česka",
+   "Z kterékoliv země EU",
+   "Jen z jižní Moravy",
+   "Z Česka nebo Slovenska"
+  ],
+  "Pro název burčák musí být hrozny sklizené i zpracované na území Česka.",
+  "szpi.gov.cz",
+  "https://www.szpi.gov.cz/clanek/vybrane-komodity-vino-vino.aspx?q=Y2hudW09Nw%3D%3D",
+  2,
+  "pub",
+  "food",
+  564,
+  "pqcz564"
+ ],
+ [
+  "Věda a technika",
+  "Co vyjadřuje dvanáctka u dvanáctistupňového piva?",
+  [
+   "Podíl extraktu v původní mladině",
+   "Procento alkoholu",
+   "Počet dní hlavního kvašení",
+   "Teplotu při stáčení"
+  ],
+  "Před kvašením připadá na sto gramů mladiny přibližně dvanáct gramů extraktu.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/prepis-pivo-ve-vsech-podobach-27-prosince-7539497",
+  2,
+  "pub",
+  "science",
+  565,
+  "pqcz565"
+ ],
+ [
+  "Živý svět",
+  "Jak se jmenuje žlutý prášek, který najdeš po rozebrání chmelové šištice?",
+  [
+   "Lupulin",
+   "Pektin",
+   "Kasein",
+   "Inulin"
+  ],
+  "Lupulin se skrývá ve žlázkách samičích chmelových šištic.",
+  "hradec.rozhlas.cz",
+  "https://hradec.rozhlas.cz/bylinky-od-dobroty-tedy-od-bylinkarky-terezy-skutilove-co-sbirat-a-jak-pak-9635622",
+  4,
+  "pub",
+  "life",
+  566,
+  "pqcz566"
+ ],
+ [
+  "Tradice a řemesla",
+  "Na který den tradičně připadá první slavnostní přípitek svatomartinským vínem?",
+  [
+   "11. listopadu",
+   "28. září",
+   "28. října",
+   "6. prosince"
+  ],
+  "Tradiční čas otevření je v 11 hodin na svátek Martina.",
+  "pardubice.rozhlas.cz",
+  "https://pardubice.rozhlas.cz/svezi-lehke-s-chuti-ovoce-otvirame-svatomartinska-vina-8867589",
+  1,
+  "pub",
+  "craft",
+  567,
+  "pqcz567"
+ ],
+ [
+  "Čeština",
+  "Vinař si ve sklepě bere do ruky koštýř. Co s ním udělá?",
+  [
+   "Natáhne víno ze sudu",
+   "Změří cukernatost moštu",
+   "Zazátkuje láhev",
+   "Rozdrtí hrozny"
+  ],
+  "Koštýřem lze odebrat vzorek ze sudu a nalít ho rovnou do skleničky.",
+  "budejovice.rozhlas.cz",
+  "https://budejovice.rozhlas.cz/kostyr-jde-o-dekoraci-nebo-nezbytne-nacini-7419509",
+  2,
+  "pub",
+  "words",
+  568,
+  "pqcz568"
+ ],
+ [
+  "Jídlo a pití",
+  "Na jaké počasí čeká vinař, který chce sklidit hrozny na ledové víno?",
+  [
+   "Na silný mráz",
+   "Na dlouhý déšť",
+   "Na horký suchý vítr",
+   "Na ranní mlhu při oblevě"
+  ],
+  "Hrozny se na ledové víno sklízejí zmrzlé přímo na vinici.",
+  "radiozurnal.rozhlas.cz",
+  "https://radiozurnal.rozhlas.cz/ledove-vino-mozna-letos-nebude-jeste-neni-dostatecny-mraz-6258456",
+  1,
+  "pub",
+  "food",
+  569,
+  "pqcz569"
+ ],
+ [
+  "Jídlo a pití",
+  "Z jakého masa ti v hospodě nejspíš připraví moravského vrabce?",
+  [
+   "Z vepřového",
+   "Z hovězího",
+   "Z kachního",
+   "Z králičího"
+  ],
+  "Za ptačím názvem se skrývají pečené kousky vepřového, často se zelím a knedlíkem.",
+  "vysocina.rozhlas.cz",
+  "https://vysocina.rozhlas.cz/mekkoucky-moravsky-vrabec-9572651",
+  1,
+  "pub",
+  "food",
+  570,
+  "pqcz570"
+ ],
+ [
+  "Města a kraje",
+  "Do kterého města vyrazíš za Africkým muzeem cestovatele Emila Holuba?",
+  [
+   "Do Holic",
+   "Do Dvora Králové nad Labem",
+   "Do Zlína",
+   "Do Napajedel"
+  ],
+  "Holice připomínají svého rodáka muzeem věnovaným jeho africkým cestám.",
+  "pardubice.rozhlas.cz",
+  "https://pardubice.rozhlas.cz/emil-holub-se-rozdal-muzeum-jeho-veci-hledalo-vsude-mozne-7662303",
+  2,
+  "pub",
+  "places",
+  571,
+  "pqcz571"
+ ],
+ [
+  "Dějiny",
+  "Jak se český fyzik František Běhounek dostal v roce 1928 nad severní pól?",
+  [
+   "Vzducholodí",
+   "Hydroplánem",
+   "Vrtulníkem",
+   "Horkovzdušným balonem"
+  ],
+  "Běhounek byl členem výpravy Umberta Nobileho na vzducholodi Italia.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/co-meril-behounek-na-severnim-polu-7527742",
+  4,
+  "pub",
+  "past",
+  572,
+  "pqcz572"
+ ],
+ [
+  "Osobnosti",
+  "Kterou automobilovou značku doplníš do názvu vzpomínek závodnice Elišky Junkové Má vzpomínka je…?",
+  [
+   "Bugatti",
+   "Tatra",
+   "Alfa Romeo",
+   "Škoda"
+  ],
+  "Junková spojila svou závodní kariéru i název knihy se značkou Bugatti.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/43-elizabetta-bravissima-pribeh-zavodnice-elisky-junkove-9584430",
+  2,
+  "pub",
+  "people",
+  573,
+  "pqcz573"
+ ],
+ [
+  "Literatura",
+  "Čí Domácí kuchařka vyšla poprvé v roce 1826?",
+  [
+   "Magdaleny Dobromily Rettigové",
+   "Boženy Němcové",
+   "Karoliny Světlé",
+   "Elišky Krásnohorské"
+  ],
+  "Magdalena Dobromila Rettigová vydala Domácí kuchařku už v první polovině 19. století.",
+  "rozhlas.cz",
+  "https://www.rozhlas.cz/magdalena-dobromila-rettigova-7963674",
+  1,
+  "pub",
+  "books",
+  574,
+  "pqcz574"
+ ],
+ [
+  "Umění",
+  "Který český výtvarník stojí za loutkovými filmy Špalíček a Sen noci svatojánské?",
+  [
+   "Jiří Trnka",
+   "Zdeněk Miler",
+   "Adolf Born",
+   "Radek Pilař"
+  ],
+  "Ve Špalíčku z roku 1947 ožívají Trnkovy loutky.",
+  "vltava.rozhlas.cz",
+  "https://vltava.rozhlas.cz/loutky-jiriho-trnky-v-tvrzi-7879813",
+  2,
+  "pub",
+  "art",
+  575,
+  "pqcz575"
  ]
 ]

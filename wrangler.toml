@@ -12,7 +12,7 @@ run_worker_first = ["/api/*"]
 binding = "DB"
 database_name = "pub-quiz-cz"
 migrations_dir = "migrations"
-database_id = "REPLACE_WITH_NEW_CZ_D1_ID"
+database_id = "8575c27c-62b7-4847-84df-87df5971cb9a"
 [triggers]
 crons = ["15 3 * * *"]
 [[ratelimits]]

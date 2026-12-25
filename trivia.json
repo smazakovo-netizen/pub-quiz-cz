@@ -6298,5 +6298,455 @@
   "craft",
   500,
   "pqcz500"
+ ],
+ [
+  "Věda a technika",
+  "Která látka dává chilli papričkám jejich pálivost?",
+  [
+   "Kapsaicin",
+   "Kofein",
+   "Mentol",
+   "Pektin"
+  ],
+  "Kapsaicin v ústech vyvolává pocit pálení, i když je paprička studená.",
+  "pardubice.rozhlas.cz",
+  "https://pardubice.rozhlas.cz/spaluji-nejen-jazyk-ale-i-prebytecna-kila-zkuste-chilli-papricky-6028839",
+  1,
+  "pub",
+  "science",
+  501,
+  "pqcz501"
+ ],
+ [
+  "Jídlo a pití",
+  "Co hlavně rozhoduje o tom, zda z plodů pepřovníku získáme černý, bílý nebo zelený pepř?",
+  [
+   "Zralost a způsob zpracování",
+   "Nadmořská výška plantáže",
+   "Barva půdy",
+   "Množství soli v zálivce"
+  ],
+  "Z jedné rostliny lze podle doby sklizně a další úpravy získat různé druhy pepře.",
+  "radiozurnal.rozhlas.cz",
+  "https://radiozurnal.rozhlas.cz/cerny-zeleny-bily-a-cerveny-pepr-jaky-je-mezi-nimi-rozdil-6234516",
+  2,
+  "pub",
+  "food",
+  502,
+  "pqcz502"
+ ],
+ [
+  "Živý svět",
+  "Co vlastně přidáváš do svařáku, když do něj vhodíš hřebíček?",
+  [
+   "Nerozvité květní poupě",
+   "Kousek kořene",
+   "Usušenou bobuli",
+   "Semínko"
+  ],
+  "Poupata hřebíčkovce se sklízejí ještě před rozkvětem.",
+  "hradec.rozhlas.cz",
+  "https://hradec.rozhlas.cz/koreni-hrebicek-pusobi-protizanetlive-hlavne-v-travicim-ustroji-9276956",
+  2,
+  "pub",
+  "life",
+  503,
+  "pqcz503"
+ ],
+ [
+  "Jídlo a pití",
+  "Co je aquafaba, ze které se dá ušlehat sníh i bez vajec?",
+  [
+   "Nálev z vařené cizrny",
+   "Ovesné mléko",
+   "Voda z namočené rýže",
+   "Šťáva z okurek"
+  ],
+  "Podobně jako bílek lze vyšlehat i tekutinu z vaření některých luštěnin.",
+  "wave.rozhlas.cz",
+  "https://wave.rozhlas.cz/ve-vlastni-stave-s-maskrtnici-maslo-utluce-chut-ovoce-i-francouzska-cukrarina-7581146",
+  2,
+  "pub",
+  "food",
+  504,
+  "pqcz504"
+ ],
+ [
+  "Jídlo a pití",
+  "Která složka kakaových bobů patří i do bílé čokolády?",
+  [
+   "Kakaové máslo",
+   "Kakaový prášek",
+   "Slupky bobů",
+   "Pražené kousky bobů"
+  ],
+  "Bílá čokoláda musí obsahovat nejméně pětinu kakaového másla.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/cokoladovi-zajicci-nejsou-vzdy-z-cokolady-rozhoduje-barva-3-tipy-jak-nenaletet-7533397",
+  1,
+  "pub",
+  "food",
+  505,
+  "pqcz505"
+ ],
+ [
+  "Čeština",
+  "Babička chce na borůvkový koláč žmolenku. Co máš připravit?",
+  [
+   "Drobenku",
+   "Pudink",
+   "Bílkový sníh",
+   "Citronovou polevu"
+  ],
+  "Žmolenka je jiné jméno pro drobivou posypku na koláče.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/nejlepsi-drobenka-na-kolace-podle-cukrare-josefa-marsalka-8550250",
+  1,
+  "pub",
+  "words",
+  506,
+  "pqcz506"
+ ],
+ [
+  "Jídlo a pití",
+  "Z jakého mléka se tradičně vyrábí sýr na slovenské brynzové halušky?",
+  [
+   "Z ovčího",
+   "Z kobylího",
+   "Z buvolího",
+   "Z velbloudího"
+  ],
+  "Tradiční brynza je měkký sýr z ovčího mléka.",
+  "pardubice.rozhlas.cz",
+  "https://pardubice.rozhlas.cz/tatry-uz-nemame-zato-halusky-ano-6049295",
+  1,
+  "pub",
+  "food",
+  507,
+  "pqcz507"
+ ],
+ [
+  "Čeština",
+  "Co ti v kuchyni podají, když si řekneš o karfiol?",
+  [
+   "Květák",
+   "Kapustu",
+   "Celer",
+   "Kedlubnu"
+  ],
+  "Karfiol je lidové označení květáku.",
+  "vysocina.rozhlas.cz",
+  "https://vysocina.rozhlas.cz/zdravi-a-skvela-chut-v-jednom-je-zapekany-kvetak-s-brokolici-syrem-a-jogurtem-7957059",
+  1,
+  "pub",
+  "words",
+  508,
+  "pqcz508"
+ ],
+ [
+  "Česká příroda",
+  "Listy které rostliny se na jaře snadno spletou s listy medvědího česneku?",
+  [
+   "Konvalinky",
+   "Kopřivy",
+   "Pampelišky",
+   "Řebříčku"
+  ],
+  "Konvalinka má podobné široké listy a je jedovatá. Samotný tvar listu k určení nestačí.",
+  "regiony.rozhlas.cz",
+  "https://regiony.rozhlas.cz/medvedi-cesnek-je-zazrak-z-lesa-7416161",
+  2,
+  "pub",
+  "nature",
+  509,
+  "pqcz509"
+ ],
+ [
+  "Živý svět",
+  "Jaký tvar má při pohledu zepředu běžná buňka včelí plástve?",
+  [
+   "Šestiúhelník",
+   "Pětiúhelník",
+   "Osmiúhelník",
+   "Čtverec"
+  ],
+  "Šestiboké buňky do sebe zapadají bez mezer.",
+  "plus.rozhlas.cz",
+  "https://plus.rozhlas.cz/vyzkum-mozku-vazek-muze-vylepsit-protiraketovou-obranu-8044249",
+  1,
+  "pub",
+  "life",
+  510,
+  "pqcz510"
+ ],
+ [
+  "Živý svět",
+  "Kolik očí má většina pavouků?",
+  [
+   "Osm",
+   "Dvě",
+   "Čtyři",
+   "Dvanáct"
+  ],
+  "Nejčastěji mají čtyři páry očí, ale některé druhy jich mají méně.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/bez-pavouku-bychom-si-tezko-poradili-ujistuje-arachnolog-milan-rezac-8685864",
+  2,
+  "pub",
+  "life",
+  511,
+  "pqcz511"
+ ],
+ [
+  "Česká příroda",
+  "Kterého škůdce pomáhají na růžích likvidovat slunéčka sedmitečná?",
+  [
+   "Mšice",
+   "Slimáky",
+   "Krtky",
+   "Hryzce"
+  ],
+  "Slunéčka dokážou za rok spořádat tisíce mšic.",
+  "junior.rozhlas.cz",
+  "https://junior.rozhlas.cz/beruska-sporada-az-5-000-msic-za-rok-proc-si-dat-pozor-na-slunecko-vychodni-9243863",
+  1,
+  "pub",
+  "nature",
+  512,
+  "pqcz512"
+ ],
+ [
+  "Věda a technika",
+  "Proč může pravítko po tření o svetr přitahovat drobné útržky papíru?",
+  [
+   "Získá elektrický náboj",
+   "Změní se v trvalý magnet",
+   "Vznikne pod ním vakuum",
+   "Začne vyzařovat ultrazvuk"
+  ],
+  "Jde o projev statické elektřiny, která působí i bez připojení k baterii.",
+  "edu.ceskatelevize.cz",
+  "https://edu.ceskatelevize.cz/video/17890-staticka-elektrina",
+  1,
+  "pub",
+  "science",
+  513,
+  "pqcz513"
+ ],
+ [
+  "Věda a technika",
+  "Co se v kapkách vody děje se slunečním světlem, když vidíš duhu?",
+  [
+   "Rozkládá se na jednotlivé barvy",
+   "Mění se celé na teplo",
+   "Barví ho rozpuštěné minerály",
+   "Přestává se lámat"
+  ],
+  "Bílé světlo obsahuje různé barvy, které se ve vodě lámou pod různými úhly.",
+  "edu.ceskatelevize.cz",
+  "https://edu.ceskatelevize.cz/video/18902-kde-se-bere-duha",
+  1,
+  "pub",
+  "science",
+  514,
+  "pqcz514"
+ ],
+ [
+  "Živý svět",
+  "Do které skupiny loveckých psů patří český fousek?",
+  [
+   "Mezi ohaře",
+   "Mezi retrívry",
+   "Mezi teriéry",
+   "Mezi jezevčíky"
+  ],
+  "Český fousek je českým zástupcem mezi ohaři, kteří zvěř vyhledávají a vystavují.",
+  "budejovice.rozhlas.cz",
+  "https://budejovice.rozhlas.cz/cesky-fousek-je-skvely-lovecky-pes-ale-take-hlidac-a-ochrance-cele-rodiny-7035809",
+  2,
+  "pub",
+  "life",
+  515,
+  "pqcz515"
+ ],
+ [
+  "Živý svět",
+  "Co dodává předním zubům bobra jejich oranžovou barvu?",
+  [
+   "Železo ve sklovině",
+   "Barvivo z kůry stromů",
+   "Usazeniny jílu",
+   "Pyl z vodních rostlin"
+  ],
+  "Železo propůjčuje bobřím řezákům barvu a pomáhá je zpevnit.",
+  "junior.rozhlas.cz",
+  "https://junior.rozhlas.cz/proc-ma-bobr-oranzove-zuby-a-jak-velky-strom-dokaze-porazit-8598715",
+  4,
+  "pub",
+  "life",
+  516,
+  "pqcz516"
+ ],
+ [
+  "Česká příroda",
+  "O které malé sově se kdysi povídalo, že svým voláním přivolává smrt?",
+  [
+   "O sýčkovi",
+   "O kalousovi",
+   "O kulíškovi",
+   "O puštíkovi"
+  ],
+  "Sýček lovil hmyz u osvětlených oken. Lidé jeho hlas spojovali s nočním bděním u nemocných.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/sycek-smrt-nenosi-davna-povera-vznikla-diky-nocnimu-lovu-hmyzu-a-zvlastnimu-7767513",
+  2,
+  "pub",
+  "nature",
+  517,
+  "pqcz517"
+ ],
+ [
+  "Česká příroda",
+  "Který pták má při porovnání s jiřičkou nápadně delší vidlicovitý ocas?",
+  [
+   "Vlaštovka obecná",
+   "Vrabec domácí",
+   "Špaček obecný",
+   "Konipas bílý"
+  ],
+  "Dlouhé krajní ocasní pero na každé straně pomáhá v letu poznat vlaštovku.",
+  "ostrava.rozhlas.cz",
+  "https://ostrava.rozhlas.cz/vlastovky-a-jiricky-ktera-je-ktera-jak-je-rozezname-6955988",
+  1,
+  "pub",
+  "nature",
+  518,
+  "pqcz518"
+ ],
+ [
+  "Česká příroda",
+  "Kde si ledňáček říční vybuduje místo pro snůšku vajec?",
+  [
+   "V noře vyhrabané do břehu",
+   "V dutině vysokého stromu",
+   "Na plovoucím ostrůvku z rákosu",
+   "Na větvi nad vodou"
+  ],
+  "V hnízdní noře ve strmém břehu se při sezení na vejcích střídají oba rodiče.",
+  "temata.rozhlas.cz",
+  "https://temata.rozhlas.cz/lednacek-ricni-7970759",
+  2,
+  "pub",
+  "nature",
+  519,
+  "pqcz519"
+ ],
+ [
+  "Města a kraje",
+  "Kde je pohřben první československý prezident Tomáš Garrigue Masaryk?",
+  [
+   "V Lánech",
+   "V Hodoníně",
+   "Na pražském Vyšehradě",
+   "V Brně"
+  ],
+  "Masaryk má prostý hrob na hřbitově v Lánech.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/t-g-masaryk-si-oblibil-lany-v-obci-pobyval-casteji-nez-na-prazskem-hrade-7235866",
+  1,
+  "pub",
+  "places",
+  520,
+  "pqcz520"
+ ],
+ [
+  "Dějiny",
+  "Kde v Praze začalo studentské shromáždění 17. listopadu 1989, které vyústilo v pochod na Národní třídu?",
+  [
+   "Na Albertově",
+   "Na Letné",
+   "Na Václavském náměstí",
+   "Na Kampě"
+  ],
+  "Na Albertově se lidé nejprve sešli k připomínce nacistického zásahu proti studentům v roce 1939.",
+  "radiozurnal.rozhlas.cz",
+  "https://radiozurnal.rozhlas.cz/jak-bylo-pred-sametem-poslechnete-si-serial-k-vyroci-17-listopadu-8868780",
+  1,
+  "pub",
+  "past",
+  521,
+  "pqcz521"
+ ],
+ [
+  "Dějiny",
+  "Kde využili husité při obraně hráz mezi rybníky Markovec a Škaredý?",
+  [
+   "U Sudoměře",
+   "U Lipan",
+   "U Domažlic",
+   "Na Vítkově"
+  ],
+  "U Sudoměře se husité s vozy bránili v úzkém prostoru mezi dvěma rybníky.",
+  "budejovice.rozhlas.cz",
+  "https://budejovice.rozhlas.cz/u-sudomere-se-znovu-odehraje-slavna-bitva-7060010",
+  4,
+  "pub",
+  "past",
+  522,
+  "pqcz522"
+ ],
+ [
+  "Dějiny",
+  "Do kterého města přijel Jan Hus obhajovat své názory před církevním koncilem?",
+  [
+   "Do Kostnice",
+   "Do Basileje",
+   "Do Říma",
+   "Do Avignonu"
+  ],
+  "Kostnický koncil Husa odsoudil a roku 1415 byl ve městě upálen.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/jan-hus-ve-meste-prostitutek-proc-zikmund-vybral-zrovna-kostnici-7473233",
+  1,
+  "pub",
+  "past",
+  523,
+  "pqcz523"
+ ],
+ [
+  "Dějiny",
+  "Kdo při pražské defenestraci roku 1618 letěl z okna spolu s místodržícími Martinicem a Slavatou?",
+  [
+   "Písař Fabricius",
+   "Císařský kuchař",
+   "Velitel hradní stráže",
+   "Pražský arcibiskup"
+  ],
+  "Třetím vyhozeným byl písař Filip Fabricius. Všichni tři pád přežili.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/406-schuzka-praha-defenestrace-poradove-cislo-3-7939329",
+  4,
+  "pub",
+  "past",
+  524,
+  "pqcz524"
+ ],
+ [
+  "Dějiny",
+  "Který panovník vydal v roce 1781 patent o zrušení nevolnictví?",
+  [
+   "Josef II.",
+   "František Josef I.",
+   "Rudolf II.",
+   "Karel IV."
+  ],
+  "Patent omezil osobní závislost poddaných na vrchnosti. Povinnost roboty přetrvala.",
+  "hradec.rozhlas.cz",
+  "https://hradec.rozhlas.cz/patent-o-zruseni-nevolnictvi-vydal-josef-ii-zavadeni-zmen-se-neobeslo-bez-9390461",
+  1,
+  "pub",
+  "past",
+  525,
+  "pqcz525"
  ]
 ]

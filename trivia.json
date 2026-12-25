@@ -4951,16 +4951,16 @@
  ],
  [
   "Česká příroda",
-  "U symbolického pramene které řeky v Krkonoších najdeš řadu městských erbů?",
+  "Po proudu které řeky by ses z Česka dostal až do přístavu v Hamburku?",
   [
    "Labe",
    "Vltavy",
    "Moravy",
    "Odry"
   ],
-  "Erby připomínají 26 větších měst, kterými Labe protéká.",
-  "qr.krnap.cz",
-  "https://qr.krnap.cz/pramen-labe/",
+  "Labe protéká Hamburkem a ústí do Severního moře.",
+  "sever.rozhlas.cz",
+  "https://sever.rozhlas.cz/jmeno-labe-rece-dali-keltove-jde-o-jednu-z-nejdelsich-rek-v-evrope-7727349",
   1,
   "pub",
   "nature",
@@ -7183,16 +7183,16 @@
  ],
  [
   "Živý svět",
-  "Jak se nazývá způsob, kterým se netopýr orientuje podle odraženého zvuku?",
+  "Která schopnost pomáhá delfínům, kosatkám i vorvaňům najít kořist v temné vodě?",
   [
    "Echolokace",
    "Magnetorecepce",
    "Bioluminiscence",
    "Termoregulace"
   ],
-  "Při echolokaci netopýr vysílá zvuky a poslouchá jejich ozvěnu.",
-  "dvojka.rozhlas.cz",
-  "https://dvojka.rozhlas.cz/proc-v-cine-jedi-netopyry-od-povesti-a-mytu-o-netopyrech-az-ke-skutecnosti-8282673",
+  "Tito ozubení kytovci při lovu využívají odrazy zvukových signálů.",
+  "plus.rozhlas.cz",
+  "https://plus.rozhlas.cz/jak-slysi-velryby-6628280",
   1,
   "pub",
   "life",
@@ -10546,5 +10546,4757 @@
   "art",
   736,
   "pqcz736"
+ ],
+ [
+  "Tradice a řemesla",
+  "Co drží pohromadě dřevěné díly tradičního pivního sudu?",
+  [
+   "Kovové obruče",
+   "Kožené řemeny",
+   "Konopné provazy",
+   "Vrbové proutí"
+  ],
+  "Obruče stahují jednotlivé díly sudu zvané dužiny.",
+  "junior.rozhlas.cz",
+  "https://junior.rozhlas.cz/jaky-je-rozdil-mezi-bednarem-a-becvarem-8051399",
+  1,
+  "pub",
+  "craft",
+  737,
+  "pqcz737"
+ ],
+ [
+  "Tradice a řemesla",
+  "Sedlákovi praskly loukotě na voze. Za kým zajde pro nové dřevěné kolo?",
+  [
+   "Za kolářem",
+   "Za sedlářem",
+   "Za bednářem",
+   "Za truhlářem"
+  ],
+  "Kolář vyráběl kola vozů včetně paprsků a částí obvodu.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/kolar-7546361",
+  1,
+  "pub",
+  "craft",
+  738,
+  "pqcz738"
+ ],
+ [
+  "Tradice a řemesla",
+  "S čím kdysi pomáhal dráteník, když chodil od domu k domu?",
+  [
+   "Spravoval prasklé hrnce",
+   "Brousil nože",
+   "Vymetal komíny",
+   "Opravoval hodiny"
+  ],
+  "Poškozené nádoby zpevňoval sítí z drátu.",
+  "regiony.rozhlas.cz",
+  "https://regiony.rozhlas.cz/vera-studena-povysila-stare-remeslo-v-umeni-z-dratku-plete-i-klobouky-s-masli-7428557",
+  2,
+  "pub",
+  "craft",
+  739,
+  "pqcz739"
+ ],
+ [
+  "Tradice a řemesla",
+  "Co voraři po českých řekách nejčastěji dopravovali k zákazníkům?",
+  [
+   "Dřevo",
+   "Pytle obilí",
+   "Sudy piva",
+   "Kamenné kvádry"
+  ],
+  "Kmeny se svázaly do voru. Ten tak byl dopravním prostředkem i zbožím.",
+  "vltava.rozhlas.cz",
+  "https://vltava.rozhlas.cz/na-vlnach-driny-zapomenuty-svet-voraru-a-plavcu-ve-vltavskem-veceru-na-tema-9589535",
+  1,
+  "pub",
+  "craft",
+  740,
+  "pqcz740"
+ ],
+ [
+  "Tradice a řemesla",
+  "Co v tradičním hamru pohánělo těžké kovářské kladivo?",
+  [
+   "Vodní kolo",
+   "Větrná vrtule",
+   "Šlapací pedál",
+   "Parní turbína"
+  ],
+  "Hamr využíval sílu tekoucí vody ke zdvihání kladiva.",
+  "regiony.rozhlas.cz",
+  "https://regiony.rozhlas.cz/hamr-je-vodou-pohanene-obri-kladivo-jeho-praci-uvidite-ve-svobodnych-hamrech-7417418",
+  2,
+  "pub",
+  "craft",
+  741,
+  "pqcz741"
+ ],
+ [
+  "Tradice a řemesla",
+  "Pokrývač nese na střechu štípané šindele. S čím pracuje?",
+  [
+   "Se dřevem",
+   "S břidlicí",
+   "S pálenou hlínou",
+   "S rákosem"
+  ],
+  "Šindel je úzká dřevěná destička.",
+  "ostrava.rozhlas.cz",
+  "https://ostrava.rozhlas.cz/stipacka-rezacka-kun-ci-koza-tim-vsim-pri-zpracovani-prochazi-tradicni-valassky-8447553",
+  1,
+  "pub",
+  "craft",
+  742,
+  "pqcz742"
+ ],
+ [
+  "Tradice a řemesla",
+  "Co se při výrobě došků na střechu váže do snopků?",
+  [
+   "Dlouhá stébla obilí",
+   "Svazky kořenů",
+   "Kůra z břízy",
+   "Větvičky smrku"
+  ],
+  "Doškař potřebuje dlouhou rovnou slámu, třeba žitnou.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/posledni-doskar-v-cesku-frantisek-pavlica-8577784",
+  2,
+  "pub",
+  "craft",
+  743,
+  "pqcz743"
+ ],
+ [
+  "Památky",
+  "Které císařské město zásoboval palivem ze Šumavy Schwarzenberský plavební kanál?",
+  [
+   "Vídeň",
+   "Berlín",
+   "Prahu",
+   "Mnichov"
+  ],
+  "Dřevo putovalo směrem k Dunaji a dál do Vídně.",
+  "budejovice.rozhlas.cz",
+  "https://budejovice.rozhlas.cz/jak-sumavske-drevo-zachranilo-viden-vltavin-pripomene-schwarzenbersky-plavebni-9623621",
+  2,
+  "pub",
+  "heritage",
+  744,
+  "pqcz744"
+ ],
+ [
+  "Tradice a řemesla",
+  "Čím malíř při tradiční podmalbě na skle obvykle začne?",
+  [
+   "Obrysy a detaily",
+   "Jednobarevným pozadím",
+   "Velkými plochami oblohy",
+   "Základním nátěrem celé tabulky"
+  ],
+  "Obrázek pozorujeme z opačné strany skla, takže první vrstva je nám nejblíž.",
+  "budejovice.rozhlas.cz",
+  "https://budejovice.rozhlas.cz/dnes-se-clovek-musel-hodne-snazit-aby-ho-podmalba-na-sklo-uzivila-7594171",
+  4,
+  "pub",
+  "craft",
+  745,
+  "pqcz745"
+ ],
+ [
+  "Jídlo a pití",
+  "Dávný asijský předchůdce kečupu se obešel bez rajčat. Z čeho se připravoval?",
+  [
+   "Z kvašených ryb",
+   "Z pečených jablek",
+   "Z mletých arašídů",
+   "Z červené řepy"
+  ],
+  "Omáčka ke-tsiap vznikala kvašením ryb s kořením.",
+  "junior.rozhlas.cz",
+  "https://junior.rozhlas.cz/odkud-pochazi-kecup-rajcata-byste-v-puvodnim-slozeni-hledali-marne-8603983",
+  4,
+  "pub",
+  "food",
+  746,
+  "pqcz746"
+ ],
+ [
+  "Čeština",
+  "S čím souvisí maďarský původ slova guláš?",
+  [
+   "S pastvou dobytka",
+   "S pálením papriky",
+   "S litinovou pánví",
+   "S krájením cibule"
+  ],
+  "Maďarské gulya znamená stádo dobytka. Pokrm je spojený s jeho pastevci.",
+  "hradec.rozhlas.cz",
+  "https://hradec.rozhlas.cz/mozna-ze-madarsky-gulas-byl-puvodne-turecky-7909122",
+  2,
+  "pub",
+  "words",
+  747,
+  "pqcz747"
+ ],
+ [
+  "Čeština",
+  "Které slovo pro náhlý strach připomíná řeckého boha pastýřů Pana?",
+  [
+   "Panika",
+   "Fobie",
+   "Hysterie",
+   "Tréma"
+  ],
+  "S Panem si Řekové spojovali náhlé zděšení, kterému říkáme panický strach.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/panika-7548574",
+  2,
+  "pub",
+  "words",
+  748,
+  "pqcz748"
+ ],
+ [
+  "Jídlo a pití",
+  "Do plátku hovězího zabalíš vejce, okurku a uzeninu a závitek dusíš. Co chystáš?",
+  [
+   "Španělského ptáčka",
+   "Moravského vrabce",
+   "Holandský řízek",
+   "Vídeňskou roštěnou"
+  ],
+  "Náplň španělského ptáčka se zavinuje do naklepaného plátku masa.",
+  "olomouc.rozhlas.cz",
+  "https://olomouc.rozhlas.cz/spanelsky-ptacek-se-odmeni-nadherne-stavnatym-masem-kdyz-ho-budete-pect-pomalu-7420190",
+  1,
+  "pub",
+  "food",
+  749,
+  "pqcz749"
+ ],
+ [
+  "Jídlo a pití",
+  "Která trojice zeleniny patří do základu tradiční svíčkové omáčky?",
+  [
+   "Mrkev, celer a petržel",
+   "Mrkev, řepa a křen",
+   "Celer, ředkev a tuřín",
+   "Petržel, křen a řepa"
+  ],
+  "Mrkev, celer a kořen petržele se do základu dávají spolu s cibulí.",
+  "hradec.rozhlas.cz",
+  "https://hradec.rozhlas.cz/svickova-omacka-poklad-ceske-kuchyne-ma-koreny-ve-francii-jen-sladsi-mrkev-8889213",
+  1,
+  "pub",
+  "food",
+  750,
+  "pqcz750"
+ ],
+ [
+  "Jídlo a pití",
+  "Co se před obalením holandského řízku strouhá přímo do mletého masa?",
+  [
+   "Sýr",
+   "Brambora",
+   "Křen",
+   "Celer"
+  ],
+  "Hodí se třeba tučnější eidam nebo gouda.",
+  "regiony.rozhlas.cz",
+  "https://regiony.rozhlas.cz/jemny-holandsky-rizek-8368850",
+  1,
+  "pub",
+  "food",
+  751,
+  "pqcz751"
+ ],
+ [
+  "Jídlo a pití",
+  "S průchodem čího vojska spojuje pověst počátky hořických trubiček?",
+  [
+   "Napoleona Bonaparta",
+   "Jana Žižky",
+   "Albrechta z Valdštejna",
+   "Gustava II. Adolfa"
+  ],
+  "Vyprávění o předání receptu se vrací k napoleonskému tažení roku 1812.",
+  "budejovice.rozhlas.cz",
+  "https://budejovice.rozhlas.cz/odmena-za-pomoc-i-veno-historie-receptu-na-horicke-trubicky-umi-prekvapit-7419359",
+  2,
+  "pub",
+  "food",
+  752,
+  "pqcz752"
+ ],
+ [
+  "Jídlo a pití",
+  "Co se ve valašském kontrabáši zapéká s bramborami a uzeným masem?",
+  [
+   "Pohanka",
+   "Rýže",
+   "Kuskus",
+   "Těstoviny"
+  ],
+  "Základ kontrabáše tvoří směs uvařené pohanky a brambor.",
+  "brno.rozhlas.cz",
+  "https://brno.rozhlas.cz/valassky-kontrabas-s-pohankou-8723581",
+  4,
+  "pub",
+  "food",
+  753,
+  "pqcz753"
+ ],
+ [
+  "Jídlo a pití",
+  "Co v Krkonoších dostaneš, když si objednáš hladkou Ančku?",
+  [
+   "Polévku",
+   "Plněnou placku",
+   "Sladkou kaši",
+   "Kynutou buchtu"
+  ],
+  "Hladká Ančka je tradiční polévka s bramborami.",
+  "vysocina.rozhlas.cz",
+  "https://vysocina.rozhlas.cz/hladka-ancka-podle-danky-sarkove-9571367",
+  2,
+  "pub",
+  "food",
+  754,
+  "pqcz754"
+ ],
+ [
+  "Jídlo a pití",
+  "Co uvidíš uprostřed hlávky česneku paličáku?",
+  [
+   "Pevný stvol",
+   "Jeden velký stroužek",
+   "Druhou hlávku",
+   "Dutinu plnou semen"
+  ],
+  "Stroužky paličáku vyrůstají kolem středového stvolu.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/jak-pozname-cesky-cesnek-podle-odborniku-jde-vetsinou-o-palicaky-7536706",
+  2,
+  "pub",
+  "food",
+  755,
+  "pqcz755"
+ ],
+ [
+  "Za hranicemi",
+  "Před japonskou svatyní stojí torii. Co si pod tím představit?",
+  [
+   "Vstupní bránu",
+   "Kamennou lucernu",
+   "Modlitební mlýnek",
+   "Nádržku na vodu"
+  ],
+  "Torii je brána typická pro šintoistické svatyně.",
+  "japan.travel",
+  "https://www.japan.travel/en/uk/inspiration/the-many-types-of-torii-in-japan/",
+  2,
+  "pub",
+  "world",
+  756,
+  "pqcz756"
+ ],
+ [
+  "Za hranicemi",
+  "Děti chtějí do dánského Legolandu. Které město zadáš do navigace?",
+  [
+   "Billund",
+   "Odense",
+   "Aalborg",
+   "Roskilde"
+  ],
+  "Dánský zábavní park najdeš v Billundu na Jutském poloostrově.",
+  "visitdenmark.com",
+  "https://www.visitdenmark.com/denmark/destinations/jutland/legoland-billund-resort",
+  1,
+  "pub",
+  "world",
+  757,
+  "pqcz757"
+ ],
+ [
+  "Za hranicemi",
+  "Čemu v Londýně původně patřila přezdívka Big Ben?",
+  [
+   "Velkému zvonu",
+   "Celé věži",
+   "Ciferníku hodin",
+   "Budově parlamentu"
+  ],
+  "Zvon uvnitř hodinové věže váží přes třináct tun.",
+  "visitlondon.com",
+  "https://www.visitlondon.com/things-to-do/sightseeing/london-attraction/big-ben",
+  2,
+  "pub",
+  "world",
+  758,
+  "pqcz758"
+ ],
+ [
+  "Za hranicemi",
+  "Na který pařížský kopec vystoupáš za bílou bazilikou Sacré-Cœur?",
+  [
+   "Montmartre",
+   "Montparnasse",
+   "Belleville",
+   "Mont Valérien"
+  ],
+  "Z vrcholku Montmartru před bazilikou se otevírá výhled na Paříž.",
+  "parisjetaime.com",
+  "https://parisjetaime.com/eng/culture/basilique-du-sacre-coeur-de-montmartre-p3526",
+  1,
+  "pub",
+  "world",
+  759,
+  "pqcz759"
+ ],
+ [
+  "Za hranicemi",
+  "Které auto jako by na známé malbě v East Side Gallery proráželo Berlínskou zeď?",
+  [
+   "Trabant",
+   "Volkswagen Brouk",
+   "Škoda 120",
+   "Fiat 500"
+  ],
+  "Malba vytváří iluzi východoněmeckého trabantu projíždějícího zdí.",
+  "visitberlin.de",
+  "https://www.visitberlin.de/en/east-side-gallery",
+  2,
+  "pub",
+  "world",
+  760,
+  "pqcz760"
+ ],
+ [
+  "Za hranicemi",
+  "Ve kterém městě hlídá schody v parku Güell pestrobarevný mozaikový drak?",
+  [
+   "V Barceloně",
+   "V Madridu",
+   "V Seville",
+   "Ve Valencii"
+  ],
+  "Drak pokrytý keramickou mozaikou patří k symbolům Gaudího parku Güell.",
+  "bid.barcelonaturisme.com",
+  "https://bid.barcelonaturisme.com/wv3/en/page/5203/park-guell.html",
+  1,
+  "pub",
+  "world",
+  761,
+  "pqcz761"
+ ],
+ [
+  "Za hranicemi",
+  "Ve které části Spojeného království pátrají lovci záhad po příšeře Nessie?",
+  [
+   "Ve Skotsku",
+   "Ve Walesu",
+   "V Anglii",
+   "V Severním Irsku"
+  ],
+  "Nessie vděčí za jméno skotskému jezeru Loch Ness.",
+  "visitscotland.com",
+  "https://www.visitscotland.com/things-to-do/culture-history/myths-legends/nessie",
+  1,
+  "pub",
+  "world",
+  762,
+  "pqcz762"
+ ],
+ [
+  "Za hranicemi",
+  "Singapurský Merlion má hlavu lva. Po kterém tvorovi má tělo?",
+  [
+   "Po rybě",
+   "Po orlovi",
+   "Po hadovi",
+   "Po koni"
+  ],
+  "Symbol Singapuru spojuje lví hlavu s rybím tělem.",
+  "visitsingapore.com",
+  "https://www.visitsingapore.com/neighbourhood/featured-neighbourhood/marina-bay/merlion-park/",
+  2,
+  "pub",
+  "world",
+  763,
+  "pqcz763"
+ ],
+ [
+  "Za hranicemi",
+  "Nad kterou zemí poletíš, když chceš z letadla vidět obřího kolibříka na planině Nazca?",
+  [
+   "Nad Peru",
+   "Nad Chile",
+   "Nad Mexikem",
+   "Nad Bolívií"
+  ],
+  "Kolibřík je jedním z obrazců vytvořených na povrchu peruánské pouště.",
+  "peru.travel",
+  "https://www.peru.travel/attractions/nasca-lines",
+  2,
+  "pub",
+  "world",
+  764,
+  "pqcz764"
+ ],
+ [
+  "Za hranicemi",
+  "Kolik cípů napočítáš na javorovém listu uprostřed kanadské vlajky?",
+  [
+   "11",
+   "5",
+   "8",
+   "16"
+  ],
+  "Na vlajce je stylizovaný jedenácticípý list, nikoli přesná kopie listu stromu.",
+  "canada.ca",
+  "https://www.canada.ca/en/canadian-heritage/services/flag-canada-description.html",
+  4,
+  "pub",
+  "world",
+  765,
+  "pqcz765"
+ ],
+ [
+  "Sport",
+  "Která vlajka nad cílovou čárou ohlásí vítězi konec závodu formule 1?",
+  [
+   "Černobílá šachovnicová",
+   "Jednobarevná červená",
+   "Žlutá s červenými pruhy",
+   "Modrá s bílým kruhem"
+  ],
+  "Šachovnicová vlajka se ukazuje při průjezdu cílem na konci závodu.",
+  "formula1.com",
+  "https://www.formula1.com/en/latest/article/f1-glossary-a-e.1MFONigMlQSbSQtpP7YCy2",
+  1,
+  "pub",
+  "sport",
+  766,
+  "pqcz766"
+ ],
+ [
+  "Sport",
+  "Jakou soutěž na Tour de France vede jezdec v bílém dresu s červenými puntíky?",
+  [
+   "Vrchařskou",
+   "Bodovací",
+   "Soutěž mladých jezdců",
+   "Celkové pořadí podle času"
+  ],
+  "Nejlepší vrchař sbírá body na vrcholech stoupání.",
+  "boutique.letour.fr",
+  "https://boutique.letour.fr/en/tour-de-france/drapeau-%C3%A0-pois-tour-de-france/t-54153311%2Bp-9014365289021%2Bz-8-2507796220?_ref=p-TLP%3Am-GRID%3Ai-r13c1%3Apo-40",
+  1,
+  "pub",
+  "sport",
+  767,
+  "pqcz767"
+ ],
+ [
+  "Sport",
+  "Trojskokan se odrazí z pravé nohy. Na kterou nohu má dopadnout po prvním skoku?",
+  [
+   "Na pravou",
+   "Na levou",
+   "Současně na obě",
+   "Je to na jeho volbě"
+  ],
+  "První část trojskoku je poskok. Atlet dopadne na stejnou nohu, ze které se odrazil.",
+  "worldathletics.org",
+  "https://worldathletics.org/disciplines/jumps/triple-jump",
+  2,
+  "pub",
+  "sport",
+  768,
+  "pqcz768"
+ ],
+ [
+  "Sport",
+  "Která tenistka získala devět wimbledonských titulů v ženské dvouhře?",
+  [
+   "Martina Navrátilová",
+   "Jana Novotná",
+   "Petra Kvitová",
+   "Hana Mandlíková"
+  ],
+  "K devíti vítězstvím ve dvouhře přidala Navrátilová i sedm titulů v ženské čtyřhře.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/kdo-u-nas-drzi-nejvic-vitezstvi-ve-wimbledonu-v-singlu-je-dosud-jediny-cech-zeny-9514351",
+  2,
+  "pub",
+  "sport",
+  769,
+  "pqcz769"
+ ],
+ [
+  "Sport",
+  "V programu plaveckých závodů v cizině čteš „100 m backstroke“. Který styl uvidíš?",
+  [
+   "Znak",
+   "Motýlek",
+   "Prsa",
+   "Kraul"
+  ],
+  "Anglický název odkazuje na plavání na zádech.",
+  "worldaquatics.com",
+  "https://www.worldaquatics.com/news/1980866/swimming-history-and-presentation",
+  1,
+  "pub",
+  "sport",
+  770,
+  "pqcz770"
+ ],
+ [
+  "Sport",
+  "Jak dlouhý je jeden poločas běžného zápasu v sedmičkovém ragby bez nastavení?",
+  [
+   "7 minut",
+   "12 minut",
+   "20 minut",
+   "40 minut"
+  ],
+  "Sedm hráčů na každé straně hraje dva poločasy po sedmi minutách.",
+  "world.rugby",
+  "https://www.world.rugby/tournaments/olympics/faq?lang=en",
+  2,
+  "pub",
+  "sport",
+  771,
+  "pqcz771"
+ ],
+ [
+  "Sport",
+  "Které slovo uzavírá rozšířené olympijské heslo „Rychleji, výše, silněji“?",
+  [
+   "Společně",
+   "Čestně",
+   "Odvážně",
+   "Vytrvale"
+  ],
+  "V nové podobě hesla připomíná poslední slovo sounáležitost sportovců.",
+  "olympijskytym.cz",
+  "https://www.olympijskytym.cz/symbolyODM2ST",
+  1,
+  "pub",
+  "sport",
+  772,
+  "pqcz772"
+ ],
+ [
+  "Sport",
+  "Šíp se zabodl do červeného pásma pětibarevného terče. Která barva je ještě blíž středu?",
+  [
+   "Žlutá",
+   "Modrá",
+   "Černá",
+   "Bílá"
+  ],
+  "Za žluté kruhy je devět nebo deset bodů, za červené sedm nebo osm.",
+  "worldarchery.sport",
+  "https://www.worldarchery.sport/sport/disciplines/target-archery",
+  2,
+  "pub",
+  "sport",
+  773,
+  "pqcz773"
+ ],
+ [
+  "Sport",
+  "Co změnil Dick Fosbury při skoku do výšky technikou zvanou flop?",
+  [
+   "Překonával laťku zády",
+   "Odrazil se oběma nohama",
+   "Přeskakoval laťku snožmo",
+   "Dopadal do písku na nohy"
+  ],
+  "Při flopu se skokan nad laťkou prohne a překoná ji zády napřed.",
+  "worldathletics.org",
+  "https://worldathletics.org/spikes/news/dick-fosbury-speaks-to-ato-boldon",
+  1,
+  "pub",
+  "sport",
+  774,
+  "pqcz774"
+ ],
+ [
+  "Sport",
+  "Přibližně kolik váží koule, kterou vrhají dospělí muži na mistrovství světa v atletice?",
+  [
+   "7,26 kg",
+   "4 kg",
+   "10 kg",
+   "15 kg"
+  ],
+  "Mužská koule váží šestnáct anglických liber, tedy asi 7,26 kilogramu.",
+  "worldathletics.org",
+  "https://worldathletics.org/disciplines/throwing-event/shot-put",
+  2,
+  "pub",
+  "sport",
+  775,
+  "pqcz775"
+ ],
+ [
+  "Čeština",
+  "Když někdo řekne „Taky mám máslo na hlavě“, co tím přiznává?",
+  [
+   "Že na tom má svůj díl viny",
+   "Že se nechal napálit",
+   "Že dostal výpověď",
+   "Že mu došly peníze"
+  ],
+  "Rčení se používá pro někoho, kdo se sám něčím provinil.",
+  "budejovice.rozhlas.cz",
+  "https://budejovice.rozhlas.cz/proc-mame-maslo-na-hlave-a-pouzivame-osli-mustky-aneta-kostka-vysvetluje-puvod-9657334",
+  1,
+  "pub",
+  "words",
+  776,
+  "pqcz776"
+ ],
+ [
+  "Čeština",
+  "Ke kterému zvířeti vede německá stopa ve slově biflovat se?",
+  [
+   "K buvolovi",
+   "K oslovi",
+   "Ke koni",
+   "K papouškovi"
+  ],
+  "Německé Büffel znamená buvol. Při biflování se člověk obrazně dře jako buvol.",
+  "plzen.rozhlas.cz",
+  "https://plzen.rozhlas.cz/biflovani-sprtani-odkud-se-tato-slova-vzala-6718616",
+  4,
+  "pub",
+  "words",
+  777,
+  "pqcz777"
+ ],
+ [
+  "Čeština",
+  "Mistr tě na stavbě pošle do dílny pro vercajk. Co máš přinést?",
+  [
+   "Nářadí",
+   "Svačinu",
+   "Výkresy",
+   "Pracovní oblečení"
+  ],
+  "Vercajk je hovorový výraz pro pracovní náčiní.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/880-schuzka-zalkej-vlasti-zastri-sobe-tvar-cechie-velike-narodni-divadlo-shorelo-7941360",
+  1,
+  "pub",
+  "words",
+  778,
+  "pqcz778"
+ ],
+ [
+  "Tradice a řemesla",
+  "Kterému oboru se věnuje člověk, který cvičí k lovu třeba jestřába?",
+  [
+   "Sokolnictví",
+   "Holubářství",
+   "Bažantnictví",
+   "Včelařství"
+  ],
+  "Sokolníci pracují s různými druhy dravců včetně jestřábů a sokolů.",
+  "ich.unesco.org",
+  "https://ich.unesco.org/en/RL/falconry-a-living-human-heritage-01708?RL=01708",
+  1,
+  "pub",
+  "craft",
+  779,
+  "pqcz779"
+ ],
+ [
+  "Tradice a řemesla",
+  "Z jakého materiálu nejčastěji vznikaly postavy tradičního českého a slovenského loutkářství?",
+  [
+   "Ze dřeva",
+   "Z porcelánu",
+   "Ze skla",
+   "Z bronzu"
+  ],
+  "Tradiční loutky se většinou vyřezávaly ze dřeva.",
+  "ich.unesco.org",
+  "https://ich.unesco.org/en/RL/puppetry-in-slovakia-and-czechia-01202",
+  1,
+  "pub",
+  "craft",
+  780,
+  "pqcz780"
+ ],
+ [
+  "Tradice a řemesla",
+  "V čem jede mladý král při tradiční slovácké jízdě králů?",
+  [
+   "V ženském slavnostním kroji",
+   "V rytířské zbroji",
+   "V černé sutaně",
+   "V husarské uniformě"
+  ],
+  "Ženský slavnostní kroj obléká král i jeho nejbližší doprovod.",
+  "ich.unesco.org",
+  "https://ich.unesco.org/en/RL/ride-of-the-kings-in-the-south-east-of-the-czech-republic-00564",
+  2,
+  "pub",
+  "craft",
+  781,
+  "pqcz781"
+ ],
+ [
+  "Jídlo a pití",
+  "Co dodává zabijačkové polévce zvané prdelačka její temnou barvu?",
+  [
+   "Krev",
+   "Pražená mouka",
+   "Sušené houby",
+   "Pálený cukr"
+  ],
+  "Krev je třeba při přidávání do polévky míchat, aby se nesrazila.",
+  "vysocina.rozhlas.cz",
+  "https://vysocina.rozhlas.cz/zabijackova-polevka-prdelacka-8933307",
+  2,
+  "pub",
+  "food",
+  782,
+  "pqcz782"
+ ],
+ [
+  "Čeština",
+  "Na zabijačce dostaneš misku jitrnicového prejtu. Co v ní je?",
+  [
+   "Náplň do jitrnic",
+   "Vývar z ovaru",
+   "Rozpuštěné sádlo",
+   "Směs soli a koření"
+  ],
+  "Prejt je směs, kterou se při výrobě jitrnic plní střívka.",
+  "liberec.rozhlas.cz",
+  "https://liberec.rozhlas.cz/historie-a-kouzlo-zabijacky-7417664",
+  1,
+  "pub",
+  "words",
+  783,
+  "pqcz783"
+ ],
+ [
+  "Jídlo a pití",
+  "Co ti v české hospodě nejspíš dají na studenou tlačenku podávanou s chlebem?",
+  [
+   "Cibuli a ocet",
+   "Křen a smetanu",
+   "Hořčici a med",
+   "Česnek a majonézu"
+  ],
+  "K plátkům tlačenky se tradičně přidává nakrájená cibule a ocet.",
+  "vysocina.rozhlas.cz",
+  "https://vysocina.rozhlas.cz/nejlepsi-domaci-tlacenka-stoji-na-kvalitnich-surovinach-7411199",
+  1,
+  "pub",
+  "food",
+  784,
+  "pqcz784"
+ ],
+ [
+  "Tradice a řemesla",
+  "Pleteš klasickou třípatrovou vánočku. Dole jsou čtyři prameny, uprostřed tři. Kolik jich zbývá na vršek?",
+  [
+   "Dva",
+   "Jeden",
+   "Tři",
+   "Čtyři"
+  ],
+  "Tradiční vánočka z devíti pramenů má nahoře dvojici stočenou do sebe.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/vanocka-je-symbolem-vanoc-i-lidskych-hodnot-vite-co-znamena-kazdy-z-deviti-8641578",
+  2,
+  "pub",
+  "craft",
+  785,
+  "pqcz785"
+ ],
+ [
+  "Tradice a řemesla",
+  "Kdo má podle vánoční pověry šanci uvidět na Štědrý večer zlaté prasátko?",
+  [
+   "Kdo se do večeře postí",
+   "Kdo najde první hvězdu",
+   "Kdo rozkrojí jablko",
+   "Kdo přinese domů jmelí"
+  ],
+  "Vyhlídka na zlaté prasátko měla dětem pomoci vydržet půst až do večeře.",
+  "radiozurnal.rozhlas.cz",
+  "https://radiozurnal.rozhlas.cz/lenost-spina-obzerstvi-proc-vlastne-chceme-videt-zlate-prasatko-6234993",
+  1,
+  "pub",
+  "craft",
+  786,
+  "pqcz786"
+ ],
+ [
+  "Tradice a řemesla",
+  "Proč se podle českého zvyku na Nový rok podává čočka?",
+  [
+   "Aby se nás držely peníze",
+   "Abychom hodně cestovali",
+   "Aby se nám vyhnuly hádky",
+   "Aby byla brzy svatba"
+  ],
+  "Drobná kulatá zrnka čočky připomínají mince a mají přinést hojnost.",
+  "radiozurnal.rozhlas.cz",
+  "https://radiozurnal.rozhlas.cz/nezapomneli-jste-na-novorocni-cocku-pavel-maurer-radi-jak-spravne-pripravit-6245031",
+  1,
+  "pub",
+  "craft",
+  787,
+  "pqcz787"
+ ],
+ [
+  "Za hranicemi",
+  "Které bájné zvíře je na bílozelené vlajce Walesu vyobrazené červeně?",
+  [
+   "Drak",
+   "Jednorožec",
+   "Gryf",
+   "Fénix"
+  ],
+  "Velšský název pro červeného draka je Y Ddraig Goch.",
+  "visitwales.com",
+  "https://www.visitwales.com/de/activity/activity/celtic-trails-meirionnydd-coast-path-533721",
+  1,
+  "pub",
+  "world",
+  788,
+  "pqcz788"
+ ],
+ [
+  "Za hranicemi",
+  "Průvodce v Lisabonu tě upozorní na azulejos na fasádě domu. Čeho si máš všimnout?",
+  [
+   "Zdobených keramických kachlů",
+   "Kovaných balkonů",
+   "Kamenných chrličů",
+   "Dřevěných okenic"
+  ],
+  "Azulejos jsou obkládačky, které v Portugalsku často vytvářejí celé obrazy.",
+  "visitportugal.com",
+  "https://www.visitportugal.com/en/content/country-tiles",
+  2,
+  "pub",
+  "world",
+  789,
+  "pqcz789"
+ ],
+ [
+  "Za hranicemi",
+  "Který skalní útvar patří k symbolům australského Rudého středu?",
+  [
+   "Uluru",
+   "Dvanáct apoštolů",
+   "Tři sestry",
+   "Vlnová skála"
+  ],
+  "Uluru leží v národním parku Uluru–Kata Tjuta v australském Severním teritoriu.",
+  "australia.com",
+  "https://www.australia.com/en/places/alice-springs-and-surrounds/guide-to-the-red-centre.html",
+  1,
+  "pub",
+  "world",
+  790,
+  "pqcz790"
+ ],
+ [
+  "Za hranicemi",
+  "Proč v nizozemském Kinderdijku postavili celou soustavu větrných mlýnů?",
+  [
+   "K odčerpávání vody",
+   "K mletí koření",
+   "K řezání lodních prken",
+   "K výrobě elektřiny"
+  ],
+  "Větrné mlýny pomáhaly udržet nízko položenou krajinu suchou.",
+  "holland.com",
+  "https://www.holland.com/global/tourism/experience/heritage-and-identity/unesco/the-windmills-of-kinderdijk",
+  2,
+  "pub",
+  "world",
+  791,
+  "pqcz791"
+ ],
+ [
+  "Za hranicemi",
+  "U kterého finského města můžeš v Santově vesničce překročit severní polární kruh?",
+  [
+   "U Rovaniemi",
+   "U Helsinek",
+   "U Turku",
+   "U Tampere"
+  ],
+  "Vesnička Santa Clause stojí přímo na polárním kruhu ve finském Laponsku.",
+  "visitfinland.com",
+  "https://www.visitfinland.com/en/product/cbb625e4-08ed-458b-8c52-de0310442444/excursion-to-arctic-circles-santa-claus-village-in-rovaniemi/",
+  1,
+  "pub",
+  "world",
+  792,
+  "pqcz792"
+ ],
+ [
+  "Za hranicemi",
+  "Kolem čeho se ve Švédsku tradičně tančí při oslavách letního svátku Midsommar?",
+  [
+   "Kolem máje zdobené zelení",
+   "Kolem ledové sochy",
+   "Kolem hořící lodi",
+   "Kolem snopu obilí"
+  ],
+  "Slavnostní máj se zdobí květinami a zelenými větvemi.",
+  "visitsweden.com",
+  "https://visitsweden.com/what-to-do/culture-history-and-art/swedish-traditions/midsummer-tradition/midsummer/",
+  2,
+  "pub",
+  "world",
+  793,
+  "pqcz793"
+ ],
+ [
+  "Za hranicemi",
+  "Jak bys přeložil název norské skalní vyhlídky Trolltunga?",
+  [
+   "Trollí jazyk",
+   "Trollí zub",
+   "Trollí schody",
+   "Trollí klobouk"
+  ],
+  "Skála vybíhá do prostoru jako dlouhý vyplazený jazyk.",
+  "visitnorway.com",
+  "https://www.visitnorway.com/listings/trolltunga/22397/",
+  2,
+  "pub",
+  "world",
+  794,
+  "pqcz794"
+ ],
+ [
+  "Sport",
+  "Co při tradičních skotských hrách zvedají závodníci v disciplíně caber toss?",
+  [
+   "Dlouhý dřevěný kmen",
+   "Balík slámy",
+   "Železné kolo",
+   "Kamennou kouli"
+  ],
+  "Při hodu kládou se závodník snaží, aby se dlouhý kmen ve vzduchu přetočil.",
+  "static.visitscotland.com",
+  "https://static.visitscotland.com/pdf/highland-games-facts.pdf",
+  1,
+  "pub",
+  "sport",
+  795,
+  "pqcz795"
+ ],
+ [
+  "Města a kraje",
+  "Kde ti čas ukáže chmelový orloj přímo v areálu Chrámu chmele a piva?",
+  [
+   "V Žatci",
+   "V Plzni",
+   "V Rakovníku",
+   "V Českých Budějovicích"
+  ],
+  "Žatecký areál spojuje orloj s minipivovarem a dalšími atrakcemi.",
+  "sever.rozhlas.cz",
+  "https://sever.rozhlas.cz/tip-na-vylet-chram-chmele-a-piva-v-zatci-6875159",
+  1,
+  "pub",
+  "places",
+  796,
+  "pqcz796"
+ ],
+ [
+  "Města a kraje",
+  "Kam v Ostravě míří parta, když chce večer projít „ulici, která nikdy nespí“?",
+  [
+   "Na Stodolní",
+   "Na Českobratrskou",
+   "Na Nádražní",
+   "Na Porubskou"
+  ],
+  "Přezdívku si vysloužila Stodolní díky svým klubům a barům.",
+  "ostrava.rozhlas.cz",
+  "https://ostrava.rozhlas.cz/bez-predsudku-6962339",
+  1,
+  "pub",
+  "places",
+  797,
+  "pqcz797"
+ ],
+ [
+  "Města a kraje",
+  "Proč se známý šikmý kostel ve staré Karviné naklonil?",
+  [
+   "Pod ním se těžilo uhlí",
+   "Zasáhlo ho zemětřesení",
+   "Podemlela ho řeka",
+   "Stavitel to tak naplánoval"
+  ],
+  "Po poddolování se zem pod kostelem propadla nerovnoměrně.",
+  "radiozurnal.rozhlas.cz",
+  "https://radiozurnal.rozhlas.cz/cesko-mezi-radky-8527097/1",
+  1,
+  "pub",
+  "places",
+  798,
+  "pqcz798"
+ ],
+ [
+  "Města a kraje",
+  "Průvodce v jihlavském podzemí zhasne světlo. Čeho si ve slavné chodbě všimneš?",
+  [
+   "Zelenkavé záře",
+   "Modrých záblesků ve vodě",
+   "Zlatých nápisů na stropě",
+   "Červené čáry na podlaze"
+  ],
+  "Zelenkavý nátěr mohl v chodbě sloužit jako nouzové osvětlení.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/jihlavske-podzemi-laka-na-svitici-chodbu-zelenkava-barva-zrejme-slouzila-jako-9570570",
+  2,
+  "pub",
+  "places",
+  799,
+  "pqcz799"
+ ],
+ [
+  "Města a kraje",
+  "Po kom dostala jméno kladenská huť Poldi?",
+  [
+   "Po manželce zakladatele",
+   "Po rakouském císaři",
+   "Po prvním hutním mistrovi",
+   "Po patronce horníků"
+  ],
+  "Zakladatel pojmenoval ocelárnu po své ženě Leopoldině.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/poldi-kladno-hvezda-svetove-ocelarske-vyroby-a-jeji-smutny-osud-9473164?player=on",
+  4,
+  "pub",
+  "places",
+  800,
+  "pqcz800"
+ ],
+ [
+  "Města a kraje",
+  "Z kterého města můžeš po dlouhém krytém schodišti vystoupat k poutnímu areálu Svatá Hora?",
+  [
+   "Z Příbrami",
+   "Z Berouna",
+   "Z Klatov",
+   "Z Písku"
+  ],
+  "Zděné schodiště spojuje Příbram s bazilikou nad městem.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/na-svate-hore-v-pribrami-muzete-stravit-i-noc-zazitkovy-pobyt-vam-nabidne-vic-8913501",
+  2,
+  "pub",
+  "places",
+  801,
+  "pqcz801"
+ ],
+ [
+  "Města a kraje",
+  "Co v lázeňském parku v Poděbradech tvoří ciferník známých hodin?",
+  [
+   "Živé květiny",
+   "Barevné sklo",
+   "Říční oblázky",
+   "Malované kachle"
+  ],
+  "Květinové hodiny patří k oblíbeným zastávkám při procházce parkem.",
+  "radiozurnal.rozhlas.cz",
+  "https://radiozurnal.rozhlas.cz/srdce-uz-davno-neleci-jen-podebradka-7186790",
+  1,
+  "pub",
+  "places",
+  802,
+  "pqcz802"
+ ],
+ [
+  "Města a kraje",
+  "Co vozí do třeboňských lázní z nedaleké Spálené Borkovny pro léčebné koupele?",
+  [
+   "Slatinu",
+   "Minerální sůl",
+   "Sirnou vodu",
+   "Jemný písek"
+  ],
+  "Slatina z místního rašeliniště se využívá při léčbě pohybového aparátu.",
+  "radiozurnal.rozhlas.cz",
+  "https://radiozurnal.rozhlas.cz/trebonska-raselina-ma-zazracnou-moc-6263973",
+  2,
+  "pub",
+  "places",
+  803,
+  "pqcz803"
+ ],
+ [
+  "Města a kraje",
+  "Které město získalo díky architektuře Josefa Gočára a jeho kolegů přezdívku Salon republiky?",
+  [
+   "Hradec Králové",
+   "Pardubice",
+   "Zlín",
+   "Prostějov"
+  ],
+  "Gočár se výrazně podepsal na proměně někdejšího pevnostního města.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/hradec-kralove-gocarova-architektura-nebo-umele-vlnobiti-pravem-se-mu-rikalo-8984268",
+  2,
+  "pub",
+  "places",
+  804,
+  "pqcz804"
+ ],
+ [
+  "Města a kraje",
+  "Kam na Vysočině za kuriozitami, které se dostaly do české knihy rekordů?",
+  [
+   "Do Pelhřimova",
+   "Do Třebíče",
+   "Do Havlíčkova Brodu",
+   "Do Žďáru nad Sázavou"
+  ],
+  "Část pelhřimovského Muzea rekordů a kuriozit sídlí v Dolní bráně.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/pelhrimov-na-vysocine-je-mesto-plne-rekordu-a-kuriozit-najdete-je-tam-na-kazdem-8782048",
+  1,
+  "pub",
+  "places",
+  805,
+  "pqcz805"
+ ],
+ [
+  "Města a kraje",
+  "Kterou minerálku si v Luhačovicích načepuješ přímo v hale nesoucí její jméno?",
+  [
+   "Vincentku",
+   "Mattoni",
+   "Poděbradku",
+   "Magnesii"
+  ],
+  "Hala Vincentky sousedí s luhačovickou lázeňskou kolonádou.",
+  "zlin.rozhlas.cz",
+  "https://zlin.rozhlas.cz/srdce-luhacovickych-lazni-opet-plne-zivota-po-vice-nez-roce-se-otevrela-8115760",
+  1,
+  "pub",
+  "places",
+  806,
+  "pqcz806"
+ ],
+ [
+  "Města a kraje",
+  "Co vystavuje Jiří Pačinek v Křišťálovém chrámu v Kunraticích u Cvikova?",
+  [
+   "Umělecké sklo",
+   "Broušené drahokamy",
+   "Ledové sochy",
+   "Porcelánové figurky"
+  ],
+  "Sklář Pačinek propojil prostor kostela se svou tvorbou z nedaleké hutě.",
+  "liberec.rozhlas.cz",
+  "https://liberec.rozhlas.cz/kristalovy-chram-v-kunraticich-u-cvikova-propojuje-sakralni-prostor-se-sklarskym-8324079",
+  2,
+  "pub",
+  "places",
+  807,
+  "pqcz807"
+ ],
+ [
+  "Města a kraje",
+  "Kde na Vysočině se v Židovském městě dochovaly dvě synagogy, rabínský dům i židovská radnice?",
+  [
+   "V Třebíči",
+   "V Telči",
+   "V Jihlavě",
+   "V Chotěboři"
+  ],
+  "K třebíčským židovským památkám patří i někdejší škola a nemocnice.",
+  "brno.rozhlas.cz",
+  "https://brno.rozhlas.cz/lepe-nez-z-knih-poznate-zivot-zidu-v-zidovskem-meste-v-trebici-7443956",
+  2,
+  "pub",
+  "places",
+  808,
+  "pqcz808"
+ ],
+ [
+  "Města a kraje",
+  "Ve kterém městě má pamětní desku Hliník z komedie „Marečku, podejte mi pero!“?",
+  [
+   "Humpolec",
+   "Pelhřimov",
+   "Hlinsko",
+   "Hronov"
+  ],
+  "V Humpolci má slavný přistěhovalec dokonce vlastní muzeum.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/nejslavnejsi-pristehovalec-hlinik-ma-v-humpolci-muzeum-i-pametni-desku-chodi-mu-8096722",
+  1,
+  "pub",
+  "places",
+  809,
+  "pqcz809"
+ ],
+ [
+  "Města a kraje",
+  "Ve kterém karlovarském hotelu najdeš Velký sál známý ze zahájení filmového festivalu?",
+  [
+   "Thermal",
+   "Pupp",
+   "Imperial",
+   "Bristol"
+  ],
+  "Velký sál hotelu Thermal hostí festivalové projekce i slavnostní večery.",
+  "vary.rozhlas.cz",
+  "https://vary.rozhlas.cz/rushovi-zazpival-cely-velky-sal-v-hotelu-thermal-na-zaver-festivalu-prevezme-8783020",
+  1,
+  "pub",
+  "places",
+  810,
+  "pqcz810"
+ ],
+ [
+  "Města a kraje",
+  "Co je štramberská Trúba, ze které se rozhlédneš po okolí?",
+  [
+   "Hradní věž",
+   "Komín bývalé vápenky",
+   "Skalní jehla",
+   "Vodojem"
+  ],
+  "Z někdejšího hradu ve Štramberku vyniká nad městem válcová věž.",
+  "regiony.rozhlas.cz",
+  "https://regiony.rozhlas.cz/hradni-vez-truba-je-dominantou-stramberka-prehlednete-z-ni-vsechny-mistni-8794258",
+  2,
+  "pub",
+  "places",
+  811,
+  "pqcz811"
+ ],
+ [
+  "Města a kraje",
+  "Čím domažlická městská věž na náměstí připomíná italskou Pisu?",
+  [
+   "Je nakloněná",
+   "Je z bílého mramoru",
+   "Má osm pater arkád",
+   "Stojí na ostrově v řece"
+  ],
+  "Domažlická věž se při pohledu z náměstí viditelně odchyluje od svislice.",
+  "regiony.rozhlas.cz",
+  "https://regiony.rozhlas.cz/spadne-nekdy-sikma-vez-v-domazlicich-uz-700-let-je-vychylena-o-vic-nez-pul-metru-7439017",
+  2,
+  "pub",
+  "places",
+  812,
+  "pqcz812"
+ ],
+ [
+  "Města a kraje",
+  "Kam do Krušných hor poslat pohled, aby na něm přibylo razítko Ježíškovy pošty?",
+  [
+   "Na Boží Dar",
+   "Do Jáchymova",
+   "Na Klínovec",
+   "Do Abertam"
+  ],
+  "Před Vánoci se na poště na Božím Daru razítkují zásilky speciálním motivem.",
+  "vary.rozhlas.cz",
+  "https://vary.rozhlas.cz/jeziskova-posta-v-bozim-daru-znovu-rozdava-vanocni-razitka-8630898",
+  1,
+  "pub",
+  "places",
+  813,
+  "pqcz813"
+ ],
+ [
+  "Památky",
+  "Co připomínají střechy chrámu svaté Barbory v Kutné Hoře a kostela svatého Mikuláše v Lounech?",
+  [
+   "Stany",
+   "Cibule",
+   "Mušle",
+   "Včelí plástve"
+  ],
+  "Oba chrámy mají strmě se zvedající stanové střechy.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/chram-sv-mikulase-je-nejskvostnejsi-pamatkou-loun-ma-stejnou-strechu-jako-chram-7684833",
+  2,
+  "pub",
+  "heritage",
+  814,
+  "pqcz814"
+ ],
+ [
+  "Památky",
+  "Čím se nymburské středověké hradby na první pohled liší od běžných kamenných hradeb?",
+  [
+   "Jsou z červených cihel",
+   "Jsou z modřínových klád",
+   "Pokrývá je bílá mozaika",
+   "Obkládají je černé břidlice"
+  ],
+  "I při obnově nymburského opevnění se používaly cihly vyrobené na zakázku.",
+  "regiony.rozhlas.cz",
+  "https://regiony.rozhlas.cz/nymburk-dodnes-zdobi-stredoveke-hradby-turistum-nabizeji-zajimavou-prochazku-po-9483343",
+  2,
+  "pub",
+  "heritage",
+  815,
+  "pqcz815"
+ ],
+ [
+  "Památky",
+  "Jaké zvuky bys ve středověku slyšel při práci pregéřů ve Vlašském dvoře v Kutné Hoře?",
+  [
+   "Údery při ražbě mincí",
+   "Skřípění při broušení mečů",
+   "Klepání tkalcovských stavů",
+   "Vrzání vinařských lisů"
+  ],
+  "V místní mincovně se razily pražské groše. Pregéř byl řemeslník, který mince razil.",
+  "regiony.rozhlas.cz",
+  "https://regiony.rozhlas.cz/ve-vlasskem-dvore-v-kutne-hore-se-razily-slavne-stribrne-prazske-grose-7444228",
+  1,
+  "pub",
+  "heritage",
+  816,
+  "pqcz816"
+ ],
+ [
+  "Památky",
+  "Co má podle pověsti střežit kaple na hradě Houska?",
+  [
+   "Vchod do pekla",
+   "Hrob praotce Čecha",
+   "Poklad templářů",
+   "Pramen věčného mládí"
+  ],
+  "Kaple prý stojí přímo nad průrvou vedoucí do podsvětí.",
+  "regiony.rozhlas.cz",
+  "https://regiony.rozhlas.cz/hrad-houska-je-nejenom-branou-do-pekel-na-nadvori-ma-i-peklo-svoje-vlastni-7411850",
+  1,
+  "pub",
+  "heritage",
+  817,
+  "pqcz817"
+ ],
+ [
+  "Památky",
+  "Odkud pochází záhadné „loketské železo“, jehož část vystavují na hradě Loket?",
+  [
+   "Z vesmíru",
+   "Z rytířské zbroje",
+   "Z nejstarší české lokomotivy",
+   "Z hradní padací mříže"
+  ],
+  "Pod názvem loketské železo se skrývá železný meteorit.",
+  "olomouc.rozhlas.cz",
+  "https://olomouc.rozhlas.cz/nejstarsi-cesky-meteorit-najdete-na-hrade-loket-8603062",
+  4,
+  "pub",
+  "heritage",
+  818,
+  "pqcz818"
+ ],
+ [
+  "Památky",
+  "Koho podle pověsti zapřáhl svatý Prokop do pluhu poblíž Sázavského kláštera?",
+  [
+   "Čerta",
+   "Vodníka",
+   "Obra",
+   "Draka"
+  ],
+  "S vyprávěním o Prokopově orbě se pojí místní název Čertova brázda.",
+  "vltava.rozhlas.cz",
+  "https://vltava.rozhlas.cz/pavel-hosek-orani-certem-7556012",
+  1,
+  "pub",
+  "heritage",
+  819,
+  "pqcz819"
+ ],
+ [
+  "Památky",
+  "Čím se už od roku 1775 proslavilo pražské Klementinum mezi meteorology?",
+  [
+   "Dlouhou řadou měření teploty",
+   "Vypouštěním balonů do stratosféry",
+   "Sledováním bouřek radarem",
+   "Fotografováním oblaků"
+  ],
+  "Klementinská teplotní řada umožňuje srovnávat dnešní počasí s dobou Marie Terezie.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/meri-v-klementinu-teplotu-spravne-7528964",
+  1,
+  "pub",
+  "heritage",
+  820,
+  "pqcz820"
+ ],
+ [
+  "Památky",
+  "Ve kterém pražském klášteře můžeš nahlédnout do Teologického a Filosofického sálu knihovny?",
+  [
+   "Ve Strahovském",
+   "V Emauzském",
+   "V Anežském",
+   "V Břevnovském"
+  ],
+  "Zvíkov stojí přímo nad soutokem Vltavy a Otavy.",
+  "regiony.rozhlas.cz",
+  "https://regiony.rozhlas.cz/knihovna-prazskeho-strahovskeho-klastera-ukryva-nejen-obrovske-mnozstvi-svazku-9168373",
+  2,
+  "pub",
+  "heritage",
+  821,
+  "pqcz821"
+ ],
+ [
+  "Památky",
+  "Pod hradem Zvíkov se stékají dvě řeky. Která tam přitéká do Vltavy?",
+  [
+   "Otava",
+   "Berounka",
+   "Sázava",
+   "Malše"
+  ],
+  "Zvíkov stojí nad soutokem Vltavy a Otavy, dnes zatopeným vodami Orlíku.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/hrad-zvikov-stoji-na-puvabnem-miste-soutoku-dvou-rek-vltavy-a-otavy-zdobi-ho-tri-7594573",
+  2,
+  "pub",
+  "heritage",
+  822,
+  "pqcz822"
+ ],
+ [
+  "Památky",
+  "Jak se jmenuje freskami zdobený sál na zámku ve Vranově nad Dyjí?",
+  [
+   "Sál předků",
+   "Sál rytířů",
+   "Sál císařů",
+   "Sál múz"
+  ],
+  "Sál předků je jednou z nejnápadnějších částí zámku nad Dyjí.",
+  "ostrava.rozhlas.cz",
+  "https://ostrava.rozhlas.cz/zamek-vranov-nad-dyji-patri-dodnes-k-pozoruhodnym-stavbam-svetskeho-baroka-9522202",
+  4,
+  "pub",
+  "heritage",
+  823,
+  "pqcz823"
+ ],
+ [
+  "Památky",
+  "Kterým zvířatům je věnovaná hipologická expozice na zámku ve Slatiňanech?",
+  [
+   "Koním",
+   "Loveckým psům",
+   "Dravým ptákům",
+   "Jelenům"
+  ],
+  "Hipologie je nauka o koních a jejich chovu.",
+  "pardubice.rozhlas.cz",
+  "https://pardubice.rozhlas.cz/na-slatinanskem-zamku-se-navstevnici-ponori-do-historie-velke-pardubicke-6041970",
+  1,
+  "pub",
+  "heritage",
+  824,
+  "pqcz824"
+ ],
+ [
+  "Památky",
+  "Co si v Plzni prohlédneš na trase po díle architekta Adolfa Loose?",
+  [
+   "Interiéry bytů",
+   "Pivovarské sklepy",
+   "Zahradní altány",
+   "Nástupiště nádraží"
+  ],
+  "V Plzni se dochoval celý soubor obytných interiérů navržených Loosem.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/adolf-loos-je-fenomen-rika-jiri-petrasek-pruvodce-po-loosovych-interierech-v-9615999",
+  2,
+  "pub",
+  "heritage",
+  825,
+  "pqcz825"
+ ],
+ [
+  "Památky",
+  "Na hradě Helfštýně začíná Hefaiston. Které řemeslo tam uvidíš naživo?",
+  [
+   "Kovářství",
+   "Hrnčířství",
+   "Řezbářství",
+   "Košíkářství"
+  ],
+  "Na Hefaiston se sjíždějí kováři z různých kontinentů.",
+  "olomouc.rozhlas.cz",
+  "https://olomouc.rozhlas.cz/na-helfstyne-se-behem-uplynuleho-vikendu-sesly-tisice-lidi-na-setkani-kovaru-9545596",
+  2,
+  "pub",
+  "heritage",
+  826,
+  "pqcz826"
+ ],
+ [
+  "Památky",
+  "Za čím vyrazíš do areálu Veselý Kopec u Hlinska?",
+  [
+   "Za lidovými stavbami",
+   "Za důlními stroji",
+   "Za vojenskými bunkry",
+   "Za římskými vykopávkami"
+  ],
+  "Muzeum v přírodě tu vzniklo na místě historické osady.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/muzeum-v-prirode-vysocina-neni-klasicky-skanzen-vzniklo-v-miste-historicke-osady-9296855",
+  1,
+  "pub",
+  "heritage",
+  827,
+  "pqcz827"
+ ],
+ [
+  "Památky",
+  "Čemu patří muzeum v renesančním Mydlářovském domě v Chrudimi?",
+  [
+   "Loutkám",
+   "Výrobě mýdla",
+   "Hodinám",
+   "Starým mapám"
+  ],
+  "Chrudimské Muzeum loutkářských kultur představuje i loutky z Asie a Afriky.",
+  "pardubice.rozhlas.cz",
+  "https://pardubice.rozhlas.cz/pochazeji-z-japonska-afriky-nebo-indie-do-chrudimi-doputovaly-vzacne-loutky-9624817",
+  2,
+  "pub",
+  "heritage",
+  828,
+  "pqcz828"
+ ],
+ [
+  "Památky",
+  "Na který nástroj při pobytu na zámku v Hradci nad Moravicí hrál Beethoven a dodnes jej tam uvidíš?",
+  [
+   "Na klavír",
+   "Na varhany",
+   "Na violoncello",
+   "Na harfu"
+  ],
+  "V zámeckých pokojích je k vidění klavír, u kterého Beethoven také skládal.",
+  "brno.rozhlas.cz",
+  "https://brno.rozhlas.cz/zamecky-komplex-v-hradci-nad-moravici-hostil-hudebni-velikany-svuj-klavir-tam-ma-9521809",
+  1,
+  "pub",
+  "heritage",
+  829,
+  "pqcz829"
+ ],
+ [
+  "Památky",
+  "Z čeho pravěký tvůrce vymodeloval Věstonickou venuši?",
+  [
+   "Z hlíny",
+   "Z jantaru",
+   "Z mamutoviny",
+   "Z vápence"
+  ],
+  "Figurka z Dolních Věstonic vznikla vymodelováním a vypálením hlíny.",
+  "plus.rozhlas.cz",
+  "https://plus.rozhlas.cz/rok-1925-objev-vestonicke-venuse-symbolu-pravekeho-umeni-7447417",
+  1,
+  "pub",
+  "heritage",
+  830,
+  "pqcz830"
+ ],
+ [
+  "Dějiny",
+  "Čím se Sámo živil, než se postavil do čela svazu slovanských kmenů?",
+  [
+   "Byl kupcem",
+   "Byl kovářem",
+   "Byl mnichem",
+   "Byl lodním tesařem"
+  ],
+  "Franský kupec Sámo vedl Slovany i do boje proti vojsku krále Dagoberta.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/fransky-kupec-samo-je-povazovan-za-prvniho-historicky-dolozeneho-vladce-ceskeho-8951109",
+  1,
+  "pub",
+  "past",
+  831,
+  "pqcz831"
+ ],
+ [
+  "Dějiny",
+  "Co dal podle pověsti velkomoravský kníže Svatopluk synům zlomit, aby jim ukázal sílu jednoty?",
+  [
+   "Svazek prutů",
+   "Dřevěný štít",
+   "Železný řetěz",
+   "Násadu od sekery"
+  ],
+  "Jednotlivé pruty synové zlomili snadno, všechny tři najednou však ne.",
+  "plus.rozhlas.cz",
+  "https://plus.rozhlas.cz/karel-hvizdala-o-trech-prutech-a-sedmi-klicich-6544128",
+  1,
+  "pub",
+  "past",
+  832,
+  "pqcz832"
+ ],
+ [
+  "Dějiny",
+  "Která česká světice přišla podle legendy o život na hradišti Tetín?",
+  [
+   "Ludmila",
+   "Anežka",
+   "Zdislava",
+   "Apolena"
+  ],
+  "Na Tetín za Ludmilou vyslala její snacha Drahomíra dva vrahy.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/svata-ludmila-krestanstvi-bylo-jednou-z-pricin-sporu-mezi-ni-a-jeji-snachou-8942676",
+  2,
+  "pub",
+  "past",
+  833,
+  "pqcz833"
+ ],
+ [
+  "Dějiny",
+  "Co pro svůj rod získal Přemysl Otakar I. potvrzením Zlaté buly sicilské?",
+  [
+   "Dědičný královský titul",
+   "Dědičný císařský titul",
+   "Vládu nad celou Sicílií",
+   "Právo jmenovat papeže"
+  ],
+  "Královskou hodnost tím zajistil i svým potomkům.",
+  "regiony.rozhlas.cz",
+  "https://regiony.rozhlas.cz/proc-se-zlate-bule-sicilske-rika-sicilska-kdyz-vznikla-v-basileji-a-tyka-se-8970558",
+  2,
+  "pub",
+  "past",
+  834,
+  "pqcz834"
+ ],
+ [
+  "Dějiny",
+  "Který český král se nechal i přes svou slepotu vést do bitvy u Kresčaku?",
+  [
+   "Jan Lucemburský",
+   "Karel IV.",
+   "Přemysl Otakar II.",
+   "Zikmund Lucemburský"
+  ],
+  "Jan Lucemburský v bitvě roku 1346 padl.",
+  "brno.rozhlas.cz",
+  "https://brno.rozhlas.cz/bitva-u-krescaku-cesky-kral-z-boje-neutekl-bojoval-i-slepy-a-strach-mel-jen-o-9123298",
+  1,
+  "pub",
+  "past",
+  835,
+  "pqcz835"
+ ],
+ [
+  "Dějiny",
+  "Z oken které budovy vyhodil dav vedený Janem Želivským v roce 1419 pražské konšely?",
+  [
+   "Novoměstské radnice",
+   "Staroměstské radnice",
+   "Pražského hradu",
+   "Karolina"
+  ],
+  "První pražská defenestrace se odehrála na dnešním Karlově náměstí.",
+  "regiony.rozhlas.cz",
+  "https://regiony.rozhlas.cz/kozina-babinsky-i-sk-neumann-poznali-vezeni-novomestske-radnice-v-praze-7433632",
+  4,
+  "pub",
+  "past",
+  836,
+  "pqcz836"
+ ],
+ [
+  "Dějiny",
+  "Který husitský symbol připomínal přijímání pod obojí?",
+  [
+   "Kalich",
+   "Kotva",
+   "Dvouhlavý orel",
+   "Hořící pochodeň"
+  ],
+  "Kalich připomíná přijímání chleba i vína. Zlatý kalich dnes zdobí i pražský Týnský chrám.",
+  "praha.rozhlas.cz",
+  "https://praha.rozhlas.cz/tynsky-chram-zdobi-po-400-letech-zlaty-kalich-symbol-husitstvi-7298431",
+  1,
+  "pub",
+  "past",
+  837,
+  "pqcz837"
+ ],
+ [
+  "Dějiny",
+  "Ve které bitvě roku 1434 padl husitský vůdce Prokop Holý?",
+  [
+   "U Lipan",
+   "U Sudoměře",
+   "Na Vítkově",
+   "U Domažlic"
+  ],
+  "Prokop Holý zemřel při porážce radikálních husitů u Lipan.",
+  "zlin.rozhlas.cz",
+  "https://zlin.rozhlas.cz/noblesni-a-kultivovany-knez-prokop-holy-mel-vojenske-i-diplomaticke-schopnosti-9277160",
+  2,
+  "pub",
+  "past",
+  838,
+  "pqcz838"
+ ],
+ [
+  "Dějiny",
+  "Který evropský konflikt ukončil v roce 1648 vestfálský mír?",
+  [
+   "Třicetiletou válku",
+   "Sedmiletou válku",
+   "Stoletou válku",
+   "Válku o španělské dědictví"
+  ],
+  "Válka, na jejímž začátku stála pražská defenestrace roku 1618, trvala tři desetiletí.",
+  "regiony.rozhlas.cz",
+  "https://regiony.rozhlas.cz/zaminkou-pro-vypuknuti-tricetilete-valky-se-stala-druha-prazska-defenestrace-9115714",
+  2,
+  "pub",
+  "past",
+  839,
+  "pqcz839"
+ ],
+ [
+  "Dějiny",
+  "Co v roce 1881 přerušilo provoz čerstvě otevřeného Národního divadla v Praze?",
+  [
+   "Požár",
+   "Povodeň",
+   "Zemětřesení",
+   "Sesuv nábřeží"
+  ],
+  "Jen pár týdnů po červnovém otevření zachvátil střechu divadla oheň.",
+  "plus.rozhlas.cz",
+  "https://plus.rozhlas.cz/narodni-divadlo-v-praze-v-den-jeho-slavnostniho-otevreni-zazilo-centrum-mesta-8511818",
+  1,
+  "pub",
+  "past",
+  840,
+  "pqcz840"
+ ],
+ [
+  "Dějiny",
+  "Jak Alois Rašín navrhl při měnové odluce v roce 1919 odlišit staré bankovky platné v Československu?",
+  [
+   "Nalepit na ně kolky",
+   "Odstřihnout jim jeden roh",
+   "Proděravět je uprostřed",
+   "Přebarvit je namodro"
+  ],
+  "Kolkování umožnilo rychle oddělit domácí oběživo od peněz v ostatních částech bývalé monarchie.",
+  "hradec.rozhlas.cz",
+  "https://hradec.rozhlas.cz/mezi-navrhy-prvni-ceskoslovenske-meny-patril-i-sokol-a-kane-neco-mohlo-stat-5-7668864",
+  4,
+  "pub",
+  "past",
+  841,
+  "pqcz841"
+ ],
+ [
+  "Dějiny",
+  "Která země podepsala v roce 1938 mnichovskou dohodu spolu s Německem, Francií a Velkou Británií?",
+  [
+   "Itálie",
+   "Československo",
+   "Polsko",
+   "Sovětský svaz"
+  ],
+  "O odstoupení československého pohraničí rozhodly čtyři mocnosti bez podpisu Československa.",
+  "plus.rozhlas.cz",
+  "https://plus.rozhlas.cz/mnichovska-dohoda-byla-z-pohledu-naseho-prava-protiustavni-ale-i-kdyby-vse-8835120",
+  2,
+  "pub",
+  "past",
+  842,
+  "pqcz842"
+ ],
+ [
+  "Dějiny",
+  "Co začalo v den, kdy hlasatel Zdeněk Mančal ohlásil v rozhlase čas slovy „Je sechs hodin“?",
+  [
+   "Pražské povstání",
+   "Sametová revoluce",
+   "První světová válka",
+   "Okupace Československa v roce 1968"
+  ],
+  "Směs češtiny a němčiny zazněla v éteru ráno 5. května 1945.",
+  "radiozurnal.rozhlas.cz",
+  "https://radiozurnal.rozhlas.cz/volame-vsechny-cechy-80-vyroci-vypuknuti-prazskeho-povstani-si-radiozurnal-9465157",
+  1,
+  "pub",
+  "past",
+  843,
+  "pqcz843"
+ ],
+ [
+  "Dějiny",
+  "Kdo v únoru 1948 oznámil davu, že se právě vrací z Hradu od prezidenta republiky?",
+  [
+   "Klement Gottwald",
+   "Edvard Beneš",
+   "Jan Masaryk",
+   "Antonín Novotný"
+  ],
+  "Projev tehdejšího předsedy vlády z 25. února se stal symbolem převzetí moci komunisty.",
+  "radiozurnal.rozhlas.cz",
+  "https://radiozurnal.rozhlas.cz/prave-se-vracim-z-hradu-pronesl-pred-66-lety-klement-gottwald-6303155",
+  2,
+  "pub",
+  "past",
+  844,
+  "pqcz844"
+ ],
+ [
+  "Dějiny",
+  "Vojska které aliance vpadla v srpnu 1968 do Československa?",
+  [
+   "Varšavské smlouvy",
+   "Severoatlantické aliance",
+   "Malé dohody",
+   "Trojspolku"
+  ],
+  "Invazi 21. srpna vedl Sovětský svaz.",
+  "radiozurnal.rozhlas.cz",
+  "https://radiozurnal.rozhlas.cz/archivni-nahravky-z-invaze-21-srpna-1968-poslechnete-si-reportaze-z-obdobi-9056075",
+  1,
+  "pub",
+  "past",
+  845,
+  "pqcz845"
+ ],
+ [
+  "Dějiny",
+  "Které dvě země vstoupily do NATO v roce 1999 společně s Českem?",
+  [
+   "Polsko a Maďarsko",
+   "Slovensko a Slovinsko",
+   "Rumunsko a Bulharsko",
+   "Litva a Lotyšsko"
+  ],
+  "Česko, Polsko a Maďarsko patřily k první vlně rozšíření aliance po studené válce.",
+  "plus.rozhlas.cz",
+  "https://plus.rozhlas.cz/obstoji-nato-az-prijde-na-vec-7787397",
+  2,
+  "pub",
+  "past",
+  846,
+  "pqcz846"
+ ],
+ [
+  "Dějiny",
+  "O čem se v Česku hlasovalo v celostátním referendu v roce 2003?",
+  [
+   "O vstupu do Evropské unie",
+   "O přijetí eura",
+   "O přímé volbě prezidenta",
+   "O rozdělení Československa"
+  ],
+  "Pro vstup se vyslovilo přes 77 procent hlasujících. Česko se stalo členem EU v roce 2004.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/vstup-cr-do-eu-pro-hlasovalo-v-referendu-77-procent-lidi-8982693",
+  1,
+  "pub",
+  "past",
+  847,
+  "pqcz847"
+ ],
+ [
+  "Osobnosti",
+  "Kterému olympijskému vítězi fanoušci přezdívali Česká lokomotiva?",
+  [
+   "Emilu Zátopkovi",
+   "Janu Železnému",
+   "Romanu Šebrlemu",
+   "Lukáši Bauerovi"
+  ],
+  "Zátopek si přezdívku vysloužil svým nezaměnitelným běžeckým stylem.",
+  "sport.rozhlas.cz",
+  "https://sport.rozhlas.cz/slavne-maratonske-vitezstvi-emila-zatopka-na-olympijskych-hrach-v-helsinkach-8796190",
+  1,
+  "pub",
+  "people",
+  848,
+  "pqcz848"
+ ],
+ [
+  "Osobnosti",
+  "U kterých bratrů se pravidelně scházeli pátečníci, mezi něž patřil i prezident Masaryk?",
+  [
+   "U Čapků",
+   "U Mrštíků",
+   "U Veverků",
+   "U Formanů"
+  ],
+  "Debaty ve dvojdomku Josefa a Karla Čapkových se konaly v pátek odpoledne.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/31-patecnici-aneb-mit-tak-nekoho-s-kym-bych-si-pohovoril-9564025",
+  1,
+  "pub",
+  "people",
+  849,
+  "pqcz849"
+ ],
+ [
+  "Osobnosti",
+  "Kdo byla Magdalena Novotná, která inspirovala Boženu Němcovou k napsání Babičky?",
+  [
+   "Její skutečná babička",
+   "Její učitelka",
+   "Paní kněžna z ratibořického zámku",
+   "Její starší sestra"
+  ],
+  "Magdalena Novotná se roku 1825 přistěhovala k rodině své dcery.",
+  "hradec.rozhlas.cz",
+  "https://hradec.rozhlas.cz/stare-belidlo-ratiboricky-zamek-i-viden-literarni-toulky-za-opravdovou-babickou-7776987",
+  4,
+  "pub",
+  "people",
+  850,
+  "pqcz850"
+ ],
+ [
+  "Osobnosti",
+  "Kterou dvojici proslavil loutkář Josef Skupa na plzeňské scéně?",
+  [
+   "Spejbla a Hurvínka",
+   "Boba a Bobka",
+   "Macha a Šebestovou",
+   "Křemílka a Vochomůrku"
+  ],
+  "Skupův plzeňský soubor patřil k průkopníkům profesionálního loutkového divadla.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/62-od-kasparka-ke-spejblu-a-hurvinkovi-pribeh-josefa-skupy-9613163",
+  1,
+  "pub",
+  "people",
+  851,
+  "pqcz851"
+ ],
+ [
+  "Osobnosti",
+  "Jak se původně jmenoval budoucí císař Karel IV.?",
+  [
+   "Václav",
+   "Přemysl",
+   "Jan",
+   "Jindřich"
+  ],
+  "Malému synovi Jana Lucemburského a Elišky Přemyslovny říkali nejprve Václav.",
+  "junior.rozhlas.cz",
+  "https://junior.rozhlas.cz/karla-iv-v-detstvi-zavreli-do-sklepa-v-dospelosti-se-tajne-ucastnil-rytirskych-8473368",
+  2,
+  "pub",
+  "people",
+  852,
+  "pqcz852"
+ ],
+ [
+  "Osobnosti",
+  "Ke zkoumání kterých stop dnes využívaných kriminalisty přispěl Jan Evangelista Purkyně?",
+  [
+   "Otisků prstů",
+   "Stop pneumatik",
+   "Střelného prachu",
+   "Rukopisu v anonymních dopisech"
+  ],
+  "Purkyně pomáhal položit základy daktyloskopie, která zkoumá kresbu na bříškách prstů.",
+  "praha.rozhlas.cz",
+  "https://praha.rozhlas.cz/otisky-policie-sbira-uz-110-let-snima-je-stetecky-z-vevercich-ocasku-i-7334855",
+  2,
+  "pub",
+  "people",
+  853,
+  "pqcz853"
+ ],
+ [
+  "Osobnosti",
+  "Odkud vzlétl Jan Kašpar při slavném dálkovém letu do pražské Chuchle v roce 1911?",
+  [
+   "Z Pardubic",
+   "Z Brna",
+   "Z Plzně",
+   "Z Liberce"
+  ],
+  "Průkopník českého létání vyrazil ze svého rodného města.",
+  "pardubice.rozhlas.cz",
+  "https://pardubice.rozhlas.cz/prvni-let-letadlem-jan-kaspar-se-pustil-do-vyvoje-vlastniho-letadla-8923251",
+  2,
+  "pub",
+  "people",
+  854,
+  "pqcz854"
+ ],
+ [
+  "Osobnosti",
+  "Kde pracoval Václav Havel v Trutnově, než své zážitky využil ve hře Audience?",
+  [
+   "V pivovaru",
+   "V papírně",
+   "Na pile",
+   "V textilce"
+  ],
+  "V letech 1974 až 1975 byl Havel pomocným dělníkem v trutnovském pivovaru.",
+  "hradec.rozhlas.cz",
+  "https://hradec.rozhlas.cz/na-hradecku-u-trutnova-se-lide-louci-s-vaclavem-havlem-6152778",
+  1,
+  "pub",
+  "people",
+  855,
+  "pqcz855"
+ ],
+ [
+  "Osobnosti",
+  "Který další jazyk kromě češtiny najdeš v názvu pětidílného slovníku Josefa Jungmanna?",
+  [
+   "Němčinu",
+   "Latinu",
+   "Polštinu",
+   "Francouzštinu"
+  ],
+  "Jungmannův česko-německý slovník vycházel v letech 1835 až 1839.",
+  "sever.rozhlas.cz",
+  "https://sever.rozhlas.cz/josef-jungmann-narodni-obrozenec-a-zakladatel-moderni-cestiny-zanechal-v-9050477",
+  2,
+  "pub",
+  "people",
+  856,
+  "pqcz856"
+ ],
+ [
+  "Osobnosti",
+  "Který český skladatel pokračoval v komponování, i když úplně ohluchl?",
+  [
+   "Bedřich Smetana",
+   "Antonín Dvořák",
+   "Bohuslav Martinů",
+   "Leoš Janáček"
+  ],
+  "Smetana si dokázal hudbu představit i poté, co přišel o sluch.",
+  "junior.rozhlas.cz",
+  "https://junior.rozhlas.cz/smetana-byl-zlobive-dite-a-hral-si-s-vybusninami-hudbu-skladal-i-hluchy-umel-si-9198508",
+  1,
+  "pub",
+  "people",
+  857,
+  "pqcz857"
+ ],
+ [
+  "Osobnosti",
+  "Které auto vezlo Jiřího Hanzelku a Miroslava Zikmunda Afrikou a Jižní Amerikou?",
+  [
+   "Tatra 87",
+   "Škoda Octavia",
+   "Praga Baby",
+   "Aero 30"
+  ],
+  "Z první cesty v Tatře poslali cestovatelé stovky rozhlasových reportáží.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/hanzelka-se-zikmundem-presne-pred-70-lety-vyrazili-na-prvni-cestu-projeli-afriku-7242329",
+  1,
+  "pub",
+  "people",
+  858,
+  "pqcz858"
+ ],
+ [
+  "Osobnosti",
+  "Co prodával Václav Klement, než se dal dohromady s mechanikem Václavem Laurinem?",
+  [
+   "Knihy",
+   "Boty",
+   "Hodiny",
+   "Léky"
+  ],
+  "U zrodu mladoboleslavské automobilky stáli knihkupec Klement a strojní zámečník Laurin.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/laurin-klement-zacali-z-niceho-dobyli-svet-a-pak-museli-predat-zezlo-dravejsi-8396504",
+  2,
+  "pub",
+  "people",
+  859,
+  "pqcz859"
+ ],
+ [
+  "Osobnosti",
+  "Co společně založili Miroslav Tyrš a Jindřich Fügner v roce 1862?",
+  [
+   "Tělocvičnou jednotu Sokol",
+   "Klub českých turistů",
+   "Český olympijský výbor",
+   "Skautskou organizaci Junák"
+  ],
+  "Pražská tělocvičná jednota se stala základem sokolského hnutí.",
+  "sever.rozhlas.cz",
+  "https://sever.rozhlas.cz/miroslav-tyrs-zakladatel-sokola-pedagog-a-obrozenec-z-decina-9040299",
+  1,
+  "pub",
+  "people",
+  860,
+  "pqcz860"
+ ],
+ [
+  "Osobnosti",
+  "Pro co chodily prvorepublikové dámy do salonu Hany Podolské?",
+  [
+   "Pro šaty na míru",
+   "Pro účes podle pařížské módy",
+   "Pro portrétní fotografie",
+   "Pro šperky z granátů"
+  ],
+  "Podolská patřila k předním postavám pražské módy a psala i do módních rubrik.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/34-kralovna-prvorepublikove-mody-pribeh-hany-podolske-9570019",
+  1,
+  "pub",
+  "people",
+  861,
+  "pqcz861"
+ ],
+ [
+  "Osobnosti",
+  "O jakou školu se zasloužila Eliška Krásnohorská prostřednictvím spolku Minerva?",
+  [
+   "Dívčí gymnázium",
+   "Chlapeckou konzervatoř",
+   "Vojenskou akademii",
+   "Hornickou průmyslovku"
+  ],
+  "Minerva na konci 19. století otevřela dívkám cestu ke gymnaziálnímu vzdělání.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/divcim-gymnaziem-minerva-proslo-velke-mnozstvi-vyznacnych-zen-ceske-vedy-i-9228703",
+  2,
+  "pub",
+  "people",
+  862,
+  "pqcz862"
+ ],
+ [
+  "Film a televize",
+  "Sultán potřebuje doktora, jenže přijede Drnec. Čím se v pohádce Lotrando a Zubejda živí?",
+  [
+   "Kácí stromy",
+   "Okovává koně",
+   "Šije boty",
+   "Staví pece"
+  ],
+  "Drvoštěp Drnec má dvě „dr“ ve jméně, a tak ho poslové považují za dvojnásobného doktora.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/125208-lotrando-a-zubejda/",
+  1,
+  "pub",
+  "film",
+  863,
+  "pqcz863"
+ ],
+ [
+  "Film a televize",
+  "Koho kromě Rudolfa II. hraje Jan Werich ve dvojici filmů Císařův pekař a Pekařův císař?",
+  [
+   "Pekaře Matěje",
+   "Alchymistu Scotta",
+   "Komorníka Langa",
+   "Hvězdáře Tycha Braha"
+  ],
+  "Matěj je císaři tak podobný, že ho může zastoupit.",
+  "ct24.ceskatelevize.cz",
+  "https://ct24.ceskatelevize.cz/clanek/kultura/werich-se-strida-v-roli-cisare-a-pekare-uz-70-let-sam-si-vymohl-vymenu-rezisera-a-navrat-natasi-goll-25684",
+  1,
+  "pub",
+  "film",
+  864,
+  "pqcz864"
+ ],
+ [
+  "Film a televize",
+  "Do kterého města se má Švejk dostat ke své jednotce ve filmu Poslušně hlásím?",
+  [
+   "Do Českých Budějovic",
+   "Do Plzně",
+   "Do Olomouce",
+   "Do Znojma"
+  ],
+  "Cestou k jednotce čeká Švejka i dobrodružství v Putimi.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/18152-poslusne-hlasim/",
+  1,
+  "pub",
+  "film",
+  865,
+  "pqcz865"
+ ],
+ [
+  "Film a televize",
+  "Kde za druhé světové války slouží čeští letci ve filmu Tmavomodrý svět?",
+  [
+   "U britského letectva",
+   "U amerického námořnictva",
+   "U švédské pobřežní stráže",
+   "U australského letectva"
+  ],
+  "Film sleduje osudy českých stíhačů v britské RAF.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/1026260725-tmavomodry-svet/",
+  1,
+  "pub",
+  "film",
+  866,
+  "pqcz866"
+ ],
+ [
+  "Film a televize",
+  "Kdo režíroval komedii Samotáři podle scénáře Petra Zelenky a Olgy Dabrowské?",
+  [
+   "David Ondříček",
+   "Petr Zelenka",
+   "Jan Hřebejk",
+   "Saša Gedeon"
+  ],
+  "Režie příběhu o vztazích mladých lidí v Praze se ujal David Ondříček.",
+  "ct24.ceskatelevize.cz",
+  "https://ct24.ceskatelevize.cz/clanek/kultura/lidi-tady-malo-hulej-do-kin-se-proto-vraci-samotari-48024",
+  2,
+  "pub",
+  "film",
+  867,
+  "pqcz867"
+ ],
+ [
+  "Film a televize",
+  "Jak se jmenuje rybník, u kterého bydlí večerníčkový Rákosníček?",
+  [
+   "Brčálník",
+   "Žabinec",
+   "Rožmberk",
+   "Kačák"
+  ],
+  "Zelený skřítek z Brčálníku se pouští i do napravování zmatků na nebi.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/898331-rakosnicek/",
+  1,
+  "pub",
+  "film",
+  868,
+  "pqcz868"
+ ],
+ [
+  "Film a televize",
+  "Malá čarodějnice sdílí chaloupku s Abraxasem. Co je Abraxas zač?",
+  [
+   "Havran",
+   "Kocour",
+   "Výr",
+   "Netopýr"
+  ],
+  "Rádcem malé čarodějnice je mluvící havran.",
+  "edu.ceskatelevize.cz",
+  "https://edu.ceskatelevize.cz/porad/mala-carodejnice",
+  2,
+  "pub",
+  "film",
+  869,
+  "pqcz869"
+ ],
+ [
+  "Film a televize",
+  "Který kreslený seriál se ve Večerníčku objevil jako první?",
+  [
+   "Pohádky ovčí babičky",
+   "O loupežníku Rumcajsovi",
+   "Pohádky z mechu a kapradí",
+   "Maková panenka"
+  ],
+  "V prvním kresleném seriálu Večerníčku přelstil chytrý beránek vlky.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/898448-pohadky-ovci-babicky/",
+  4,
+  "pub",
+  "film",
+  870,
+  "pqcz870"
+ ],
+ [
+  "Film a televize",
+  "Kdo dvěma psím kamarádům Štaflíkovi a Špagetce často překazí plány?",
+  [
+   "Vrána",
+   "Kočka",
+   "Straka",
+   "Myš"
+  ],
+  "Nezbedná vrána oběma pejskům ráda provádí naschvály.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/10266788669-staflik-a-spagetka/",
+  2,
+  "pub",
+  "film",
+  871,
+  "pqcz871"
+ ],
+ [
+  "Film a televize",
+  "Jak se jmenuje holčička, které ze štěněte vyroste Maxipes Fík?",
+  [
+   "Ája",
+   "Káťa",
+   "Majda",
+   "Amálka"
+  ],
+  "Ája má ze štěněte radost, i když Fík roste nezvyklým tempem.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/870994-maxipes-fik/",
+  1,
+  "pub",
+  "film",
+  872,
+  "pqcz872"
+ ],
+ [
+  "Film a televize",
+  "Kde pracuje parta zaměstnanců z komediálního seriálu Čtvrtá hvězda?",
+  [
+   "V hotelu Meteor",
+   "V hotelu Imperial",
+   "V hotelu Slovan",
+   "V hotelu Evropa"
+  ],
+  "Hotel Meteor se snaží získat čtvrtou hvězdu.",
+  "ct24.ceskatelevize.cz",
+  "https://ct24.ceskatelevize.cz/clanek/kultura/nas-humor-je-vekslacky-varuji-tvurci-serialu-ctvrta-hvezda-320525",
+  2,
+  "pub",
+  "film",
+  873,
+  "pqcz873"
+ ],
+ [
+  "Film a televize",
+  "Ke které televizní soutěži patří moderátorská dvojice Aleš Zbořil a Eva Machourková?",
+  [
+   "AZ-kvíz",
+   "Riskuj!",
+   "Nejslabší! Máte padáka!",
+   "Na lovu"
+  ],
+  "Oba se dlouhá léta střídali při moderování brněnského AZ-kvízu.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/vse-o-ct/ts-brno/aktualne-z-ts-brno/specialy-azkvizu/",
+  1,
+  "pub",
+  "film",
+  874,
+  "pqcz874"
+ ],
+ [
+  "Film a televize",
+  "Kdo dlouhá léta uváděl českou StarDance po boku Marka Ebena?",
+  [
+   "Tereza Kostková",
+   "Adéla Gondíková",
+   "Lucie Výborná",
+   "Jolana Voldánová"
+  ],
+  "Eben a Kostková tvořili pravidelnou moderátorskou dvojici taneční soutěže.",
+  "ct24.ceskatelevize.cz",
+  "https://ct24.ceskatelevize.cz/clanek/kultura/stardance-se-chysta-na-ctrnactou-radu-posledni-s-kostkovou-a-ebenem-377563",
+  1,
+  "pub",
+  "film",
+  875,
+  "pqcz875"
+ ],
+ [
+  "Film a televize",
+  "Co nosí na hlavě elegantní pan Tau, když vyráží s deštníkem za dobrodružstvím?",
+  [
+   "Buřinku",
+   "Cylindr",
+   "Baret",
+   "Slamák"
+  ],
+  "Kouzelnou buřinku doplňuje frak a deštník.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/21729-poplach-v-oblacich/",
+  1,
+  "pub",
+  "film",
+  876,
+  "pqcz876"
+ ],
+ [
+  "Film a televize",
+  "Čemu se v Praze věnoval doktor Martin, než začal ordinovat v beskydském Protějově?",
+  [
+   "Chirurgii",
+   "Psychiatrii",
+   "Pediatrii",
+   "Očnímu lékařství"
+  ],
+  "Miroslav Donutil hraje špičkového chirurga v nové roli venkovského praktika.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/10789384002-doktor-martin/",
+  2,
+  "pub",
+  "film",
+  877,
+  "pqcz877"
+ ],
+ [
+  "Film a televize",
+  "Do kterého seriálu patří kluk jménem Vašek Karas a jeho život v manéži?",
+  [
+   "Cirkus Humberto",
+   "Panoptikum města pražského",
+   "Vlak dětství a naděje",
+   "Bylo nás pět"
+  ],
+  "Vaškův příběh vychází ze stejnojmenného románu Eduarda Basse.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/tv-program/06.05.2013/",
+  1,
+  "pub",
+  "film",
+  878,
+  "pqcz878"
+ ],
+ [
+  "Film a televize",
+  "Co chce po návratu z války chovat bývalý pilot Antonín Maděra v seriálu Zdivočelá země?",
+  [
+   "Koně",
+   "Ovce",
+   "Včely",
+   "Holuby"
+  ],
+  "Pilot RAF se po válce vrací domů se snem o vlastním chovu koní.",
+  "ct24.ceskatelevize.cz",
+  "https://ct24.ceskatelevize.cz/clanek/kultura/zdivocela-zeme-pokracuje-206937",
+  2,
+  "pub",
+  "film",
+  879,
+  "pqcz879"
+ ],
+ [
+  "Film a televize",
+  "Ve které ulici bydlí sousedé ze seriálu Byl jednou jeden dům?",
+  [
+   "V Bagounově",
+   "V Nerudově",
+   "V Růžové",
+   "V Dlouhé"
+  ],
+  "Bagounovu ulici obývají mimo jiné Anděla Hrachová a malíř Ehrlich.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/899205-byl-jednou-jeden-dum/",
+  4,
+  "pub",
+  "film",
+  880,
+  "pqcz880"
+ ],
+ [
+  "Film a televize",
+  "Jaké případy řeší pražská parta policistů, podle jejíž práce vznikly Případy 1. oddělení?",
+  [
+   "Vraždy",
+   "Krádeže aut",
+   "Padělání peněz",
+   "Pašování drog"
+  ],
+  "Náměty dodaly skutečné případy pražské mordparty.",
+  "ct24.ceskatelevize.cz",
+  "https://ct24.ceskatelevize.cz/clanek/kultura/pripady-1-oddeleni-skutecne-vrazdy-skutecna-kriminalka-321887",
+  1,
+  "pub",
+  "film",
+  881,
+  "pqcz881"
+ ],
+ [
+  "Film a televize",
+  "Jaké příjmení nese rodina, se kterou v seriálu Vyprávěj procházíme druhou polovinou 20. století?",
+  [
+   "Dvořákovi",
+   "Novákovi",
+   "Hanákovi",
+   "Sobotkovi"
+  ],
+  "Retro seriál sleduje proměny Československa očima několika generací Dvořákových.",
+  "img.ceskatelevize.cz",
+  "https://img.ceskatelevize.cz/specialy/vypravej/downloads/vypravej-presskit.pdf",
+  2,
+  "pub",
+  "film",
+  882,
+  "pqcz882"
+ ],
+ [
+  "Hudba",
+  "Čí divadelní hru proměnil Leoš Janáček v operu Věc Makropulos?",
+  [
+   "Karla Čapka",
+   "Vítězslava Nezvala",
+   "Aloise Jiráska",
+   "Jaroslava Vrchlického"
+  ],
+  "Čapka zprvu operní zpracování příliš nenadchlo. Premiéra se konala v Brně roku 1926.",
+  "brno.rozhlas.cz",
+  "https://brno.rozhlas.cz/opera-vec-makropulos-v-prosinci-oslavila-90-vyroci-od-sve-premiery-6447582",
+  2,
+  "pub",
+  "music",
+  883,
+  "pqcz883"
+ ],
+ [
+  "Hudba",
+  "Ve které řece končí svůj život titulní hrdinka Janáčkovy opery Káťa Kabanová?",
+  [
+   "Ve Volze",
+   "V Dunaji",
+   "Ve Visle",
+   "V Donu"
+  ],
+  "Šumění Volhy provází děj opery až k tragickému konci.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/1100-schuzka-cloveku-je-ve-vasi-spolecnosti-na-dusi-lehko-7942489",
+  4,
+  "pub",
+  "music",
+  884,
+  "pqcz884"
+ ],
+ [
+  "Hudba",
+  "Kdo složil Českou mši vánoční známou také podle úvodního oslovení mistra?",
+  [
+   "Jakub Jan Ryba",
+   "Josef Mysliveček",
+   "Jan Václav Stamic",
+   "Bedřich Smetana"
+  ],
+  "Oblíbené vánoční mši se podle skladatelova příjmení říká Rybovka.",
+  "junior.rozhlas.cz",
+  "https://junior.rozhlas.cz/napsal-slavnou-vanocni-melodii-a-nemel-stastny-zivot-jakub-jan-ryba-bojoval-s-9579461",
+  1,
+  "pub",
+  "music",
+  885,
+  "pqcz885"
+ ],
+ [
+  "Hudba",
+  "Co přinese Milada do vězení rytíři Daliborovi ve Smetanově opeře, aby si mohl zahrát?",
+  [
+   "Housle",
+   "Flétnu",
+   "Loutnu",
+   "Dudy"
+  ],
+  "Milada chce Daliborovi hrou na housle ukrátit dlouhé chvíle v žaláři.",
+  "vltava.rozhlas.cz",
+  "https://vltava.rozhlas.cz/letosni-sezona-opery-narodniho-divadla-vyvrcholi-premierou-nove-inscenace-7971425",
+  1,
+  "pub",
+  "music",
+  886,
+  "pqcz886"
+ ],
+ [
+  "Hudba",
+  "S jakou kapelou zpíval mladý Jiří Korn v šedesátých letech hit Šípková Růženka?",
+  [
+   "Rebels",
+   "Olympic",
+   "Matadors",
+   "Flamengo"
+  ],
+  "Než se vydal na sólovou dráhu, zpíval Korn právě s Rebels.",
+  "plzen.rozhlas.cz",
+  "https://plzen.rozhlas.cz/jiri-korn-zazpivam-si-ratata-8671782",
+  2,
+  "pub",
+  "music",
+  887,
+  "pqcz887"
+ ],
+ [
+  "Hudba",
+  "Koho slyšíš vedle Ivety Bartošové v původním duetu Knoflíky lásky?",
+  [
+   "Petra Sepéšiho",
+   "Michala Davida",
+   "Pavla Horňáka",
+   "Stanislava Hložka"
+  ],
+  "Pěveckou dvojici Bartošová a Sepéši proslavily právě Knoflíky lásky.",
+  "vary.rozhlas.cz",
+  "https://vary.rozhlas.cz/iveta-bartosova-petr-sepesi-knofliky-lasky-9285293",
+  1,
+  "pub",
+  "music",
+  888,
+  "pqcz888"
+ ],
+ [
+  "Hudba",
+  "Do které země už podle názvu českého country hitu Michala Tučného všichni odjeli?",
+  [
+   "Do Mexika",
+   "Do Kanady",
+   "Do Brazílie",
+   "Do Austrálie"
+  ],
+  "Píseň Všichni jsou už v Mexiku je českou verzí nahrávky Willieho Nelsona.",
+  "budejovice.rozhlas.cz",
+  "https://budejovice.rozhlas.cz/vsichni-jsou-uz-v-mexiku-houpavy-hit-v-ceske-verzi-zpiva-michal-tucny-v-8929239",
+  1,
+  "pub",
+  "music",
+  889,
+  "pqcz889"
+ ],
+ [
+  "Hudba",
+  "Který Shakespearův hrdina dal jméno muzikálu Janka Ledeckého?",
+  [
+   "Hamlet",
+   "Romeo",
+   "Othello",
+   "Král Lear"
+  ],
+  "Ledecký přenesl příběh dánského prince Hamleta na muzikálové jeviště.",
+  "praha.rozhlas.cz",
+  "https://praha.rozhlas.cz/muzika-mi-jde-mimodek-s-texty-je-jine-priznava-janek-ledecky-svou-novou-komedii-9063173",
+  1,
+  "pub",
+  "music",
+  890,
+  "pqcz890"
+ ],
+ [
+  "Hudba",
+  "Čí ženský hlas doprovází Čechomor v titulní skladbě alba Proměny?",
+  [
+   "Lenky Dusilové",
+   "Anety Langerové",
+   "Zuzany Navarové",
+   "Radůzy"
+  ],
+  "Na albu, na němž se podílel Jaz Coleman, hostovala Lenka Dusilová.",
+  "olomouc.rozhlas.cz",
+  "https://olomouc.rozhlas.cz/cechomor-promeny-9663895",
+  2,
+  "pub",
+  "music",
+  891,
+  "pqcz891"
+ ],
+ [
+  "Hudba",
+  "Který herec vystupuje jako zpěvák kapely Mig 21?",
+  [
+   "Jiří Macháček",
+   "Ivan Trojan",
+   "Jan Budař",
+   "Pavel Liška"
+  ],
+  "Vedle filmových rolí má Macháček i stálou roli frontmana Mig 21.",
+  "sever.rozhlas.cz",
+  "https://sever.rozhlas.cz/jiri-machacek-herec-zpevak-a-bohem-z-litomeric-9056201",
+  1,
+  "pub",
+  "music",
+  892,
+  "pqcz892"
+ ],
+ [
+  "Hudba",
+  "Za jakým hmyzem vyráží zpěvák Dan Bárta s fotoaparátem?",
+  [
+   "Za vážkami",
+   "Za mravenci",
+   "Za čmeláky",
+   "Za kudlankami"
+  ],
+  "Bárta se podílel i na knize Vážky České republiky.",
+  "vysocina.rozhlas.cz",
+  "https://vysocina.rozhlas.cz/zpevak-a-fotograf-vazek-dan-barta-7147484",
+  2,
+  "pub",
+  "music",
+  893,
+  "pqcz893"
+ ],
+ [
+  "Hudba",
+  "Které město u Prahy je domovem kapely Divokej Bill?",
+  [
+   "Úvaly",
+   "Říčany",
+   "Kladno",
+   "Beroun"
+  ],
+  "V Úvalech má kapela Vaška Bláhy i svou známou zkušebnu.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/pro-vaska-blahu-je-kapela-divokej-bill-vsim-nedokazu-si-predstavit-ze-bych-o-ni-8339502",
+  2,
+  "pub",
+  "music",
+  894,
+  "pqcz894"
+ ],
+ [
+  "Hudba",
+  "S jakou kapelou si na pódiu spojíš zpěváka Lou Fanánka Hagena?",
+  [
+   "Tři sestry",
+   "Visací zámek",
+   "Wohnout",
+   "Harlej"
+  ],
+  "František Moravec vystupuje s Třemi sestrami pod jménem Lou Fanánek Hagen.",
+  "vysocina.rozhlas.cz",
+  "https://vysocina.rozhlas.cz/tri-sestry-7148753?print=1",
+  1,
+  "pub",
+  "music",
+  895,
+  "pqcz895"
+ ],
+ [
+  "Hudba",
+  "Který sport trénoval písničkář Tomáš Klus ještě před hudební kariérou?",
+  [
+   "Moderní pětiboj",
+   "Desetiboj",
+   "Triatlon",
+   "Biatlon"
+  ],
+  "Klus se před hudbou věnoval kombinaci pěti sportovních disciplín.",
+  "zlin.rozhlas.cz",
+  "https://zlin.rozhlas.cz/za-ukoncenim-me-sportovni-kariery-stal-kun-vzpomina-v-rozhovoru-pisnickar-tomas-8929068",
+  2,
+  "pub",
+  "music",
+  896,
+  "pqcz896"
+ ],
+ [
+  "Hudba",
+  "Pod jakým jménem vystupuje písničkář Ondřej Ládek?",
+  [
+   "Xindl X",
+   "Pokáč",
+   "Pekař",
+   "Vojtaano"
+  ],
+  "Ládek popisuje Xindla X jako své druhé, prostořeké já.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/xindl-x-je-moje-negativni-alter-ego-prozrazuje-ondrej-ladek-dovoluje-mi-delat-9583241",
+  2,
+  "pub",
+  "music",
+  897,
+  "pqcz897"
+ ],
+ [
+  "Hudba",
+  "Která kapela sáhla při pojmenování svého hitu po dvojici Šrouby a matice?",
+  [
+   "Mandrage",
+   "Chinaski",
+   "Rybičky 48",
+   "UDG"
+  ],
+  "Šrouby a matice pomohly Mandrage prorazit k širšímu publiku.",
+  "radiozurnal.rozhlas.cz",
+  "https://radiozurnal.rozhlas.cz/pripravujeme-michal-faitl-a-frantisek-borik-z-kapely-mandrage-6492023",
+  1,
+  "pub",
+  "music",
+  898,
+  "pqcz898"
+ ],
+ [
+  "Hudba",
+  "Na který nástroj se David Koller při zpěvu často sám doprovází údery paliček?",
+  [
+   "Na bicí",
+   "Na cimbál",
+   "Na xylofon",
+   "Na marimbu"
+  ],
+  "Koller je kromě zpěváka a skladatele také bubeník.",
+  "vysocina.rozhlas.cz",
+  "https://vysocina.rozhlas.cz/david-koller-s-tour-lpxxiii-miri-i-na-vysocinu-9132508",
+  1,
+  "pub",
+  "music",
+  899,
+  "pqcz899"
+ ],
+ [
+  "Hudba",
+  "Pod jakým jménem nazpívala Hana Zaňáková hit Neposlušné tenisky?",
+  [
+   "Lucie Bílá",
+   "Bára Basiková",
+   "Leona Machálková",
+   "Ilona Csáková"
+  ],
+  "Hana Zaňáková přijala jméno Lucie Bílá a s Neposlušnými teniskami se vydala na sólovou dráhu.",
+  "radiozurnal.rozhlas.cz",
+  "https://radiozurnal.rozhlas.cz/lucie-bila-6213425",
+  1,
+  "pub",
+  "music",
+  900,
+  "pqcz900"
+ ],
+ [
+  "Literatura",
+  "Ve které baladě z Erbenovy Kytice vede macecha do lesa Dorničku?",
+  [
+   "Zlatý kolovrat",
+   "Svatební košile",
+   "Polednice",
+   "Štědrý den"
+  ],
+  "Macecha si s sebou bere sekeru a nůž. Její zločin nakonec prozradí kouzelný kolovrat.",
+  "program.rozhlas.cz",
+  "https://program.rozhlas.cz/vlozena-rakev-na-vuz-umrlci-proc-mel-hitchcock-zfilmovat-radeji-erbena-8365547",
+  2,
+  "pub",
+  "books",
+  901,
+  "pqcz901"
+ ],
+ [
+  "Literatura",
+  "Který bůh v Havlíčkově Křtu svatého Vladimíra odmítne na carův povel zahřmít?",
+  [
+   "Perun",
+   "Radegast",
+   "Veles",
+   "Svarožic"
+  ],
+  "Car si přeje ke svátku hřmění místo slavnostní kanonády.",
+  "vltava.rozhlas.cz",
+  "https://vltava.rozhlas.cz/karel-havlicek-borovsky-krest-sv-vladimira-rozhlasova-rekonstrukce-voicebandu-e-8604547",
+  2,
+  "pub",
+  "books",
+  902,
+  "pqcz902"
+ ],
+ [
+  "Literatura",
+  "Kde napsal Karel Havlíček Borovský ve vyhnanství Tyrolské elegie?",
+  [
+   "V Brixenu",
+   "V Benátkách",
+   "V Terstu",
+   "V Salcburku"
+  ],
+  "Havlíček v Brixenu básnicky zpracoval i svůj nucený odjezd z domova.",
+  "vltava.rozhlas.cz",
+  "https://vltava.rozhlas.cz/karel-havlicek-borovsky-tyrolske-elegie-7963611",
+  2,
+  "pub",
+  "books",
+  903,
+  "pqcz903"
+ ],
+ [
+  "Literatura",
+  "Ve které Nerudově knize se dočteš o doktoru Kazisvětovi i o pěnovce pana Vorla?",
+  [
+   "Povídky malostranské",
+   "Písně kosmické",
+   "Balady a romance",
+   "Prosté motivy"
+  ],
+  "Oba příběhy patří mezi Nerudovy krátké prózy z pražské Malé Strany.",
+  "vltava.rozhlas.cz",
+  "https://vltava.rozhlas.cz/jan-neruda-povidky-malostranske-8545868",
+  1,
+  "pub",
+  "books",
+  904,
+  "pqcz904"
+ ],
+ [
+  "Literatura",
+  "Co v Rozmarném létě Vladislava Vančury provozuje Antonín Důra?",
+  [
+   "Říční lázně",
+   "Pojízdný biograf",
+   "Hostinec",
+   "Půjčovnu kol"
+  ],
+  "Majitel lázní tráví léto ve společnosti abbého Rocha a majora Huga.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/vladislav-vancura-rozmarne-leto-8236314",
+  2,
+  "pub",
+  "books",
+  905,
+  "pqcz905"
+ ],
+ [
+  "Literatura",
+  "Na který nástroj hraje Danny Smiřický, hrdina Škvoreckého Zbabělců?",
+  [
+   "Na saxofon",
+   "Na trubku",
+   "Na kontrabas",
+   "Na klavír"
+  ],
+  "Danny, spisovatelovo literární druhé já, hraje na tenorsaxofon.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/josef-skvorecky-symbol-ceske-exilove-literatury-8585506",
+  2,
+  "pub",
+  "books",
+  906,
+  "pqcz906"
+ ],
+ [
+  "Literatura",
+  "Jak říká Rikitan ve Foglarových Hoších od Bobří řeky zkouškám, které mají chlapci plnit?",
+  [
+   "Bobříci",
+   "Orlí pera",
+   "Vlčí stopy",
+   "Liščí ocásky"
+  ],
+  "Splnit takovou zkoušku znamená ulovit bobříka.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/bobrik-7292288?print=1",
+  1,
+  "pub",
+  "books",
+  907,
+  "pqcz907"
+ ],
+ [
+  "Literatura",
+  "Čím má v Saturninovi teta Kateřina ve zvyku komentovat snad každou situaci?",
+  [
+   "Příslovím",
+   "Hádankou",
+   "Citátem z opery",
+   "Latinským názvem rostliny"
+  ],
+  "Jirotkova teta Kateřina má po ruce vždy nějaké lidové moudro.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/kviz-zvladnete-jako-teta-katerina-otestujte-se-z-prislovi-8281602",
+  1,
+  "pub",
+  "books",
+  908,
+  "pqcz908"
+ ],
+ [
+  "Literatura",
+  "Jaké příjmení nosí číšník z Hrabalova románu Obsluhoval jsem anglického krále?",
+  [
+   "Dítě",
+   "Skočdopole",
+   "Bajza",
+   "Pávek"
+  ],
+  "Životem Jana Dítěte procházejí hosté jeho podniků i velké dějiny.",
+  "vltava.rozhlas.cz",
+  "https://vltava.rozhlas.cz/menzel-toci-dalsiho-hrabala-7882251",
+  2,
+  "pub",
+  "books",
+  909,
+  "pqcz909"
+ ],
+ [
+  "Literatura",
+  "Které město se starým židovským ghettem je dějištěm Meyrinkova románu Golem?",
+  [
+   "Praha",
+   "Krakov",
+   "Vídeň",
+   "Budapešť"
+  ],
+  "Německy píšící Gustav Meyrink zasadil román do tajemných zákoutí staré Prahy.",
+  "vltava.rozhlas.cz",
+  "https://vltava.rozhlas.cz/gustav-meyrink-golem-7158311",
+  2,
+  "pub",
+  "books",
+  910,
+  "pqcz910"
+ ],
+ [
+  "Literatura",
+  "Do kterého pohoří tě zavede Kateřina Tučková v románu Žítkovské bohyně?",
+  [
+   "Do Bílých Karpat",
+   "Do Krkonoš",
+   "Do Jeseníků",
+   "Do Jizerských hor"
+  ],
+  "V kopcích Bílých Karpat si ženy předávaly léčitelské umění z generace na generaci.",
+  "zlin.rozhlas.cz",
+  "https://zlin.rozhlas.cz/zitkovske-bohyne-prilakaly-do-prihranicni-obce-davy-turistu-magicka-je-tu-podle-8533622",
+  2,
+  "pub",
+  "books",
+  911,
+  "pqcz911"
+ ],
+ [
+  "Literatura",
+  "Jak se jmenuje hastrman, jehož příběhy vypráví Josef Lada vedle příhod strašidla Mulisáka?",
+  [
+   "Brčál",
+   "Česílko",
+   "Volšoveček",
+   "Kebule"
+  ],
+  "V knize Bubáci a hastrmani mají Brčál i Mulisák na starosti malého synka.",
+  "junior.rozhlas.cz",
+  "https://junior.rozhlas.cz/bubaci-a-hastrmani-vesele-vypraveni-od-josefa-lady-9611551",
+  4,
+  "pub",
+  "books",
+  912,
+  "pqcz912"
+ ],
+ [
+  "Literatura",
+  "Kdo bydlí ve vile Vilekule?",
+  [
+   "Pipi Dlouhá punčocha",
+   "Alenka z říše divů",
+   "Heidi",
+   "Ronja, dcera loupežníka"
+  ],
+  "Pipi má ve vile dokonce i vánoční večírek se skluzavkou ze střechy.",
+  "junior.rozhlas.cz",
+  "https://junior.rozhlas.cz/prectete-si-knizku-vanocni-vecirek-pipi-dlouhe-puncochy-8060293",
+  1,
+  "pub",
+  "books",
+  913,
+  "pqcz913"
+ ],
+ [
+  "Literatura",
+  "Kolik domů tvoří vesničku v knize Děti z Bullerbynu?",
+  [
+   "Tři",
+   "Pět",
+   "Sedm",
+   "Deset"
+  ],
+  "Ve třech domech žije na začátku příběhu šest dětí.",
+  "junior.rozhlas.cz",
+  "https://junior.rozhlas.cz/deti-z-bullerbynu-bara-hrzanova-vypravi-prihody-legendarni-particky-9630568",
+  4,
+  "pub",
+  "books",
+  914,
+  "pqcz914"
+ ],
+ [
+  "Literatura",
+  "Čím se původně živí Tomáš v Kunderově románu Nesnesitelná lehkost bytí?",
+  [
+   "Je chirurg",
+   "Je novinář",
+   "Je architekt",
+   "Je učitel"
+  ],
+  "Chirurg Tomáš je jednou ze čtyř hlavních postav románu.",
+  "brno.rozhlas.cz",
+  "https://brno.rozhlas.cz/clovek-nikdy-nemuze-vedet-co-ma-chtit-kunderova-nesnesitelna-lehkost-byti-jako-7728933",
+  2,
+  "pub",
+  "books",
+  915,
+  "pqcz915"
+ ],
+ [
+  "Literatura",
+  "Kterému kmeni v dobrodružných knihách Karla Maye velí Vinnetou?",
+  [
+   "Apačům",
+   "Siouxům",
+   "Mohykánům",
+   "Komančům"
+  ],
+  "Vinnetou je náčelníkem Apačů a přítelem Old Shatterhanda.",
+  "plus.rozhlas.cz",
+  "https://plus.rozhlas.cz/indiansti-nacelnici-pribehy-statecnych-a-hrdych-muzu-kteri-v-cele-svych-kmenu-9621285/1",
+  1,
+  "pub",
+  "books",
+  916,
+  "pqcz916"
+ ],
+ [
+  "Umění",
+  "Ve které pražské pasáži je nad hlavami chodců zavěšený jezdec na mrtvém koni od Davida Černého?",
+  [
+   "V Lucerně",
+   "Ve Světozoru",
+   "V Koruně",
+   "V Černé růži"
+  ],
+  "Černého verzi jezdecké sochy najdeš v pasáži paláce Lucerna.",
+  "vltava.rozhlas.cz",
+  "https://vltava.rozhlas.cz/milos-rejchrt-docasny-kun-a-vecny-jezdec-7636032",
+  2,
+  "pub",
+  "art",
+  917,
+  "pqcz917"
+ ],
+ [
+  "Umění",
+  "Co představují obří plastiky Davida Černého šplhající po žižkovské televizní věži?",
+  [
+   "Miminka",
+   "Horolezce",
+   "Ještěrky",
+   "Mravence"
+  ],
+  "Po věži leze deset obřích laminátových batolat.",
+  "praha.rozhlas.cz",
+  "https://praha.rozhlas.cz/zizkovskou-vez-budou-opet-zdobit-obri-plastiky-lezoucich-miminek-vraci-se-po-7798645",
+  1,
+  "pub",
+  "art",
+  918,
+  "pqcz918"
+ ],
+ [
+  "Umění",
+  "Komu bys mohl při malování stropu Sixtinské kaple podávat štětce?",
+  [
+   "Michelangelovi",
+   "Leonardu da Vinci",
+   "Rembrandtovi",
+   "Donatellovi"
+  ],
+  "Michelangelo pokryl strop výjevy ze Starého zákona.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/sixtinska-kaple-unikatni-fresku-tvoril-michelangelo-pet-let-8607697",
+  1,
+  "pub",
+  "art",
+  919,
+  "pqcz919"
+ ],
+ [
+  "Umění",
+  "Na jakou událost reagoval Pablo Picasso obrazem Guernica?",
+  [
+   "Na bombardování baskického města",
+   "Na výbuch sopky",
+   "Na potopení parníku",
+   "Na zemětřesení v Lisabonu"
+  ],
+  "Černobílé plátno připomíná zkázu města po náletu v roce 1937.",
+  "radiozurnal.rozhlas.cz",
+  "https://radiozurnal.rozhlas.cz/baskicke-mesto-guernica-se-stalo-symbolem-zkazy-i-usmireni-pred-80-lety-ho-7202722",
+  2,
+  "pub",
+  "art",
+  920,
+  "pqcz920"
+ ],
+ [
+  "Umění",
+  "Kolik velkých pláten bys musel rozvěsit při výstavě celé Muchovy Slovanské epopeje?",
+  [
+   "20",
+   "8",
+   "12",
+   "36"
+  ],
+  "Mucha věnoval dějinám a mytologii Slovanů cyklus dvaceti obrazů.",
+  "brno.rozhlas.cz",
+  "https://brno.rozhlas.cz/slovanska-epopej-v-kvetnu-zamiri-na-pet-let-do-moravskeho-krumlova-8472693?player=on",
+  2,
+  "pub",
+  "art",
+  921,
+  "pqcz921"
+ ],
+ [
+  "Umění",
+  "Jak si říkala výtvarná skupina, k níž patřili Emil Filla a Bohumil Kubišta?",
+  [
+   "Osma",
+   "Devětsil",
+   "Skupina 42",
+   "Tvrdohlaví"
+  ],
+  "Filla i Kubišta vystavovali společně pod názvem Osma.",
+  "vltava.rozhlas.cz",
+  "https://vltava.rozhlas.cz/vychazi-kniha-o-umeleckem-sdruzeni-osma-ke-kteremu-patrili-i-filla-a-kubista-5071587",
+  4,
+  "pub",
+  "art",
+  922,
+  "pqcz922"
+ ],
+ [
+  "Umění",
+  "Co připomínají mohutné sloupy pražské vily sochaře Františka Bílka?",
+  [
+   "Snopy obilí",
+   "Stožáry lodí",
+   "Stonky bambusu",
+   "Krápníky"
+  ],
+  "Motiv sklizně pokračuje v půdorysu, který připomíná stopu kosy.",
+  "praha.rozhlas.cz",
+  "https://praha.rozhlas.cz/bilkova-vila-pudorys-pripomina-stopu-kosy-sklizejici-obili-7298936",
+  4,
+  "pub",
+  "art",
+  923,
+  "pqcz923"
+ ],
+ [
+  "Umění",
+  "Který básník a výtvarník tvořil vedle koláží také roláže a muchláže?",
+  [
+   "Jiří Kolář",
+   "Josef Lada",
+   "Josef Mánes",
+   "Karel Svolinský"
+  ],
+  "Kolář se vyučil truhlářem, ale proslul experimenty s obrazy i poezií.",
+  "vltava.rozhlas.cz",
+  "https://vltava.rozhlas.cz/chleb-nas-vezdejsi-poslechnete-si-rozhlasovou-kolaz-jiriho-kolare-5047257",
+  2,
+  "pub",
+  "art",
+  924,
+  "pqcz924"
+ ],
+ [
+  "Umění",
+  "Co se na Dalího obraze The Persistence of Memory ohýbá a stéká jako měkký sýr?",
+  [
+   "Hodinky",
+   "Klíče",
+   "Brýle",
+   "Mince"
+  ],
+  "Dalí sám spojoval měkké hodinky s představou camembertu.",
+  "moma.org",
+  "https://www.moma.org/momaorg/shared/flattened_pages/moma_learning/salvador-dali-the-persistence-of-memory-1931/",
+  1,
+  "pub",
+  "art",
+  925,
+  "pqcz925"
+ ],
+ [
+  "Umění",
+  "Jaký výrobek značky Campbell’s namaloval Andy Warhol v sérii 32 pláten?",
+  [
+   "Polévky v konzervě",
+   "Lahve limonády",
+   "Krabičky cereálií",
+   "Tabulky čokolády"
+  ],
+  "Na každém plátně je jedna z tehdejších 32 příchutí polévek.",
+  "moma.org",
+  "https://www.moma.org/frog/collection/works/79809",
+  1,
+  "pub",
+  "art",
+  926,
+  "pqcz926"
+ ],
+ [
+  "Umění",
+  "Které květiny daly jméno Monetově sérii obrazů jezírka v Giverny?",
+  [
+   "Lekníny",
+   "Růže",
+   "Blatouchy",
+   "Kosatce"
+  ],
+  "Monet si u svého domu vytvořil zahradu s jezírkem proslaveným sérií Lekníny.",
+  "moma.org",
+  "https://www.moma.org/collection/works/80220?sov_referrer=theme&theme_id=5110",
+  1,
+  "pub",
+  "art",
+  927,
+  "pqcz927"
+ ],
+ [
+  "Umění",
+  "Co má Vermeerova Dívka s perlou na hlavě?",
+  [
+   "Turban",
+   "Slaměný klobouk",
+   "Čelenku z květin",
+   "Krajkový čepec"
+  ],
+  "Turban na portrétu je uvázaný ze dvou kusů látky.",
+  "mauritshuis.nl",
+  "https://www.mauritshuis.nl/en/our-collection/artworks/670-girl-with-a-pearl-earring",
+  2,
+  "pub",
+  "art",
+  928,
+  "pqcz928"
+ ],
+ [
+  "Umění",
+  "Kdo ve spolupráci s paleontologem Josefem Augustou oživoval na obrazech pravěké dinosaury?",
+  [
+   "Zdeněk Burian",
+   "Josef Čapek",
+   "Jiří Trnka",
+   "Cyril Bouda"
+  ],
+  "Buriana proslavily realistické malby pravěkých zvířat.",
+  "ostrava.rozhlas.cz",
+  "https://ostrava.rozhlas.cz/malir-praveku-a-ilustrator-verneovek-zdenek-burian-se-dnes-dozil-120-let-9410513",
+  1,
+  "pub",
+  "art",
+  929,
+  "pqcz929"
+ ],
+ [
+  "Umění",
+  "Kdo nakreslil komiks Muriel a andělé?",
+  [
+   "Kája Saudek",
+   "Jan Saudek",
+   "Jan Fischer",
+   "Jaroslav Němeček"
+  ],
+  "Komiks Káji Saudka vyšel až v devadesátých letech.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/uzasne-zivoty-kaja-saudek-podle-stepana-marese-9469441",
+  1,
+  "pub",
+  "art",
+  930,
+  "pqcz930"
+ ],
+ [
+  "Umění",
+  "Kde se v zámecké zahradě při divadelním představení otáčí celé hlediště?",
+  [
+   "V Českém Krumlově",
+   "V Lednici",
+   "V Kroměříži",
+   "V Opočně"
+  ],
+  "Krumlovská točna umožňuje divákům sledovat děj v různých částech barokní zahrady.",
+  "budejovice.rozhlas.cz",
+  "https://budejovice.rozhlas.cz/nove-otacive-hlediste-mohlo-stat-mimo-zameckou-zahradu-v-ceskem-krumlove-8933124",
+  1,
+  "pub",
+  "art",
+  931,
+  "pqcz931"
+ ],
+ [
+  "Česká příroda",
+  "Proč se Milešovce v němčině říká Donnersberg neboli Hromová hora?",
+  [
+   "Kvůli častým bouřkám",
+   "Kvůli odstřelům v lomu",
+   "Kvůli hukotu vodopádu",
+   "Kvůli dunění vlaků v tunelu"
+  ],
+  "Na vrcholu proslulém bouřkami stojí horská meteorologická observatoř.",
+  "plus.rozhlas.cz",
+  "https://plus.rozhlas.cz/milesovka-hora-ktera-pritahuje-bourky-a-kde-nejvic-fouka-6522774?print=1",
+  2,
+  "pub",
+  "nature",
+  932,
+  "pqcz932"
+ ],
+ [
+  "Česká příroda",
+  "Na Rejvízu v Jeseníkách vede chodník rašeliništěm. K jakému jezírku tě dovede?",
+  [
+   "K Velkému mechovému",
+   "K Plešnému",
+   "K Prášilskému",
+   "K Čertovu"
+  ],
+  "Velké mechové jezírko je součástí rejvízského vrchoviště.",
+  "olomouc.rozhlas.cz",
+  "https://olomouc.rozhlas.cz/velke-mechove-jezirko-na-rejvizu-9490096",
+  2,
+  "pub",
+  "nature",
+  933,
+  "pqcz933"
+ ],
+ [
+  "Česká příroda",
+  "Kam se vydáš za koupáním v severočeském Kamencovém jezeře?",
+  [
+   "Do Chomutova",
+   "Do Liberce",
+   "Do Děčína",
+   "Do České Lípy"
+  ],
+  "V chomutovském jezeře omezuje růst řas kamenec rozpuštěný ve vodě.",
+  "hradec.rozhlas.cz",
+  "https://hradec.rozhlas.cz/kamencove-jezero-u-chomutova-je-jedine-na-svete-obsah-kamence-ve-vode-je-velmi-9487603",
+  1,
+  "pub",
+  "nature",
+  934,
+  "pqcz934"
+ ],
+ [
+  "Česká příroda",
+  "Ze kterého náměstí to máš vzdušnou čarou nejblíž do Prachovských skal?",
+  [
+   "Z jičínského",
+   "Z hradeckého",
+   "Z libereckého",
+   "Z mladoboleslavského"
+  ],
+  "Skalní město leží pár kilometrů severozápadně od Jičína.",
+  "temata.rozhlas.cz",
+  "https://temata.rozhlas.cz/prachovske-skaly-7857489",
+  1,
+  "pub",
+  "nature",
+  935,
+  "pqcz935"
+ ],
+ [
+  "Česká příroda",
+  "Z hory Klepáč voda odtéká do tří moří. Které k nim NEPATŘÍ?",
+  [
+   "Jaderské",
+   "Baltské",
+   "Černé",
+   "Severní"
+  ],
+  "V masivu Králického Sněžníku se stýkají rozvodí Baltského, Černého a Severního moře.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/hora-tri-mori-a-hlucnych-kamenu-ma-nazev-klepac-a-je-geografickym-unikatem-9623696",
+  4,
+  "pub",
+  "nature",
+  936,
+  "pqcz936"
+ ],
+ [
+  "Česká příroda",
+  "V jaký strom se podle pověsti proměnila poutnická hůl zaražená do země na Pernštejně?",
+  [
+   "V tis",
+   "V dub",
+   "V lípu",
+   "V buk"
+  ],
+  "Hůl se prý zazelenala a vyrostl z ní tis, který stojí v areálu hradu.",
+  "plzen.rozhlas.cz",
+  "https://plzen.rozhlas.cz/velkolepy-pernstejn-dokazal-odolat-i-oblehani-svedskych-vojsk-k-jeho-vystavbe-se-9379265",
+  4,
+  "pub",
+  "nature",
+  937,
+  "pqcz937"
+ ],
+ [
+  "Česká příroda",
+  "Z Karlovy Studánky stoupáš kolem vodopádů směrem k Pradědu. Podél které říčky jdeš?",
+  [
+   "Bílé Opavy",
+   "Divoké Orlice",
+   "Černé Nisy",
+   "Teplé Vltavy"
+  ],
+  "Bílá Opava cestou ke Karlově Studánce překonává řadu skalních stupňů.",
+  "vary.rozhlas.cz",
+  "https://vary.rozhlas.cz/vodopady-bile-opavy-patri-k-nejkrasnejsim-mistum-v-jesenikach-voda-je-tu-divoka-9311003",
+  2,
+  "pub",
+  "nature",
+  938,
+  "pqcz938"
+ ],
+ [
+  "Česká příroda",
+  "Který strom se srdčitými listy je českým národním symbolem?",
+  [
+   "Lípa",
+   "Dub",
+   "Javor",
+   "Habr"
+  ],
+  "Jako národní strom se tradičně vysazuje lípa srdčitá.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/lipa-byla-vyhlasena-ceskym-narodnim-stromem-na-vseslovanskem-sjezdu-v-praze-roku-9083678",
+  1,
+  "pub",
+  "nature",
+  939,
+  "pqcz939"
+ ],
+ [
+  "Česká příroda",
+  "Z lesklých kaštanů z parku vyrábíš zvířátka. Jak se stromu zvanému koňský kaštan říká odborně?",
+  [
+   "Jírovec maďal",
+   "Kaštanovník setý",
+   "Ořešák černý",
+   "Platan javorolistý"
+  ],
+  "Jírovec maďal si podle jména snadno spleteš s kaštanovníkem, který dává jedlé kaštany.",
+  "olomouc.rozhlas.cz",
+  "https://olomouc.rozhlas.cz/neni-kastan-jako-kastan-8337975",
+  1,
+  "pub",
+  "nature",
+  940,
+  "pqcz940"
+ ],
+ [
+  "Česká příroda",
+  "Jaký vztah má jmelí ke stromu, na kterém roste?",
+  [
+   "Odebírá mu vodu a živiny",
+   "Dodává mu cukry",
+   "Jen využívá větev jako oporu",
+   "Má s ním společné květy"
+  ],
+  "Jmelí je poloparazit. Zvládá fotosyntézu, ale vodu a minerální látky získává od hostitele.",
+  "pardubice.rozhlas.cz",
+  "https://pardubice.rozhlas.cz/jmeli-nezbytny-symbol-vanoc-poloparazit-i-droga-6032363?print=1",
+  2,
+  "pub",
+  "nature",
+  941,
+  "pqcz941"
+ ],
+ [
+  "Česká příroda",
+  "Proč syslům obecným v české krajině vyhovují sportovní letiště?",
+  [
+   "Kvůli pravidelně sečené nízké trávě",
+   "Kvůli teplu z motorů",
+   "Kvůli hluku, který plaší lišky",
+   "Kvůli vodě v odvodňovacích příkopech"
+  ],
+  "Sysel potřebuje nízký porost, jaký si letiště udržují po celou sezonu.",
+  "portal.nature.cz",
+  "https://portal.nature.cz/w/druh-34421",
+  2,
+  "pub",
+  "nature",
+  942,
+  "pqcz942"
+ ],
+ [
+  "Česká příroda",
+  "Která naše sova má výrazná péřová ouška a velikostí předčí všechny ostatní české sovy?",
+  [
+   "Výr velký",
+   "Kalous ušatý",
+   "Puštík obecný",
+   "Sova pálená"
+  ],
+  "U výra tvoří nápadná ouška chomáčky peří.",
+  "portal.nature.cz",
+  "https://portal.nature.cz/w/druh-1046",
+  1,
+  "pub",
+  "nature",
+  943,
+  "pqcz943"
+ ],
+ [
+  "Česká příroda",
+  "Jakou barvou na jaře rozzáří stepní svahy kvetoucí hlaváček jarní?",
+  [
+   "Žlutou",
+   "Modrou",
+   "Bílou",
+   "Fialovou"
+  ],
+  "Hlaváček vykvétá ve žlutých trsech ještě před vyrašením listů.",
+  "portal.nature.cz",
+  "https://portal.nature.cz/w/druh-35111",
+  2,
+  "pub",
+  "nature",
+  944,
+  "pqcz944"
+ ],
+ [
+  "Česká příroda",
+  "Která česká chráněná krajinná oblast se celá vejde do pouhých 41 km²?",
+  [
+   "Blaník",
+   "Beskydy",
+   "Český ráj",
+   "Třeboňsko"
+  ],
+  "Blaník je rozlohou nejmenší česká CHKO.",
+  "lifeforinsects.nature.cz",
+  "https://lifeforinsects.nature.cz/web/chko-blanik/charakteristika-oblasti",
+  2,
+  "pub",
+  "nature",
+  945,
+  "pqcz945"
+ ],
+ [
+  "Česká příroda",
+  "Čí pomoc potřebují semínka českých orchidejí, třeba vstavače mužského, aby v přírodě vyklíčila?",
+  [
+   "Hub",
+   "Mravenců",
+   "Žížal",
+   "Mechů"
+  ],
+  "Soužití rostlin s houbami se říká mykorhiza.",
+  "portal.nature.cz",
+  "https://portal.nature.cz/w/druh-38457",
+  2,
+  "pub",
+  "nature",
+  946,
+  "pqcz946"
+ ],
+ [
+  "Česká příroda",
+  "Na krmítku přistála malá sýkora s azurovou čepičkou, modrými křídly a ocasem. Která to je?",
+  [
+   "Modřinka",
+   "Koňadra",
+   "Parukářka",
+   "Uhelníček"
+  ],
+  "Modřinku prozradí především jasně modré temeno hlavy.",
+  "temata.rozhlas.cz",
+  "https://temata.rozhlas.cz/sykora-modrinka-7970815",
+  1,
+  "pub",
+  "nature",
+  947,
+  "pqcz947"
+ ],
+ [
+  "Česká příroda",
+  "Po dešti zahlédneš v lese černého obojživelníka se žlutými skvrnami a ocasem. Kdo to je?",
+  [
+   "Mlok skvrnitý",
+   "Čolek obecný",
+   "Kuňka žlutobřichá",
+   "Ropucha obecná"
+  ],
+  "Žluté skvrny na černém těle jsou typickým znakem mloka skvrnitého.",
+  "budejovice.rozhlas.cz",
+  "https://budejovice.rozhlas.cz/mloci-jsou-kanibalove-kteri-si-klidne-zpestri-jidelnicek-svymi-sourozenci-8126080",
+  1,
+  "pub",
+  "nature",
+  948,
+  "pqcz948"
+ ],
+ [
+  "Česká příroda",
+  "Nasedáš do kánoe na Zvíkovci a míříš přes Křivoklátsko do Hlásné Třebaně. Kterou řeku sjíždíš?",
+  [
+   "Berounku",
+   "Sázavu",
+   "Otavu",
+   "Ohři"
+  ],
+  "Podél Berounky mezi Zvíkovcem a Hlásnou Třebaní vede vodácká naučná stezka.",
+  "krivoklatsko.nature.cz",
+  "https://krivoklatsko.nature.cz/-/vodacka-naucna-stezka-berounka?redirect=%2Fhomepage",
+  1,
+  "pub",
+  "nature",
+  949,
+  "pqcz949"
+ ],
+ [
+  "Živý svět",
+  "Který pták při lovu nabírá ryby do pružného vaku jako do podběráku?",
+  [
+   "Pelikán",
+   "Kormorán",
+   "Volavka",
+   "Racek"
+  ],
+  "Pelikán nabere ryby i s vodou do vaku pod zobákem a přebytečnou vodu vytlačí.",
+  "zoopraha.cz",
+  "https://www.zoopraha.cz/ptaci-mokrady/zajimavosti-o-ptacich-mokradech/16219-kazdy-lovi-jinak",
+  1,
+  "pub",
+  "life",
+  950,
+  "pqcz950"
+ ],
+ [
+  "Živý svět",
+  "U kterého z těchto jelenovitých zvířat nosí parohy běžně i samice?",
+  [
+   "U soba",
+   "U losa",
+   "U daňka",
+   "U srnce"
+  ],
+  "Sobí samice mívají parohy slabší než samci.",
+  "zoopraha.cz",
+  "https://www.zoopraha.cz/zvirata-a-expozice/lexikon-zvirat/185-aktohl%C3%A1vek%3C/a%3E%3C/p%3E%3Cp%3E%3Ca%20href%3D?d=278-sob&start=",
+  2,
+  "pub",
+  "life",
+  951,
+  "pqcz951"
+ ],
+ [
+  "Živý svět",
+  "Nohy má okapi pruhované skoro jako zebra. Kdo je ale jejím nejbližším žijícím příbuzným?",
+  [
+   "Žirafa",
+   "Zebra",
+   "Tapír",
+   "Antilopa losí"
+  ],
+  "Okapi a žirafa jsou jediní žijící zástupci čeledi žirafovitých.",
+  "animals.sandiegozoo.org",
+  "https://animals.sandiegozoo.org/animals/okapi",
+  2,
+  "pub",
+  "life",
+  952,
+  "pqcz952"
+ ],
+ [
+  "Živý svět",
+  "Čím je zvláštní dlouhý zobák novozélandského ptáka kivi?",
+  [
+   "Má nozdry až u špičky",
+   "Rostou na něm zuby",
+   "Při lovu svítí",
+   "Je na konci rozvětvený"
+  ],
+  "Kivi má výborný čich a při hledání potravy mu pomáhají nozdry na konci zobáku.",
+  "animals.sandiegozoo.org",
+  "https://animals.sandiegozoo.org/animals/kiwi",
+  4,
+  "pub",
+  "life",
+  953,
+  "pqcz953"
+ ],
+ [
+  "Živý svět",
+  "Jak může chameleon zároveň hlídat dění před sebou i za sebou?",
+  [
+   "Každým okem se může dívat jinam",
+   "Má druhý pár očí na zátylku",
+   "Vidí skrz víčka",
+   "Využívá ocas jako zrcadlo"
+  ],
+  "Chameleon natáčí každé oko nezávisle na druhém.",
+  "animals.sandiegozoo.org",
+  "https://animals.sandiegozoo.org/animals/chameleon?qt-animals_page_content_tabs=3",
+  1,
+  "pub",
+  "life",
+  954,
+  "pqcz954"
+ ],
+ [
+  "Živý svět",
+  "Co pomáhá irbisovi při balancování na skalách a může být skoro stejně dlouhé jako celé jeho tělo?",
+  [
+   "Ocas",
+   "Vousky",
+   "Přední tlapy",
+   "Ušní štětičky"
+  ],
+  "Levhartu sněžnému slouží mohutný ocas jako protiváha.",
+  "animals.sandiegozoo.org",
+  "https://animals.sandiegozoo.org/animals/snow-leopard",
+  2,
+  "pub",
+  "life",
+  955,
+  "pqcz955"
+ ],
+ [
+  "Živý svět",
+  "Kde v těle najdeš nejtvrdší materiál, který si člověk sám vytváří?",
+  [
+   "Na povrchu zubů",
+   "Na nehtech",
+   "V lebce",
+   "V páteři"
+  ],
+  "Zubní sklovina je tvrdší než kost a chrání vnitřní vrstvy zubu.",
+  "my.clevelandclinic.org",
+  "https://my.clevelandclinic.org/health/body/24798-tooth-enamel",
+  1,
+  "pub",
+  "life",
+  956,
+  "pqcz956"
+ ],
+ [
+  "Živý svět",
+  "Kožní lékař mluví o epidermis. Kterou část kůže má na mysli?",
+  [
+   "Pokožku",
+   "Škáru",
+   "Podkožní tuk",
+   "Potní žlázu"
+  ],
+  "Epidermis neboli pokožka tvoří vnější ochrannou vrstvu kůže.",
+  "my.clevelandclinic.org",
+  "https://my.clevelandclinic.org/health/body/21901-epidermis",
+  2,
+  "pub",
+  "life",
+  957,
+  "pqcz957"
+ ],
+ [
+  "Živý svět",
+  "Která kost v lidském těle má délkový rekord?",
+  [
+   "Stehenní",
+   "Holenní",
+   "Pažní",
+   "Lýtková"
+  ],
+  "Stehenní kost spojuje kyčel a koleno.",
+  "my.clevelandclinic.org",
+  "https://my.clevelandclinic.org/health/body/25176-bones",
+  1,
+  "pub",
+  "life",
+  958,
+  "pqcz958"
+ ],
+ [
+  "Živý svět",
+  "Zhluboka se nadechneš. Co v tu chvíli udělá bránice?",
+  [
+   "Stáhne se a klesne",
+   "Uvolní se a stoupne",
+   "Stáhne se a stoupne",
+   "Uvolní se a klesne"
+  ],
+  "Bránice se zploští a posune dolů, takže se v hrudníku zvětší prostor pro plíce.",
+  "my.clevelandclinic.org",
+  "https://my.clevelandclinic.org/health/body/21578-diaphragm",
+  2,
+  "pub",
+  "life",
+  959,
+  "pqcz959"
+ ],
+ [
+  "Živý svět",
+  "Při žvýkání rohlíku se do práce pustí amyláza ve slinách. Co začíná štěpit?",
+  [
+   "Škrob",
+   "Tuk",
+   "Bílkoviny",
+   "Vlákninu"
+  ],
+  "Amyláza rozkládá škrob na menší sacharidy ještě v ústech.",
+  "my.clevelandclinic.org",
+  "https://my.clevelandclinic.org/health/body/saliva",
+  2,
+  "pub",
+  "life",
+  960,
+  "pqcz960"
+ ],
+ [
+  "Živý svět",
+  "Kde v těle dozrávají T-lymfocyty, důležití obránci proti infekcím?",
+  [
+   "V brzlíku",
+   "V krčních mandlích",
+   "Ve štítné žláze",
+   "V podvěsku mozkovém"
+  ],
+  "Brzlík leží za hrudní kostí. Podle latinského názvu thymus dostaly T-lymfocyty písmeno T.",
+  "my.clevelandclinic.org",
+  "https://my.clevelandclinic.org/health/body/23016-thymus",
+  4,
+  "pub",
+  "life",
+  961,
+  "pqcz961"
+ ],
+ [
+  "Živý svět",
+  "Která kočkovitá šelma by ve sprintu na rovině předběhla všechny ostatní suchozemské savce?",
+  [
+   "Gepard",
+   "Levhart",
+   "Jaguár",
+   "Puma"
+  ],
+  "Gepard dosahuje rekordní rychlosti v krátkých sprintech.",
+  "animals.sandiegozoo.org",
+  "https://animals.sandiegozoo.org/animals/cheetah",
+  1,
+  "pub",
+  "life",
+  962,
+  "pqcz962"
+ ],
+ [
+  "Živý svět",
+  "Kdo u mořských koníků nosí vyvíjející se mláďata a přivádí je na svět?",
+  [
+   "Sameček",
+   "Samička",
+   "Střídavě oba rodiče",
+   "Jiný druh ryby"
+  ],
+  "Samička předá vajíčka samečkovi, který je donosí ve zvláštním vaku.",
+  "oceanservice.noaa.gov",
+  "https://oceanservice.noaa.gov/facts/seahorse.html",
+  1,
+  "pub",
+  "life",
+  963,
+  "pqcz963"
+ ],
+ [
+  "Živý svět",
+  "Co je ve skutečnosti spirálovitý „roh“ narvala?",
+  [
+   "Prodloužený zub",
+   "Kostěný výběžek lebky",
+   "Svazek chlupů",
+   "Přeměněná ploutev"
+  ],
+  "Dlouhý kel obvykle vyrůstá samcům z levé strany horní čelisti.",
+  "oceanexplorer.noaa.gov",
+  "https://oceanexplorer.noaa.gov/ocean-fact/narwhal/",
+  2,
+  "pub",
+  "life",
+  964,
+  "pqcz964"
+ ],
+ [
+  "Živý svět",
+  "V lidském krevním barvivu je železo. Který kov má v modré krvi podobnou úlohu u chobotnice?",
+  [
+   "Měď",
+   "Zinek",
+   "Hořčík",
+   "Stříbro"
+  ],
+  "Chobotnicím přenáší kyslík hemocyanin, bílkovina obsahující měď.",
+  "smithsonianmag.com",
+  "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/",
+  2,
+  "pub",
+  "life",
+  965,
+  "pqcz965"
+ ],
+ [
+  "Živý svět",
+  "Delfín se vynoří, aby se nadechl. Kde má dýchací otvor?",
+  [
+   "Na temeni hlavy",
+   "Na konci čenichu",
+   "Pod dolní čelistí",
+   "Za hřbetní ploutví"
+  ],
+  "Díky otvoru na temeni stačí delfínovi vystrčit nad hladinu jen malou část hlavy.",
+  "oceantoday.noaa.gov",
+  "https://oceantoday.noaa.gov/dolphinanatomy/",
+  1,
+  "pub",
+  "life",
+  966,
+  "pqcz966"
+ ],
+ [
+  "Živý svět",
+  "Na fotce je ploutvonožec s malými vnějšími ušními boltci. Je to lachtan, nebo tuleň?",
+  [
+   "Lachtan",
+   "Tuleň",
+   "Oba mají stejné boltce",
+   "Boltce mají jen mláďata obou"
+  ],
+  "Lachtan má viditelné ušní boltce, zatímco tuleň má jen ušní otvory.",
+  "oceanservice.noaa.gov",
+  "https://oceanservice.noaa.gov/facts/seal-sealion.html",
+  1,
+  "pub",
+  "life",
+  967,
+  "pqcz967"
+ ],
+ [
+  "Země a vesmír",
+  "Pod jakým označením letěli k Měsíci Neil Armstrong, Buzz Aldrin a Michael Collins?",
+  [
+   "Apollo 11",
+   "Apollo 8",
+   "Apollo 13",
+   "Apollo 17"
+  ],
+  "Při letu Apolla 11 v červenci 1969 poprvé stanuli lidé na Měsíci.",
+  "nasa.gov",
+  "https://www.nasa.gov/mission/apollo-11/",
+  1,
+  "pub",
+  "earth",
+  968,
+  "pqcz968"
+ ],
+ [
+  "Země a vesmír",
+  "Jak se jmenovala kosmická loď, ve které Jurij Gagarin obletěl Zemi?",
+  [
+   "Vostok 1",
+   "Sojuz 1",
+   "Sputnik 1",
+   "Voschod 1"
+  ],
+  "Vostok 1 při prvním letu člověka do vesmíru v dubnu 1961 obkroužil Zemi jednou.",
+  "nasa.gov",
+  "https://www.nasa.gov/image-article/april-1961-first-human-entered-space/",
+  2,
+  "pub",
+  "earth",
+  969,
+  "pqcz969"
+ ],
+ [
+  "Země a vesmír",
+  "Kolik východů Slunce může posádka Mezinárodní vesmírné stanice zažít za 24 hodin?",
+  [
+   "Asi 16",
+   "Jeden",
+   "Asi 6",
+   "Asi 48"
+  ],
+  "Stanice obletí Zemi zhruba jednou za hodinu a půl.",
+  "nasa.gov",
+  "https://www.nasa.gov/missions/station/spot-the-station-frequently-asked-questions/",
+  4,
+  "pub",
+  "earth",
+  970,
+  "pqcz970"
+ ],
+ [
+  "Země a vesmír",
+  "Co bychom viděli v Saturnových prstencích, kdybychom se k nim přiblížili?",
+  [
+   "Spoustu úlomků ledu a hornin",
+   "Souvislé ledové obruče",
+   "Pásy barevných plynů",
+   "Proudy žhavé lávy"
+  ],
+  "Z dálky vypadají prstence celistvě, ale tvoří je miliardy částic.",
+  "science.nasa.gov",
+  "https://science.nasa.gov/saturn/facts/",
+  1,
+  "pub",
+  "earth",
+  971,
+  "pqcz971"
+ ],
+ [
+  "Země a vesmír",
+  "Když astronom mluví o světelných letech, jakou veličinu popisuje?",
+  [
+   "Vzdálenost",
+   "Rychlost",
+   "Čas",
+   "Jasnost"
+  ],
+  "Světelný rok je vzdálenost, kterou světlo ve vakuu urazí za rok.",
+  "science.nasa.gov",
+  "https://science.nasa.gov/exoplanets/what-is-a-light-year/",
+  1,
+  "pub",
+  "earth",
+  972,
+  "pqcz972"
+ ],
+ [
+  "Země a vesmír",
+  "Kterému tvaru se při pohledu shora nejvíc podobá naše Galaxie, Mléčná dráha?",
+  [
+   "Spirále s příčkou",
+   "Dokonalému kruhu bez ramen",
+   "Elipse bez ramen",
+   "Nepravidelnému oblaku"
+  ],
+  "Spirální ramena Mléčné dráhy vybíhají z konců příčky tvořené hvězdami.",
+  "science.nasa.gov",
+  "https://science.nasa.gov/resource/the-milky-way-galaxy/",
+  2,
+  "pub",
+  "earth",
+  973,
+  "pqcz973"
+ ],
+ [
+  "Země a vesmír",
+  "Velký vůz ti pomůže najít Polárku. Do kterého souhvězdí ale Polárka sama patří?",
+  [
+   "Malý medvěd",
+   "Velká medvědice",
+   "Kasiopeja",
+   "Drak"
+  ],
+  "Polárka tvoří konec oje Malého vozu, který je součástí Malého medvěda.",
+  "science.nasa.gov",
+  "https://science.nasa.gov/skywatching/faq/",
+  2,
+  "pub",
+  "earth",
+  974,
+  "pqcz974"
+ ],
+ [
+  "Země a vesmír",
+  "Proč mohou otisky bot astronautů na Měsíci vydržet tak dlouho?",
+  [
+   "Nesmyje je déšť ani nerozfouká vítr",
+   "Prach po došlápnutí ztvrdne na kámen",
+   "Povrch pokrývá vrstva ledu",
+   "Na Měsíci nepůsobí gravitace"
+  ],
+  "Měsíci chybí hustá atmosféra, v níž by vznikal vítr a srážky jako na Zemi.",
+  "science.nasa.gov",
+  "https://science.nasa.gov/solar-system/moon/10-cool-things-nasas-lunar-reconnaissance-orbiter-is-teaching-us-about-the-moon/",
+  1,
+  "pub",
+  "earth",
+  975,
+  "pqcz975"
+ ],
+ [
+  "Země a vesmír",
+  "Co se obvykle stane s tělesnou výškou astronauta při pobytu na oběžné dráze?",
+  [
+   "Dočasně se zvětší",
+   "Dočasně se zmenší",
+   "Zůstane přesně stejná",
+   "Natrvalo se zmenší"
+  ],
+  "V mikrogravitaci není páteř zatížená jako na Zemi a může se trochu prodloužit.",
+  "nasa.gov",
+  "https://www.nasa.gov/space-science-and-astrobiology-at-ames/interesting-fact-of-the-month-current/interesting-fact-of-the-month-2021/",
+  4,
+  "pub",
+  "earth",
+  976,
+  "pqcz976"
+ ],
+ [
+  "Země a vesmír",
+  "Do kterého příkopu by ses musel ponořit, abys dosáhl nejhlubšího známého místa světového oceánu?",
+  [
+   "Mariánského",
+   "Jávského",
+   "Portorického",
+   "Peruánsko-chilského"
+  ],
+  "Nejhlubší místo v Mariánském příkopu nese jméno Challenger Deep.",
+  "oceanservice.noaa.gov",
+  "https://oceanservice.noaa.gov/facts/oceandepth.html",
+  1,
+  "pub",
+  "earth",
+  977,
+  "pqcz977"
+ ],
+ [
+  "Země a vesmír",
+  "Odkud řeky získávají velkou část rozpuštěných minerálů, které přinášejí do oceánu?",
+  [
+   "Ze zvětrávajících hornin",
+   "Z pylu stromů",
+   "Z rozkladu rybích šupin",
+   "Z vodních řas"
+  ],
+  "Voda při cestě krajinou rozpouští minerály z hornin a odnáší je až do moře.",
+  "oceanservice.noaa.gov",
+  "https://oceanservice.noaa.gov/facts/riversnotsalty.html",
+  2,
+  "pub",
+  "earth",
+  978,
+  "pqcz978"
+ ],
+ [
+  "Země a vesmír",
+  "Kde uvnitř mohutného hurikánu panuje relativní klid?",
+  [
+   "V oku",
+   "Ve stěně oka",
+   "V pásu bouřkových mraků",
+   "V nejsilnějším dešťovém pásu"
+  ],
+  "V oku klesá vzduch a vítr bývá slabý.",
+  "noaa.gov",
+  "https://www.noaa.gov/jetstream/tropical/tropical-cyclone-introduction/tropical-cyclone-structure",
+  1,
+  "pub",
+  "earth",
+  979,
+  "pqcz979"
+ ],
+ [
+  "Země a vesmír",
+  "Kolik hlavních ramen nakreslíš typické hvězdicovité sněhové vločce?",
+  [
+   "Šest",
+   "Čtyři",
+   "Pět",
+   "Osm"
+  ],
+  "Šestice ramen souvisí s uspořádáním molekul vody v ledovém krystalu.",
+  "noaa.gov",
+  "https://www.noaa.gov/stories/how-do-snowflakes-form-science-behind-snow",
+  1,
+  "pub",
+  "earth",
+  980,
+  "pqcz980"
+ ],
+ [
+  "Země a vesmír",
+  "Co vynáší rostoucí kroupy vzhůru, než dopadnou třeba na střechu auta?",
+  [
+   "Vzestupné proudy v bouřkovém oblaku",
+   "Teplo rozpálené silnice",
+   "Odraz od země",
+   "Přitažlivost Měsíce"
+  ],
+  "Kroupy rostou ve vzestupných proudech uvnitř bouřkového oblaku.",
+  "nssl.noaa.gov",
+  "https://www.nssl.noaa.gov/education/svrwx101/hail/",
+  1,
+  "pub",
+  "earth",
+  981,
+  "pqcz981"
+ ],
+ [
+  "Země a vesmír",
+  "Jak se jmenoval superkontinent, který se začal rozpadat zhruba před 200 miliony let?",
+  [
+   "Pangea",
+   "Gondwana",
+   "Laurasie",
+   "Rodinie"
+  ],
+  "Rozpadem Pangey postupně vznikalo dnešní rozložení kontinentů.",
+  "pubs.usgs.gov",
+  "https://pubs.usgs.gov/gip/dynamic/historical.html",
+  2,
+  "pub",
+  "earth",
+  982,
+  "pqcz982"
+ ],
+ [
+  "Země a vesmír",
+  "V jeskyni ti průvodce ukáže stalagmit. Odkud takový krápník roste?",
+  [
+   "Ze dna vzhůru",
+   "Ze stropu dolů",
+   "Z hladiny jezírka",
+   "Z boku kořene stromu"
+  ],
+  "Stalagmit roste z minerálů usazených z dopadajících kapek. Ze stropu visí stalaktit.",
+  "nps.gov",
+  "https://www.nps.gov/maca/learn/nature/stalactites-stalagmites-and-cave-formations.htm",
+  1,
+  "pub",
+  "earth",
+  983,
+  "pqcz983"
+ ],
+ [
+  "Země a vesmír",
+  "Ve kterém oceánu se při jevu El Niño otepluje povrchová voda poblíž rovníku?",
+  [
+   "V Tichém",
+   "V Atlantském",
+   "V Indickém",
+   "V Severním ledovém"
+  ],
+  "El Niño souvisí s oteplením vody ve střední a východní části rovníkového Pacifiku.",
+  "pmel.noaa.gov",
+  "https://www.pmel.noaa.gov/elnino/what-is-el-nino/",
+  2,
+  "pub",
+  "earth",
+  984,
+  "pqcz984"
+ ],
+ [
+  "Věda a technika",
+  "Co za běžného chodu zapálí palivo ve válci klasického dieselového motoru?",
+  [
+   "Vzduch zahřátý prudkým stlačením",
+   "Jiskra ze zapalovací svíčky",
+   "Plamen z vedlejšího válce",
+   "Žhavé výfukové potrubí"
+  ],
+  "U vznětového motoru se nafta vstříkne do horkého stlačeného vzduchu a sama se vznítí.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/diesel-7548356",
+  1,
+  "pub",
+  "science",
+  985,
+  "pqcz985"
+ ],
+ [
+  "Věda a technika",
+  "Jméno značky žárovek Osram vzniklo spojením částí názvů dvou kovů. Kterých?",
+  [
+   "Osmia a wolframu",
+   "Osmia a uranu",
+   "Olova a wolframu",
+   "Olova a uranu"
+  ],
+  "Osmium i wolfram našly využití při výrobě žhavicích vláken do žárovek.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/led-zarovky-jsou-nasi-budoucnosti-7537600",
+  4,
+  "pub",
+  "science",
+  986,
+  "pqcz986"
+ ],
+ [
+  "Věda a technika",
+  "Božkův vůz ve Stromovce v roce 1815 vypadal jako kočár, ale obešel se bez koní. Co ho pohánělo?",
+  [
+   "Parní stroj",
+   "Elektromotor",
+   "Benzinový motor",
+   "Pružina z hodin"
+  ],
+  "Josef Božek předvedl svůj parovůz v pražské Královské oboře, dnešní Stromovce.",
+  "praha.rozhlas.cz",
+  "https://praha.rozhlas.cz/predstaveni-prvni-parolodi-v-praze-pred-200-lety-skoncilo-fiaskem-7302053",
+  1,
+  "pub",
+  "science",
+  987,
+  "pqcz987"
+ ],
+ [
+  "Věda a technika",
+  "Jak se jmenoval kopřivnický automobil z konce 19. století, kterému se říkalo kočár bez koní?",
+  [
+   "Präsident",
+   "Diplomat",
+   "Rapid",
+   "Favorit"
+  ],
+  "Präsident ještě připomínal kočár, koňské spřežení už ale nahradil spalovací motor.",
+  "regiony.rozhlas.cz",
+  "https://regiony.rozhlas.cz/kocar-bez-koni-zpusobil-na-sklonku-19-stoleti-senzaci-na-cestach-rakousko-7432406?print=1",
+  2,
+  "pub",
+  "science",
+  988,
+  "pqcz988"
+ ],
+ [
+  "Věda a technika",
+  "Ve kterém oboru se proslavil Karel Klíč svou technikou reprodukce obrázků?",
+  [
+   "V polygrafii",
+   "V hodinářství",
+   "Ve sklářství",
+   "V letectví"
+  ],
+  "Klíč se proslavil vynálezem hlubotisku.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/881-schuzka-malir-milionu-obrazku-7941363",
+  2,
+  "pub",
+  "science",
+  989,
+  "pqcz989"
+ ],
+ [
+  "Věda a technika",
+  "Co ze spíže pomůže podobně jako ocet rozpustit vodní kámen v rychlovarné konvici?",
+  [
+   "Kyselina citronová",
+   "Moučkový cukr",
+   "Kuchyňská sůl",
+   "Bramborový škrob"
+  ],
+  "Na usazeniny v konvici působí kyseliny, třeba octová nebo citronová.",
+  "brno.rozhlas.cz",
+  "https://brno.rozhlas.cz/s-vodnim-kamenem-v-konvici-zatocite-nejen-s-octem-pomuze-i-kyselina-citronova-9005016",
+  1,
+  "pub",
+  "science",
+  990,
+  "pqcz990"
+ ],
+ [
+  "Věda a technika",
+  "Který minerál zanechává při psaní obyčejnou tužkou na papíře šedou stopu?",
+  [
+   "Grafit",
+   "Křemen",
+   "Sádrovec",
+   "Slída"
+  ],
+  "Tuha se vyrábí ze směsi jemně mletého grafitu a jílu.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/koh-i-noor-v-roce-1889-uvedla-firma-na-trh-tuzku-kterou-v-obchodech-koupite-i-7788261?player=on",
+  1,
+  "pub",
+  "science",
+  991,
+  "pqcz991"
+ ],
+ [
+  "Věda a technika",
+  "Proč silničáři při mírném mrazu sypou na silnice sůl?",
+  [
+   "Snižuje teplotu tuhnutí vody",
+   "Zvyšuje teplotu tuhnutí vody",
+   "Mění led na vodní páru",
+   "Odráží teplo z aut zpět na led"
+  ],
+  "Slaná voda může zůstat kapalná i při teplotě několik stupňů pod nulou.",
+  "acs.org",
+  "https://www.acs.org/content/dam/acsorg/education/resources/highschool/chemmatters/articlesbytopic/solutions/chemmatters-feb2006-salting-roads.pdf",
+  1,
+  "pub",
+  "science",
+  992,
+  "pqcz992"
+ ],
+ [
+  "Věda a technika",
+  "Proč se olej ani po důkladném protřepání ve vodě běžně nerozpustí?",
+  [
+   "Voda je polární a olej nepolární",
+   "Olej má vyšší bod varu",
+   "Olej je řidší než voda",
+   "Voda neobsahuje dost kyslíku"
+  ],
+  "Polární molekuly vody se s nepolárním olejem špatně mísí. Po protřepání se vrstvy zase oddělí.",
+  "acs.org",
+  "https://www.acs.org/middleschoolchemistry/lessonplans/chapter5/lesson7.html",
+  2,
+  "pub",
+  "science",
+  993,
+  "pqcz993"
+ ],
+ [
+  "Věda a technika",
+  "Co se stane se vzduchem v otevřeném horkovzdušném balonu, když pilot přitopí hořákem?",
+  [
+   "Jeho hustota klesne",
+   "Jeho hustota se zvýší",
+   "Přemění se na helium",
+   "Ztratí veškerou hmotnost"
+  ],
+  "Ohřátý vzduch se rozpíná a má nižší hustotu než chladnější vzduch venku.",
+  "grc.nasa.gov",
+  "https://www.grc.nasa.gov/www/k-12/Summer_Training/FranktonES/Convection_main_page.html",
+  1,
+  "pub",
+  "science",
+  994,
+  "pqcz994"
+ ],
+ [
+  "Věda a technika",
+  "Která součástka se skrývá pod posledním písmenem zkratky LED?",
+  [
+   "Dioda",
+   "Displej",
+   "Dynamo",
+   "Difuzor"
+  ],
+  "Anglické Light Emitting Diode znamená dioda vyzařující světlo.",
+  "energy.gov",
+  "https://www.energy.gov/cmei/buildings/light-emitting-diode-lamps",
+  1,
+  "pub",
+  "science",
+  995,
+  "pqcz995"
+ ],
+ [
+  "Věda a technika",
+  "Která síla při ustáleném vodorovném letu letadla vyrovnává jeho tíhu?",
+  [
+   "Vztlak",
+   "Tah motorů",
+   "Odpor vzduchu",
+   "Tření"
+  ],
+  "Vztlak vyrovnává tíhu letadla, zatímco tah motorů překonává odpor vzduchu.",
+  "howthingsfly.si.edu",
+  "https://howthingsfly.si.edu/forces-flight/four-forces",
+  1,
+  "pub",
+  "science",
+  996,
+  "pqcz996"
+ ],
+ [
+  "Věda a technika",
+  "Atomy kterého prvku slouží jako základ dnešní definice sekundy?",
+  [
+   "Cesia",
+   "Uhlíku",
+   "Radia",
+   "Helia"
+  ],
+  "Délka sekundy se odvozuje od přesně určeného přechodu v atomu cesia 133.",
+  "nist.gov",
+  "https://www.nist.gov/atomic-clocks/beams-atoms-first-atomic-clocks",
+  2,
+  "pub",
+  "science",
+  997,
+  "pqcz997"
+ ],
+ [
+  "Věda a technika",
+  "Rybář hledá hejno pod lodí pomocí sonaru. Co přístroj vysílá do vody?",
+  [
+   "Zvukové vlny",
+   "Rádiové vlny",
+   "Paprsky viditelného světla",
+   "Mikrovlny"
+  ],
+  "Sonar zjišťuje polohu předmětů pod hladinou podle odraženého zvuku.",
+  "oceanservice.noaa.gov",
+  "https://oceanservice.noaa.gov/facts/sonar.html",
+  2,
+  "pub",
+  "science",
+  998,
+  "pqcz998"
+ ],
+ [
+  "Věda a technika",
+  "Kterou výbušninu si nechal patentovat muž, jehož jméno nesou slavné Nobelovy ceny?",
+  [
+   "Dynamit",
+   "Střelný prach",
+   "Semtex",
+   "TNT"
+  ],
+  "Alfred Nobel si nechal patentovat dynamit a vyvinul i rozbušku.",
+  "nobelprize.org",
+  "https://www.nobelprize.org/alfred-nobel/alfred-nobel-his-life-and-work/",
+  1,
+  "pub",
+  "science",
+  999,
+  "pqcz999"
+ ],
+ [
+  "Věda a technika",
+  "Na kterou zemi odkazuje název prvku polonium, který objevili manželé Curieovi?",
+  [
+   "Na Polsko",
+   "Na Portugalsko",
+   "Na Francii",
+   "Na Finsko"
+  ],
+  "Marie Curie-Skłodowská pojmenovala polonium na počest své rodné země.",
+  "nobelprize.org",
+  "https://www.nobelprize.org/prizes/chemistry/1911/marie-curie/questions-and-answers/",
+  1,
+  "pub",
+  "science",
+  1000,
+  "pqcz1000"
  ]
 ]

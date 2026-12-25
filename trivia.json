@@ -5848,5 +5848,455 @@
   "science",
   475,
   "pqcz475"
+ ],
+ [
+  "Čeština",
+  "Který český název měsíce souvisí s rašením dubového listí?",
+  [
+   "Duben",
+   "Březen",
+   "Květen",
+   "Červen"
+  ],
+  "Pojmenování dubna odkazuje na dobu, kdy se duby začínají zelenat.",
+  "plzen.rozhlas.cz",
+  "https://plzen.rozhlas.cz/jarni-mesice-6719068",
+  1,
+  "pub",
+  "words",
+  476,
+  "pqcz476"
+ ],
+ [
+  "Čeština",
+  "Která dvojice správně doplní větu „Na větvi seděl … a ve vodě se točil …“?",
+  [
+   "výr a vír",
+   "vír a výr",
+   "výr a výr",
+   "vír a vír"
+  ],
+  "Výr je sova, kdežto vír vzniká otáčivým pohybem vody.",
+  "m.prirucka.ujc.cas.cz",
+  "https://m.prirucka.ujc.cas.cz/l/?id=100",
+  1,
+  "pub",
+  "words",
+  477,
+  "pqcz477"
+ ],
+ [
+  "Čeština",
+  "Kterou dvojici sloves potřebuješ ve větě „Musím … hrad a … baterii“?",
+  [
+   "dobýt a dobít",
+   "dobít a dobýt",
+   "dobýt a dobýt",
+   "dobít a dobít"
+  ],
+  "Dobýt znamená získat nebo ovládnout. Dobít baterii znamená doplnit energii.",
+  "prirucka.ujc.cas.cz",
+  "https://prirucka.ujc.cas.cz/?id=101",
+  2,
+  "pub",
+  "words",
+  478,
+  "pqcz478"
+ ],
+ [
+  "Hudba",
+  "Kdo napsal texty k raným hitům skupiny Olympic Želva a Dědečkův duch?",
+  [
+   "Pavel Chrastina",
+   "Zdeněk Rytíř",
+   "Michal Horáček",
+   "Jiří Suchý"
+  ],
+  "Petr Janda vzpomíná na Chrastinu jako na novátora mezi textaři.",
+  "program.rozhlas.cz",
+  "https://program.rozhlas.cz/slovo-nestiham-nesnasim-7718127",
+  4,
+  "pub",
+  "music",
+  479,
+  "pqcz479"
+ ],
+ [
+  "Film a televize",
+  "Se kterým filmem Jana Svěráka je spojený hit skupiny Buty Mám jednu ruku dlouhou?",
+  [
+   "Jízda",
+   "Kolja",
+   "Vratné lahve",
+   "Tmavomodrý svět"
+  ],
+  "V Jízdě si jednu z hlavních rolí zahrál i zpěvák Buty Radek Pastrňák.",
+  "budejovice.rozhlas.cz",
+  "https://budejovice.rozhlas.cz/buty-v-cele-s-radkem-pastrnakem-je-gejzir-hitu-ale-tez-kvalitni-hudby-9106975",
+  2,
+  "pub",
+  "film",
+  480,
+  "pqcz480"
+ ],
+ [
+  "Hudba",
+  "Kdo složil hudbu k filmové pohádce Tři oříšky pro Popelku?",
+  [
+   "Karel Svoboda",
+   "Jaroslav Uhlíř",
+   "Petr Hapka",
+   "Zdeněk Liška"
+  ],
+  "Karel Svoboda stojí i za hudbou k seriálu Včelka Mája.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/skladatel-karel-svoboda-se-dozil-85-let-berenika-kohoutova-a-jan-cina-mu-slozili-9125074?player=on",
+  1,
+  "pub",
+  "music",
+  481,
+  "pqcz481"
+ ],
+ [
+  "Hudba",
+  "Ve které rockové kapele hraje na kytaru a zpívá Oldřich Říha?",
+  [
+   "Katapult",
+   "Pražský výběr",
+   "Turbo",
+   "Citron"
+  ],
+  "V Katapultu Říha kromě kytary a zpěvu obstaral i foukací harmoniku.",
+  "plzen.rozhlas.cz",
+  "https://plzen.rozhlas.cz/katapult-slavi-45-vyroci-8371955?player=on",
+  2,
+  "pub",
+  "music",
+  482,
+  "pqcz482"
+ ],
+ [
+  "Hudba",
+  "Jak se jmenovala vlastní doprovodná skupina Michala Tučného po působení u Fešáků?",
+  [
+   "Tučňáci",
+   "Rangers",
+   "Greenhorns",
+   "Taxmeni"
+  ],
+  "Po Rangers, Greenhornech a Fešácích přišli Tučňáci a s nimi vlastní kapela.",
+  "plzen.rozhlas.cz",
+  "https://plzen.rozhlas.cz/michal-tucny-koukam-jak-cela-zeme-vstava-9006879",
+  1,
+  "pub",
+  "music",
+  483,
+  "pqcz483"
+ ],
+ [
+  "Města a kraje",
+  "V kterém slezském městě založil Richard Krajčo kapelu Kryštof?",
+  [
+   "V Havířově",
+   "V Opavě",
+   "V Třinci",
+   "V Krnově"
+  ],
+  "Krajčo byl v době vzniku havířovské kapely studentem Janáčkovy konzervatoře.",
+  "program.rozhlas.cz",
+  "https://program.rozhlas.cz/richard-krajco-kluk-co-ma-v-pazi-8604844",
+  2,
+  "pub",
+  "places",
+  484,
+  "pqcz484"
+ ],
+ [
+  "Hudba",
+  "Která skupina s Františkem Černým je známá svými úpravami lidových písní?",
+  [
+   "Čechomor",
+   "Divokej Bill",
+   "Wohnout",
+   "Mig 21"
+  ],
+  "František Černý s Čechomorem dává tradičním lidovým melodiím nový zvuk.",
+  "hradec.rozhlas.cz",
+  "https://hradec.rozhlas.cz/frantisek-cerny-ozivuje-s-cechomorem-barvy-lidovych-pisni-6147332",
+  1,
+  "pub",
+  "music",
+  485,
+  "pqcz485"
+ ],
+ [
+  "Osobnosti",
+  "Čí výrazně chraplavý hlas uslyšíš v původní nahrávce písně Holubí dům?",
+  [
+   "Jiřího Schelingera",
+   "Karla Gotta",
+   "Waldemara Matušky",
+   "Petra Spáleného"
+  ],
+  "Schelingerův hit vznikl na hudbu Jaroslava Uhlíře.",
+  "zlin.rozhlas.cz",
+  "https://zlin.rozhlas.cz/jiri-schelinger-holubi-dum-8907462",
+  1,
+  "pub",
+  "people",
+  486,
+  "pqcz486"
+ ],
+ [
+  "Literatura",
+  "V které hře Václava Havla se na popud rodičů vydává do společnosti Hugo Pludek?",
+  [
+   "Zahradní slavnost",
+   "Audience",
+   "Odcházení",
+   "Vernisáž"
+  ],
+  "Pludek se na zahradní slavnosti učí, jak uspět ve světě úředních frází.",
+  "wave.rozhlas.cz",
+  "https://wave.rozhlas.cz/tak-nejak-lidsky-hnus-zahradni-slavnosti-5294349",
+  4,
+  "pub",
+  "books",
+  487,
+  "pqcz487"
+ ],
+ [
+  "Osobnosti",
+  "Ve kterém městečku na Vysočině strávil poslední léta autor dobrého vojáka Švejka?",
+  [
+   "V Lipnici nad Sázavou",
+   "V Telči",
+   "V Polné",
+   "V Třešti"
+  ],
+  "Jaroslav Hašek zemřel v Lipnici 3. ledna 1923.",
+  "vysocina.rozhlas.cz",
+  "https://vysocina.rozhlas.cz/od-umrti-jaroslava-haska-uplynulo-90-let-v-lipnici-na-nej-stale-vzpominaji-7144841",
+  2,
+  "pub",
+  "people",
+  488,
+  "pqcz488"
+ ],
+ [
+  "Literatura",
+  "Pod kterým jménem známe spisovatelku Barboru Panklovou?",
+  [
+   "Božena Němcová",
+   "Karolina Světlá",
+   "Eliška Krásnohorská",
+   "Tereza Nováková"
+  ],
+  "Jako Barbora Panklová vyrůstala autorka Babičky.",
+  "plus.rozhlas.cz",
+  "https://plus.rozhlas.cz/romanticky-mytus-bozeny-nemcove-vytvorili-buditele-jaky-byl-jeji-osud-8142475",
+  1,
+  "pub",
+  "books",
+  489,
+  "pqcz489"
+ ],
+ [
+  "Osobnosti",
+  "Ze které pražské čtvrti pocházel básník Jaroslav Seifert?",
+  [
+   "Ze Žižkova",
+   "Z Dejvic",
+   "Z Malé Strany",
+   "Z Vyšehradu"
+  ],
+  "Seifert vyrostl na dělnickém Žižkově a do literatury vstoupil jako proletářský básník.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/jaroslav-seifert-vzdy-stal-za-svym-i-kdyz-mu-prineslo-problemy-8578531",
+  2,
+  "pub",
+  "people",
+  490,
+  "pqcz490"
+ ],
+ [
+  "Hudba",
+  "Který skladatel tvořil v Osvobozeném divadle slavnou trojici s Voskovcem a Werichem?",
+  [
+   "Jaroslav Ježek",
+   "Jiří Šlitr",
+   "Karel Hašler",
+   "Rudolf Friml"
+  ],
+  "Ježek s oběma divadelníky později odjel i do amerického exilu.",
+  "vltava.rozhlas.cz",
+  "https://vltava.rozhlas.cz/prilis-kratky-zivot-jaroslava-jezka-od-osvobozeneho-divadla-k-exilu-9643199",
+  1,
+  "pub",
+  "music",
+  491,
+  "pqcz491"
+ ],
+ [
+  "Literatura",
+  "Kdo napsal české veršované drama Manon Lescaut podle francouzské předlohy?",
+  [
+   "Vítězslav Nezval",
+   "Fráňa Šrámek",
+   "Jiří Wolker",
+   "Vladislav Vančura"
+  ],
+  "Nezval přetvořil francouzský milostný příběh v českou divadelní hru ve verších.",
+  "vltava.rozhlas.cz",
+  "https://vltava.rozhlas.cz/vitezslav-nezval-manon-lescaut-slavny-pribeh-lasky-s-ivetou-duskovou-a-ivanem-5032335",
+  2,
+  "pub",
+  "books",
+  492,
+  "pqcz492"
+ ],
+ [
+  "Osobnosti",
+  "Ve kterém městě pomáhal Karel Hynek Mácha krátce před smrtí hasit požár?",
+  [
+   "V Litoměřicích",
+   "V Kutné Hoře",
+   "V Domažlicích",
+   "V Jičíně"
+  ],
+  "Básník uviděl litoměřický požár z dálky a zapojil se do hašení.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/karel-hynek-macha-byl-ve-skutecnosti-bourlivak-s-vystrednim-vkusem-zemrel-velmi-8942703",
+  2,
+  "pub",
+  "people",
+  493,
+  "pqcz493"
+ ],
+ [
+  "Čeština",
+  "Která česká obec má vedle Aše jen dvě písmena v názvu?",
+  [
+   "Eš",
+   "Oř",
+   "Úl",
+   "Áš"
+  ],
+  "Nejkratší česká obecní jména jsou Aš a Eš.",
+  "brno.rozhlas.cz",
+  "https://brno.rozhlas.cz/rekordy-mest-a-obci-nejvyse-a-nejnize-polozena-obec-i-kuriozni-nazvy-mrchojedy-9569871",
+  4,
+  "pub",
+  "words",
+  494,
+  "pqcz494"
+ ],
+ [
+  "Česká příroda",
+  "Která z těchto šumavských obcí leží nejvýše?",
+  [
+   "Kvilda",
+   "Lenora",
+   "Železná Ruda",
+   "Horní Planá"
+  ],
+  "Kvilda leží zhruba 1 065 metrů nad mořem.",
+  "brno.rozhlas.cz",
+  "https://brno.rozhlas.cz/rekordy-mest-a-obci-nejvyse-a-nejnize-polozena-obec-i-kuriozni-nazvy-mrchojedy-9569871",
+  2,
+  "pub",
+  "nature",
+  495,
+  "pqcz495"
+ ],
+ [
+  "Památky",
+  "Kterou řeku překlenuje středověký Kamenný most v Písku?",
+  [
+   "Otavu",
+   "Vltavu",
+   "Lužnici",
+   "Malši"
+  ],
+  "Písecký most přes Otavu je starší než pražský Karlův most.",
+  "budejovice.rozhlas.cz",
+  "https://budejovice.rozhlas.cz/nejstarsi-cesky-kamenny-most-preklenuje-reku-otavu-v-centru-jihoceskeho-pisku-7059944",
+  1,
+  "pub",
+  "heritage",
+  496,
+  "pqcz496"
+ ],
+ [
+  "Dějiny",
+  "Kterému dnešnímu pražskému náměstí se dříve říkalo Dobytčí trh?",
+  [
+   "Karlovu",
+   "Václavskému",
+   "Staroměstskému",
+   "Malostranskému"
+  ],
+  "Rozlehlý Dobytčí trh na Novém Městě dnes nese jméno Karla IV.",
+  "vltava.rozhlas.cz",
+  "https://vltava.rozhlas.cz/od-spinavych-stanku-a-ukricenych-trhovkyn-az-po-obchodni-centra-jak-se-promenila-8219688/4",
+  2,
+  "pub",
+  "past",
+  497,
+  "pqcz497"
+ ],
+ [
+  "Památky",
+  "Jak vysoko sahá vrchol pražského Žižkovského vysílače?",
+  [
+   "216 metrů",
+   "86 metrů",
+   "145 metrů",
+   "325 metrů"
+  ],
+  "Vysílač s výškou 216 metrů patří k nejvýraznějším dominantám Prahy.",
+  "praha.rozhlas.cz",
+  "https://praha.rozhlas.cz/zizkovska-vez-jako-raketa-na-horizontu-prahy-restauraci-a-vyhlidku-muzete-8683365",
+  2,
+  "pub",
+  "heritage",
+  498,
+  "pqcz498"
+ ],
+ [
+  "Česká příroda",
+  "Která řeka má na území Česka nejdelší tok?",
+  [
+   "Vltava",
+   "Labe",
+   "Morava",
+   "Ohře"
+  ],
+  "Vltava měří přibližně 430 kilometrů. Labe je delší až se započtením německého úseku.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/nase-narodni-reka-vltava-prameni-v-sumavskych-lesich-z-cerne-hory-vyvera-nekolik-9076865",
+  1,
+  "pub",
+  "nature",
+  499,
+  "pqcz499"
+ ],
+ [
+  "Tradice a řemesla",
+  "Co podle českobudějovické pověsti čeká člověka, který šlápne na bludný kámen na náměstí?",
+  [
+   "Zabloudí v ulicích",
+   "Najde poklad",
+   "Do roka se ožení",
+   "Ztratí hlas"
+  ],
+  "Jedna z místních verzí dokonce slibuje bloudění od hospody k hospodě.",
+  "budejovice.rozhlas.cz",
+  "https://budejovice.rozhlas.cz/radi-jsme-bloudili-po-hospudkach-rika-zalman-k-pisni-bludny-kamen-7563107",
+  1,
+  "pub",
+  "craft",
+  500,
+  "pqcz500"
  ]
 ]

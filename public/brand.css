@@ -135,3 +135,46 @@ h1,h2,caption,.phone button{font-family:Montserrat,sans-serif;font-weight:600}
 #roomLobby .countPref{display:flex;justify-content:center;align-items:center;gap:8px;min-height:44px}
 #countPref{width:20px;height:20px;min-height:0;accent-color:var(--green)}
 #timer text{font-variant-numeric:tabular-nums}
+
+/* The sound button is a sibling of main, including during play. */
+.phone > :is(header, main, footer, #sound) {
+  width: 100%;
+  max-width: 510px;
+  margin-inline: auto;
+}
+.phone #roomForm > *, .phone .answers > *, .phone .roomTools > * {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.phone #roomResults { overflow-wrap: anywhere; }
+.phone #intro select { min-width: 0; max-width: 100%; }
+.phone .answers { grid-template-columns: minmax(0, 1fr); }
+
+/* Some portrait WebViews report a desktop-sized layout viewport.
+   Scale the player surface only. Shorter tablets need less magnification. */
+@media (orientation: portrait) and (min-width: 440px) and (max-width: 1024px) {
+  html:has(> body.phone) { font-size: clamp(16px, min(3.65vw, 2.2vh), 36px); }
+  body.phone { padding-inline: 3.5vw; }
+  .phone > :is(header, main, footer, #sound) { max-width: none; }
+  .phone header { padding-block: 1rem; }
+  .phone .brand { font-size: 2.75rem; }
+  .phone .brand img { width: 6.25rem; }
+  .phone section { padding: 1.5rem; }
+  .phone button, .phone input, .phone #slide {
+    min-height: 3.125rem;
+    padding: .625rem;
+    gap: .5rem;
+  }
+  .phone #setup #createRoom { margin-block: 1.2rem; min-height: 3.75rem; }
+  .phone #roomForm { gap: .55rem; padding-block: 1rem; }
+  .phone #roomCode { font-size: 1.35rem; }
+  .phone #sound, .phone #profile, .phone #solo { margin-top: 1.2rem; }
+  .phone summary { padding: .75rem; }
+  .phone #roomPlayers { grid-template-columns: repeat(auto-fit, minmax(7rem, 1fr)); }
+  .phone #qr { width: min(46vw, 10rem); }
+  .phone #intro .portrait, .phone .who img { width: 4rem; height: 4rem; }
+  .phone #timer { width: 3.875rem; height: 3.875rem; }
+  .phone .answers { gap: .65rem; }
+  .phone .answers :is(button, .resultChoice) { min-height: 3.625rem; }
+  .phone .answers b { flex-basis: 2rem; height: 2rem; }
+}

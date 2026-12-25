@@ -6414,7 +6414,7 @@
    "Z ovčího",
    "Z kobylího",
    "Z buvolího",
-   "Z velbloudího"
+   "Z kozího"
   ],
   "Tradiční brynza je měkký sýr z ovčího mléka.",
   "pardubice.rozhlas.cz",
@@ -6748,5 +6748,455 @@
   "past",
   525,
   "pqcz525"
+ ],
+ [
+  "Města a kraje",
+  "Kde v Krkonoších můžeš při návštěvě sklárny zajít i do jejího minipivovaru?",
+  [
+   "V Harrachově",
+   "V Peci pod Sněžkou",
+   "Ve Špindlerově Mlýně",
+   "V Janských Lázních"
+  ],
+  "V areálu harrachovské sklárny najdeš vedle minipivovaru i muzeum skla.",
+  "radiozurnal.rozhlas.cz",
+  "https://radiozurnal.rozhlas.cz/harrachov-se-pysni-nejstarsi-sklarnou-na-svete-7195211",
+  2,
+  "pub",
+  "places",
+  526,
+  "pqcz526"
+ ],
+ [
+  "Hudba",
+  "Ve kterém městě začal Antonín Petrof stavět klavíry?",
+  [
+   "V Hradci Králové",
+   "V Liberci",
+   "V Brně",
+   "V Písku"
+  ],
+  "První klavír postavil hradecký výrobce sám ve svých 25 letech.",
+  "hradec.rozhlas.cz",
+  "https://hradec.rozhlas.cz/pred-180-lety-se-v-hradci-kralove-narodil-cesky-podnikatel-slavny-vyrobce-8038775",
+  1,
+  "pub",
+  "music",
+  527,
+  "pqcz527"
+ ],
+ [
+  "Tradice a řemesla",
+  "Co bys dostal při nákupu klasické Rybičky z Mikulášovic?",
+  [
+   "Zavírací nůž",
+   "Otvírák na konzervy",
+   "Rybářskou třpytku",
+   "Kovovou píšťalku"
+  ],
+  "Rybička je kapesní nůž s rukojetí ve tvaru ryby.",
+  "sever.rozhlas.cz",
+  "https://sever.rozhlas.cz/ignaz-rosler-zakladatel-nozirskeho-prumyslu-v-mikulasovicich-9615671",
+  1,
+  "pub",
+  "craft",
+  528,
+  "pqcz528"
+ ],
+ [
+  "Umění",
+  "Který plod připomínal na čínské předloze cibuláku naši cibuli?",
+  [
+   "Granátové jablko",
+   "Fík",
+   "Citron",
+   "Kaki"
+  ],
+  "Modrý dekor dostal u nás jméno podle cibule, na předloze ale bylo granátové jablko.",
+  "hradec.rozhlas.cz",
+  "https://hradec.rozhlas.cz/porce-elanu-z-porcelanu-za-tajemstvim-cinske-keramiky-aneb-jak-se-z-granatoveho-7781029",
+  4,
+  "pub",
+  "art",
+  529,
+  "pqcz529"
+ ],
+ [
+  "Česká příroda",
+  "Který kámen ti mineralog ukáže pod názvem pyrop?",
+  [
+   "Český granát",
+   "Vltavín",
+   "Růženín",
+   "Záhnědu"
+  ],
+  "Pyrop je druh granátu. České kameny vynikají purpurově červenou barvou.",
+  "sever.rozhlas.cz",
+  "https://sever.rozhlas.cz/nejznamejsi-severoceske-znacky-cesky-granat-6916343",
+  2,
+  "pub",
+  "nature",
+  530,
+  "pqcz530"
+ ],
+ [
+  "Tradice a řemesla",
+  "Co vyráběli v Žirovnici na Vysočině z perleti dovážené z celého světa?",
+  [
+   "Knoflíky",
+   "Hřebeny",
+   "Náprstky",
+   "Jehlice na pletení"
+  ],
+  "Žirovnici proslavila výroba perleťových knoflíků.",
+  "vltava.rozhlas.cz",
+  "https://vltava.rozhlas.cz/do-zirovnice-proudila-perlet-z-celeho-sveta-vyrobou-knofliku-se-mestecko-na-8249706",
+  2,
+  "pub",
+  "craft",
+  531,
+  "pqcz531"
+ ],
+ [
+  "Tradice a řemesla",
+  "Které dvě suroviny stačí na základní těsto na ozdobné vizovické pečivo?",
+  [
+   "Mouka a voda",
+   "Mandle a cukr",
+   "Bílky a cukr",
+   "Med a ořechy"
+  ],
+  "V jednoduchém těstě na figurky záleží na správném poměru vody a mouky.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/vizovicke-pecivo-dodava-vanocum-zvlastni-puvab-miluse-simova-rocne-vyrobi-tisice-9136978",
+  1,
+  "pub",
+  "craft",
+  532,
+  "pqcz532"
+ ],
+ [
+  "Tradice a řemesla",
+  "Do jaké barvicí lázně se ponoří plátno při tradičním modrotisku?",
+  [
+   "Indigové",
+   "Šafránové",
+   "Mořenové",
+   "Kurkumové"
+  ],
+  "Typickou modř získá potištěné plátno v lázni s indigem.",
+  "liberec.rozhlas.cz",
+  "https://liberec.rozhlas.cz/na-kurzu-modrotisku-v-liberci-vznikl-i-jested-7900704",
+  2,
+  "pub",
+  "craft",
+  533,
+  "pqcz533"
+ ],
+ [
+  "Film a televize",
+  "Jakou značku limonády by si v saloonu poručil Limonádový Joe?",
+  [
+   "Kolaloka",
+   "Kofola",
+   "Coca-Cola",
+   "Orangina"
+  ],
+  "Joe ve westernové parodii propaguje limonádu Kolaloka.",
+  "ct24.ceskatelevize.cz",
+  "https://ct24.ceskatelevize.cz/clanek/kultura/to-je-on-karel-fiala-zustal-limonadovym-joem-363596",
+  1,
+  "pub",
+  "film",
+  534,
+  "pqcz534"
+ ],
+ [
+  "Film a televize",
+  "Kdo si ve filmu Dědictví aneb Kurvahošigutntag zahrál čerstvého boháče Bohuše?",
+  [
+   "Bolek Polívka",
+   "Miroslav Donutil",
+   "Jiří Bartoška",
+   "Oldřich Kaiser"
+  ],
+  "Bolek Polívka se podílel i na scénáři filmu.",
+  "ct24.ceskatelevize.cz",
+  "https://ct24.ceskatelevize.cz/clanek/kultura/v-divadelnim-dedictvi-je-bohus-spis-myslenka-nez-postava-379433",
+  1,
+  "pub",
+  "film",
+  535,
+  "pqcz535"
+ ],
+ [
+  "Film a televize",
+  "Kdo hrál dědu Komárka, od kterého chtějí Lavičkovi koupit chalupu ve filmu Na samotě u lesa?",
+  [
+   "Josef Kemr",
+   "Rudolf Hrušínský",
+   "Josef Hlinomaz",
+   "František Filipovský"
+  ],
+  "Chalupáře Komárka ztvárnil Josef Kemr.",
+  "ct24.ceskatelevize.cz",
+  "https://ct24.ceskatelevize.cz/clanek/kultura/dedek-komarek-kemrovi-zachranil-herecky-zivot-196981",
+  1,
+  "pub",
+  "film",
+  536,
+  "pqcz536"
+ ],
+ [
+  "Film a televize",
+  "Jak se říká horské chatě, kam vyrážejí tátové s dětmi ve filmu S tebou mě baví svět?",
+  [
+   "Apalucha",
+   "Krakonoš",
+   "Pevnost",
+   "Samota"
+  ],
+  "Filmová Apalucha stojí u Dolního Dvora v Krkonoších.",
+  "ct24.ceskatelevize.cz",
+  "https://ct24.ceskatelevize.cz/clanek/kultura/expedice-ydykseb-tatove-a-deti-jedna-banda-jsou-294559",
+  1,
+  "pub",
+  "film",
+  537,
+  "pqcz537"
+ ],
+ [
+  "Film a televize",
+  "Koho se Vašek v podání Tomáše Holého snaží najít ve filmu Jak vytrhnout velrybě stoličku?",
+  [
+   "Tatínka",
+   "Ztraceného bratra",
+   "Trenéra hokeje",
+   "Dědečka"
+  ],
+  "Vašek se rozhodne, že si sám najde tátu.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/133957-jak-vytrhnout-velrybe-stolicku/",
+  1,
+  "pub",
+  "film",
+  538,
+  "pqcz538"
+ ],
+ [
+  "Literatura",
+  "Čí román posloužil jako námět pro český film Tajemství hradu v Karpatech?",
+  [
+   "Julese Verna",
+   "Brama Stokera",
+   "Karla Čapka",
+   "Arthura Conana Doyla"
+  ],
+  "Oldřich Lipský natočil podle Verneova románu filmovou parodii.",
+  "ceskatelevize.cz",
+  "https://www.ceskatelevize.cz/porady/20326-tajemstvi-hradu-v-karpatech/",
+  1,
+  "pub",
+  "books",
+  539,
+  "pqcz539"
+ ],
+ [
+  "Literatura",
+  "Která kniha Jaroslava Žáka inspirovala komedii Škola základ života?",
+  [
+   "Študáci a kantoři",
+   "Bylo nás pět",
+   "Muži v ofsajdu",
+   "Kluci z bronzu"
+  ],
+  "Filmaři čerpali ze Žákovy humoristické prózy o vztazích žáků a učitelů.",
+  "art.ceskatelevize.cz",
+  "https://art.ceskatelevize.cz/kulturni-prehled/skola-zaklad-zivota/0Ed91",
+  2,
+  "pub",
+  "books",
+  540,
+  "pqcz540"
+ ],
+ [
+  "Film a televize",
+  "Který československý film získal Oscara jako první?",
+  [
+   "Obchod na korze",
+   "Ostře sledované vlaky",
+   "Lásky jedné plavovlásky",
+   "Hoří, má panenko"
+  ],
+  "V oceněném válečném dramatu z roku 1965 hráli Jozef Kroner a Ida Kamińska.",
+  "ct24.ceskatelevize.cz",
+  "https://ct24.ceskatelevize.cz/clanek/kultura/obchod-na-korze-oscarove-drama-na-ct-294392",
+  2,
+  "pub",
+  "film",
+  541,
+  "pqcz541"
+ ],
+ [
+  "Čeština",
+  "Co kromě závinu znamená německé slovo Strudel, ze kterého máme štrúdl?",
+  [
+   "Vír",
+   "Válec",
+   "Cop",
+   "Rukáv"
+  ],
+  "Původní význam slova byl vír. Připomene ho i spirála na řezu závinem.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/strudl-7284605",
+  4,
+  "pub",
+  "words",
+  542,
+  "pqcz542"
+ ],
+ [
+  "Čeština",
+  "Ze kterého jazyka pochází české slovo tramvaj?",
+  [
+   "Z angličtiny",
+   "Z francouzštiny",
+   "Z italštiny",
+   "Z ruštiny"
+  ],
+  "Za českou podobou tramvaj stojí anglické slovo tramway.",
+  "vary.rozhlas.cz",
+  "https://vary.rozhlas.cz/o-cizich-slovech-v-ceskem-jazyce-6718729",
+  2,
+  "pub",
+  "words",
+  543,
+  "pqcz543"
+ ],
+ [
+  "Dějiny",
+  "Která mince při reformě Václava II. nahradila denár?",
+  [
+   "Pražský groš",
+   "Jáchymovský tolar",
+   "Zlatý dukát",
+   "Stříbrný krejcar"
+  ],
+  "Mincovní reforma Václava II. ukončila ražbu denárů a zavedla pražský groš.",
+  "strednicechy.rozhlas.cz",
+  "https://strednicechy.rozhlas.cz/razba-denaru-skoncila-mincovni-reformou-vaclava-ii-nahradil-ho-prazsky-gros-9294089",
+  2,
+  "pub",
+  "past",
+  544,
+  "pqcz544"
+ ],
+ [
+  "Umění",
+  "Kdo navrhl první československé poštovní známky s Hradčany?",
+  [
+   "Alfons Mucha",
+   "Josef Lada",
+   "Mikoláš Aleš",
+   "František Kupka"
+  ],
+  "Známky s Muchovým pohledem na Hradčany vyšly v roce 1918.",
+  "brno.rozhlas.cz",
+  "https://brno.rozhlas.cz/ceskoslovenska-postovni-znamka-ma-svuj-den-v-prosinci-autorem-te-prvni-je-alfons-9584580",
+  1,
+  "pub",
+  "art",
+  545,
+  "pqcz545"
+ ],
+ [
+  "Sport",
+  "Ve které disciplíně vybojoval Jiří Raška olympijské zlato v Grenoblu?",
+  [
+   "Ve skocích na lyžích",
+   "Ve sjezdu",
+   "V běhu na lyžích",
+   "V severské kombinaci"
+  ],
+  "Skokan z Frenštátu přivezl zlato ze zimních her v roce 1968.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/jiri-raska-skokan-z-frenstatu-ktery-dobyl-svet-8416307",
+  2,
+  "pub",
+  "sport",
+  546,
+  "pqcz546"
+ ],
+ [
+  "Sport",
+  "Pravidla kterého sportu psal a ilustroval pro týdeník Sport tvůrce Ferdy Mravence Ondřej Sekora?",
+  [
+   "Ragby",
+   "Baseballu",
+   "Pozemního hokeje",
+   "Vodního póla"
+  ],
+  "Sekorova pravidla ragby vycházela na pokračování v roce 1926.",
+  "brno.rozhlas.cz",
+  "https://brno.rozhlas.cz/spisovatel-a-ilustrator-sekora-zalozil-v-ceskoslovensku-i-ragby-oslavil-114-6465615",
+  4,
+  "pub",
+  "sport",
+  547,
+  "pqcz547"
+ ],
+ [
+  "Za hranicemi",
+  "Kdo byl ve staré Číně mandarín?",
+  [
+   "Vysoký úředník",
+   "Dvorní lékař",
+   "Obchodník s čajem",
+   "Buddhistický mnich"
+  ],
+  "Mandaríny se nazývali čínští úředníci.",
+  "olomouc.rozhlas.cz",
+  "https://olomouc.rozhlas.cz/mandarini-a-mandarinky-9583209",
+  1,
+  "pub",
+  "world",
+  548,
+  "pqcz548"
+ ],
+ [
+  "Jídlo a pití",
+  "Která tmavá houba ve tvaru nálevky patří do tradičního černého kuby?",
+  [
+   "Stroček trubkovitý",
+   "Liška obecná",
+   "Hřib smrkový",
+   "Bedla vysoká"
+  ],
+  "Stroček se pozná podle trubkovitého tvaru a skoro černé barvy.",
+  "plzen.rozhlas.cz",
+  "https://plzen.rozhlas.cz/strocek-trubkovity-do-vanocniho-kuby-doporucuji-mykolog-i-sefkuchar-9137065",
+  2,
+  "pub",
+  "food",
+  549,
+  "pqcz549"
+ ],
+ [
+  "Živý svět",
+  "Jak se nazývá způsob, kterým se netopýr orientuje podle odraženého zvuku?",
+  [
+   "Echolokace",
+   "Magnetorecepce",
+   "Bioluminiscence",
+   "Termoregulace"
+  ],
+  "Při echolokaci netopýr vysílá zvuky a poslouchá jejich ozvěnu.",
+  "dvojka.rozhlas.cz",
+  "https://dvojka.rozhlas.cz/proc-v-cine-jedi-netopyry-od-povesti-a-mytu-o-netopyrech-az-ke-skutecnosti-8282673",
+  1,
+  "pub",
+  "life",
+  550,
+  "pqcz550"
  ]
 ]
